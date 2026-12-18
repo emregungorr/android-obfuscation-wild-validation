@@ -9,6 +9,11 @@ methods.
 
 ## Version
 
+* **1.2 (18 December 2026).** The ensemble is validated against the blind
+  manual labels (`manual_label_blind`), as in the paper; the label after the
+  author's review (`manual_label_reviewed`, the reference of versions 1.0 and
+  1.1) is only compared with the LLM labels. Thresholds and LLM labels are
+  unchanged.
 * **1.1 (18 December 2026).** Renaming scores are those of the renaming
   ensemble reported in the paper (mixed setting, four obfuscators); the
   renaming threshold is 0.46. Added the number of parameters and the parameter
@@ -25,7 +30,7 @@ methods.
 |---|---|
 | `guideline/labeling_guideline.md` | The instructions (prompt) given to the LLM |
 | `data/llm_labels.csv` | Threshold-selection sample: 14,999 methods labeled by the LLM |
-| `data/manual_labels.csv` | Validation sample: 600 methods with reference labels and LLM labels |
+| `data/manual_labels.csv` | Validation sample: 600 methods with blind and reviewed manual labels and LLM labels |
 | `data/strata.csv` | Sampling strata of the threshold-selection sample and their sizes |
 | `data/thresholds.json` | Thresholds used in the paper |
 | `code/validate.py` | Reproduces the threshold selection, cross-validation, weighted measures and manual validation |
@@ -54,12 +59,15 @@ technique, the unit is unique in each file, and no unit occurs in both samples.
   `no`. Methods were labeled in batches of twenty, each batch in a separate
   session that saw only its own methods.
 * **Reference labels (validation sample):** one of the authors also labeled
-  these methods, without access to the model scores or the LLM labels. These
-  labels agree with the LLM labels on 94.5% of the renaming, 97.0% of the
-  string-encryption and 98.0% of the control-flow methods (Cohen's kappa 0.89,
-  0.86 and 0.92; reported in the paper). Where the author's label and the
-  LLM's label differed, the author re-examined the bytecode of the method and
-  set the final label (`manual_label`), which serves as the reference.
+  these methods, without access to the model scores or the LLM labels; these
+  blind labels (`manual_label_blind`) serve as the reference. Where the
+  author's label and the LLM's label differed, the author re-examined the
+  bytecode of the method (`manual_label_reviewed`); this review measures how
+  reliable the LLM labels are and is not used to score the ensemble. The blind
+  labels agree with the LLM labels on 94.5% of the methods for renaming, 97.0%
+  for string encryption and 98.0% for control-flow obfuscation (Cohen's kappa
+  0.89, 0.86 and 0.92); after the review, the author's labels agree with them
+  on 99.0% to 99.5% (kappa from 0.96 to 0.98).
 
 ## Samples
 
@@ -134,8 +142,10 @@ requires a decoding pattern (`code/se_rule.py`).
 | `llm_evidence` | Evidence codes of a `yes` answer (guideline), `;`-separated |
 | `llm_reason` | One-sentence rationale given by the LLM |
 
-`manual_labels.csv` has the same identifying columns, `manual_label` (reference
-label, 1 = technique present) and `llm_label` (1 = LLM answered `yes`).
+`manual_labels.csv` has the same identifying columns, `manual_label_blind`
+(blind manual label, the reference; 1 = technique present),
+`manual_label_reviewed` (manual label after the review of the disagreements
+with the LLM) and `llm_label` (1 = LLM answered `yes`).
 
 `strata.csv`
 
@@ -154,10 +164,11 @@ label, 1 = technique present) and `llm_label` (1 = LLM answered `yes`).
 The script prints, per technique, the selected threshold, F1 at the threshold,
 cross-validated F1 and fold thresholds, agreement and Cohen's kappa with the
 LLM; the threshold selected with stratum weights and the weighted precision,
-recall and F1 at the selected threshold; and, on the manual sample, LLM-manual,
-ensemble-manual and ensemble-LLM agreement, and precision, recall and F1 of
-the ensemble with 95% bootstrap confidence intervals over applications
-(resampled within each corpus).
+recall and F1 at the selected threshold; and, on the manual sample, the
+agreement of the blind and of the reviewed manual labels with the LLM labels,
+ensemble-reference and ensemble-LLM agreement, and precision, recall and F1 of
+the ensemble against the blind reference labels with 95% bootstrap confidence
+intervals over applications (resampled within each corpus).
 
 ### Correspondence with the paper
 
@@ -175,14 +186,16 @@ section). Agreement is given as percentage (Cohen's kappa).
 | Ensemble-LLM agreement | 94.3 (0.89) | 98.4 (0.95) | 97.2 (0.90) |
 | Threshold with stratum weights | 0.46 | 0.64 | 0.77 |
 | Weighted precision / recall / F1 | 98.3 / 92.4 / 95.2 | 98.9 / 69.4 / 81.6 | 92.2 / 83.9 / 87.8 |
-| Positive reference labels (of 200) | 110 | 31 | 27 |
-| Reference differs from LLM (methods) | 2 | 1 | 2 |
-| Ensemble-reference agreement | 93.5 (0.87) | 95.5 (0.83) | 95.0 (0.78) |
-| Ensemble precision / recall | 99.0 / 89.1 | 86.7 / 83.9 | 84.0 / 77.8 |
-| Ensemble F1 [95% CI] | 93.8 [90.0, 97.0] | 85.2 [73.7, 93.3] | 80.8 [67.9, 91.3] |
+| Positive reference labels (of 200) | 105 | 28 | 25 |
+| Reference differs from LLM (methods) | 11 | 4 | 6 |
+| Blind-LLM agreement | 94.5 (0.89) | 98.0 (0.92) | 97.0 (0.86) |
+| Reviewed-LLM agreement | 99.0 (0.98) | 99.5 (0.98) | 99.0 (0.96) |
+| Ensemble-reference agreement | 93.0 (0.86) | 96.0 (0.84) | 94.0 (0.73) |
+| Ensemble precision / recall | 96.0 / 90.5 | 83.3 / 89.3 | 76.0 / 76.0 |
+| Ensemble F1 [95% CI] | 93.1 [89.1, 96.5] | 86.2 [74.3, 94.3] | 76.0 [61.5, 88.0] |
 
-"Reference differs from LLM" is 200 minus the LLM-manual agreement in
-methods.
+The reference labels are the blind manual labels; they differ from the LLM
+labels in 21 of the 600 methods.
 
 ## License
 

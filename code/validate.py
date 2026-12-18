@@ -15,6 +15,10 @@ produced by se_rule.py on the method's bytecode).
 Weighted measures weight each LLM-labeled method by N_h / n_h, the number of
 analyzed methods in its sampling stratum (technique x corpus x stratum_detected,
 strata.csv) divided by the number of labeled methods in that stratum.
+
+On the manual sample the reference is the blind manual label
+(manual_label_blind); the label after the author's review of the disagreements
+with the LLM (manual_label_reviewed) is only compared with the LLM labels.
 """
 from __future__ import annotations
 
@@ -25,7 +29,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-__version__ = "1.1.0"
+__version__ = "1.2.0"
 GRID = np.round(np.arange(0.01, 1.0, 0.01), 2)
 CV_SEED = 20261215
 BOOT_SEED = 20261120
@@ -149,21 +153,26 @@ def main() -> None:
     unit = ["technique", "app", "class", "method", "n_params"]
     both = len(lab.merge(man, on=unit))
     print(f"Methods in both samples (same technique, application, class, name and number of parameters): {both}")
+    print("Reference: blind manual labels (manual_label_blind)")
+    print(f"Reference differs from LLM: {int((man.manual_label_blind != man.llm_label).sum())} of {len(man)} methods")
     for tech in TECHNIQUES:
         d = man[man.technique == tech].reset_index(drop=True)
-        h = d.manual_label.values.astype(int); l = d.llm_label.values.astype(int)
+        h = d.manual_label_blind.values.astype(int); l = d.llm_label.values.astype(int)
+        r = d.manual_label_reviewed.values.astype(int)
         m = decide(d, paper[tech]).astype(int)
         pr, rc, ff = prf(h.astype(bool), m.astype(bool))
 
         def stat(x: pd.DataFrame) -> np.ndarray:
             mm = decide(x, paper[tech])
-            return np.array(list(prf(x.manual_label.values.astype(bool), mm)) + [kappa(x.manual_label.values, mm)])
+            y = x.manual_label_blind.values
+            return np.array(list(prf(y.astype(bool), mm)) + [kappa(y, mm)])
         ci = bootstrap(d, stat, a.boot)
-        print(f"{tech}: n={len(d)}, apps={d.app.nunique()}, manual positive={h.sum()}")
-        print(f"  LLM-manual agreement      {100 * (h == l).mean():.1f}%  kappa {kappa(h, l):.2f}")
-        print(f"  ensemble-manual agreement {100 * (h == m).mean():.1f}%  kappa {kappa(h, m):.2f}  95% CI [{ci[0, 3]:.2f}, {ci[1, 3]:.2f}]")
-        print(f"  ensemble-LLM agreement    {100 * (l == m).mean():.1f}%  kappa {kappa(l, m):.2f}")
-        print(f"  ensemble P / R / F1       {pr:.1f} / {rc:.1f} / {ff:.1f}   F1 95% CI [{ci[0, 2]:.1f}, {ci[1, 2]:.1f}]")
+        print(f"{tech}: n={len(d)}, apps={d.app.nunique()}, positive reference labels={h.sum()}")
+        print(f"  blind-LLM agreement          {100 * (h == l).mean():.1f}%  kappa {kappa(h, l):.2f}  (differ: {int((h != l).sum())} methods)")
+        print(f"  reviewed-LLM agreement       {100 * (r == l).mean():.1f}%  kappa {kappa(r, l):.2f}")
+        print(f"  ensemble-reference agreement {100 * (h == m).mean():.1f}%  kappa {kappa(h, m):.2f}  95% CI [{ci[0, 3]:.2f}, {ci[1, 3]:.2f}]")
+        print(f"  ensemble-LLM agreement       {100 * (l == m).mean():.1f}%  kappa {kappa(l, m):.2f}")
+        print(f"  ensemble P / R / F1          {pr:.1f} / {rc:.1f} / {ff:.1f}   F1 95% CI [{ci[0, 2]:.1f}, {ci[1, 2]:.1f}]")
 
 
 if __name__ == "__main__":
