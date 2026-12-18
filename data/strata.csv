@@ -5,9 +5,9 @@ renaming,benign,1,0.3578,781359,1250
 renaming,benign,0,0.3578,498369,1250
 control_flow,malware,1,0.2975,33563,1250
 control_flow,malware,0,0.2975,820125,1250
-control_flow,benign,1,0.2975,,1250
-control_flow,benign,0,0.2975,,1250
+control_flow,benign,1,0.2975,4516,1250
+control_flow,benign,0,0.2975,1300339,1250
 string_encryption,malware,1,0.6051,4463,1250
 string_encryption,malware,0,0.6051,170542,1250
-string_encryption,benign,1,0.6051,,1250
-string_encryption,benign,0,0.6051,,1250
+string_encryption,benign,1,0.6051,2774,1250
+string_encryption,benign,0,0.6051,263149,1250
