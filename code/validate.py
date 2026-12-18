@@ -3,6 +3,7 @@
 Reads only the files in ../data:
   llm_labels.csv     LLM-labeled tuning sample (threshold selection)
   manual_labels.csv  manually labeled validation sample (600 methods)
+  strata.csv         sampling strata and their sizes (for the weighted measures)
   thresholds.json    thresholds used in the paper
 
 Usage:  python validate.py [--data DIR] [--boot 2000]
@@ -10,6 +11,10 @@ Usage:  python validate.py [--data DIR] [--boot 2000]
 The ensemble decision for a method is  score >= t ; for string encryption the
 method must, in addition, contain a decoding pattern (column se_decoding_pattern,
 produced by se_rule.py on the method's bytecode).
+
+Weighted measures weight each LLM-labeled method by N_h / n_h, the number of
+analyzed methods in its sampling stratum (technique x corpus x stratum_detected,
+strata.csv) divided by the number of labeled methods in that stratum.
 """
 from __future__ import annotations
 
@@ -20,7 +25,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 GRID = np.round(np.arange(0.01, 1.0, 0.01), 2)
 CV_SEED = 20261215
 BOOT_SEED = 20261120
@@ -43,6 +48,13 @@ def kappa(a: np.ndarray, b: np.ndarray) -> float:
     a = np.asarray(a, float); b = np.asarray(b, float)
     po = (a == b).mean(); pe = a.mean() * b.mean() + (1 - a.mean()) * (1 - b.mean())
     return (po - pe) / (1 - pe) if pe < 1 else np.nan
+
+
+def weighted_prf(w: np.ndarray, y: np.ndarray, p: np.ndarray) -> tuple[float, float, float]:
+    tp = (w * (y & p)).sum(); fp = (w * (~y & p)).sum(); fn = (w * (y & ~p)).sum()
+    pr = 100 * tp / (tp + fp) if tp + fp else np.nan
+    rc = 100 * tp / (tp + fn) if tp + fn else np.nan
+    return pr, rc, (200 * tp / (2 * tp + fp + fn) if tp else 0.0)
 
 
 def decide(d: pd.DataFrame, t: float) -> np.ndarray:
@@ -80,6 +92,16 @@ def bootstrap(d: pd.DataFrame, fn, b: int) -> np.ndarray:
     return np.nanpercentile(np.array(out, float), [2.5, 97.5], axis=0)
 
 
+def stratum_weights(d: pd.DataFrame, strata: pd.DataFrame) -> np.ndarray | None:
+    """W = N_h / n_h; None if a stratum size of this technique is not available."""
+    key = ["technique", "corpus", "stratum_detected"]
+    m = d[key].merge(strata[key + ["N_h"]], on=key, how="left")
+    if m.N_h.isna().any():
+        return None
+    n_h = d.groupby(key).method_id.transform("size").values
+    return m.N_h.values.astype(float) / n_h
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--data", default=str(Path(__file__).resolve().parents[1] / "data"))
@@ -91,21 +113,42 @@ def main() -> None:
     print(f"{'technique':18} {'n':>5} {'apps':>4} {'thr':>5} {'F1':>5} {'CV F1':>6}  fold thresholds            agreement  kappa")
     lab = pd.read_csv(data / "llm_labels.csv")
     lab["y"] = (lab.llm_answer == "yes").astype(int)
-    selected = {}
+    strata = pd.read_csv(data / "strata.csv")
+    selected = {}; weighted = {}
     for tech in TECHNIQUES:
         d = lab[lab.technique == tech].reset_index(drop=True)
         t, fb = select(d); cvf, ts = cross_validate(d); selected[tech] = t
         p = decide(d, t)
         print(f"{tech:18} {len(d):5d} {d.app.nunique():4d} {t:5.2f} {fb:5.1f} {cvf:6.1f}  "
               f"{', '.join(f'{x:.2f}' for x in ts):26} {100 * (d.y.values == p).mean():8.1f}  {kappa(d.y.values, p):5.2f}")
+        w = stratum_weights(d, strata)
+        if w is not None:
+            y = d.y.values.astype(bool)
+            fw = np.array([weighted_prf(w, y, decide(d, g))[2] for g in GRID])
+            weighted[tech] = (float(GRID[int(np.argmax(fw))]), weighted_prf(w, y, p))
+        else:
+            weighted[tech] = None
 
     paper = json.loads((data / "thresholds.json").read_text(encoding="utf-8"))
     for tech in TECHNIQUES:
         assert abs(paper[tech] - selected[tech]) < 1e-9, (tech, paper[tech], selected[tech])
     print("Selected thresholds equal thresholds.json.\n")
 
+    print("Weighted by stratum size (N_h / n_h, strata.csv), against the LLM labels")
+    print(f"{'technique':18} {'weighted F1-max thr':>19}  precision / recall / F1 at the selected threshold")
+    for tech in TECHNIQUES:
+        if weighted[tech] is None:
+            print(f"{tech:18} {'n/a':>19}  (a stratum size is missing in strata.csv)")
+        else:
+            tw, (pr, rc, ff) = weighted[tech]
+            print(f"{tech:18} {tw:19.2f}  {pr:.1f} / {rc:.1f} / {ff:.1f}")
+    print()
+
     print(f"Manual validation (B = {a.boot} bootstrap resamples over applications)")
     man = pd.read_csv(data / "manual_labels.csv")
+    unit = ["technique", "app", "class", "method", "n_params"]
+    both = len(lab.merge(man, on=unit))
+    print(f"Methods in both samples (same technique, application, class, name and number of parameters): {both}")
     for tech in TECHNIQUES:
         d = man[man.technique == tech].reset_index(drop=True)
         h = d.manual_label.values.astype(int); l = d.llm_label.values.astype(int)

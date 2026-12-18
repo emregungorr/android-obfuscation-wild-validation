@@ -1,601 +1,601 @@
-method_id,technique,corpus,app,class,method,ensemble_score,stratum_detected,se_decoding_pattern,manual_label,llm_label,manual_note
-K0002,renaming,malware,mw_krono_real_2a14ad20acba89234060d49c53799c612187d6918265befd66a9482e8a301ae8,org.kidney.tolerant.Enjoy3,n1707,0.6605,1,,1,1,
-K0004,renaming,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.morningshine.autocutpaste.EraserActivity,access$1500,0.0043,0,,0,0,
-K0006,renaming,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.backends.android.AndroidGL30,glIsQuery,0.0252,0,,0,0,
-K0008,renaming,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.views.text.ShowHidePasswordEditText,a,0.9483,1,,1,1,
-K0010,renaming,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,okhttp3.internal.cache.DiskLruCache$2,<init>,0.0215,0,,0,0,
-K0012,renaming,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,org.apache.http.impl.io.SessionInputBufferImpl,<init>,0.0216,0,,0,0,
-K0014,renaming,benign,bw_apkpure_Comi_____ 1.0.9 (50),com.bumptech.glide.c.c.a.a,<clinit>,0.9616,1,,1,1,
-K0018,renaming,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.lutongnet.ott.lib.animation.multi.UpDownTextView,startAutoScroll,0.0135,0,,0,0,
-K0022,renaming,benign,bw_apkpure_Airlift_____V1.2.56,b.f.a.a,a,0.9784,1,,1,1,
-K0029,renaming,benign,bw_apkpure_Ayah_____V5.3.0-p1,e.b.w.g.e,<init>,0.9688,1,,1,1,
-K0033,renaming,malware,mw_krono_real_26d9b03afb19e720ecd101beca1fd09331160655a5d9ba1f5cc3ec8abf2366cc,com.fasterxml.jackson.databind.type.MapLikeType,withContentTypeHandler,0.0225,0,,0,0,
-K0038,renaming,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,com.everyday.compass.ctrl,XDZAAcEWigQalUaJ,0.4536,1,,1,1,
-K0041,renaming,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.download.DownloadCourse,getCourseId,0.0017,0,,0,0,
-K0049,renaming,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.appodeal.ads.c.f,onAdDismissed,0.1767,0,,1,1,
-K0054,renaming,benign,bw_apkpure_Artecture_____V5.2.0.4,com.samsung.android.sdrawing.sdk.network.a.a,a,0.9206,1,,1,1,
-K0059,renaming,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.appodeal.ads.utils.s$a,setReceiveBufferSize,0.8506,1,,1,1,
-K0063,renaming,benign,bw_apkpure_Bitcoin Wallet_____V7.61,org.bouncycastle.math.raw.Nat192,gte,0.8933,1,,0,0,
-K0070,renaming,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.WebRequest,createUri,0.0448,0,,0,0,
-K0072,renaming,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,com.baidu.location.LocationClientOption,setSema,0.0187,0,,0,0,
-K0075,renaming,benign,bw_apkpure_BikeWale_____V2.5.1,a.a.c.a.f,getIntrinsicHeight,0.7656,1,,1,1,
-K0076,renaming,benign,bw_apkpure_Blue Bird MDT Driver 2.0_____V2.7.4,server.flow.inst.FlowNode,getCode,0.006,0,,0,0,
-K0078,renaming,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,com.baidu.location.a.k,a,0.9929,1,,1,1,
-K0079,renaming,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.mobileanjian.ipc.share.proto.Ipc$ReturnValue$Builder,setValLong,0.0356,0,,0,0,
-K0080,renaming,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.die.idb.a.z,f,0.9112,1,,1,1,
-K0081,renaming,benign,bw_apkpure_BlueDriver_____ 6.12.2 (201),com.zopim.android.sdk.chatlog.ZopimChatLogFragment$4,<init>,0.137,0,,1,1,
-K0082,renaming,benign,bw_apkpure_AJ Forum_____V1.6,com.urbanairship.messagecenter.ImageLoader,access$100,0.0024,0,,0,0,
-K0087,renaming,benign,bw_apkpure_AIO Launcher_____V2.2.12,ru.execbit.aiolauncher.models.CalEvent,component2,0.0119,0,,0,0,
-K0092,renaming,malware,mw_krono_real_67bf73a6743cdee17247fb1699ccdb72665767f225ceee9d538f0c4124c142aa,com.ranch.agony.Global0,n1025,0.4406,1,,1,1,
-K0093,renaming,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.appodeal.ads.ay,d,0.8491,1,,1,1,
-K0094,renaming,malware,mw_krono_real_c6ad8bc42827f0af8a54f0c3e67ad7428476578d778a578df20460991179fde3,com.query.aiqiyi.fragment.HomeHotFragment,c,0.9921,1,,1,1,
-K0095,renaming,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.Aid_javaCode,<init>,0.8713,1,,1,1,
-K0097,renaming,benign,bw_apkpure_Clonapp Messenger_____VClonapp_1.9.4,com.a.a.c.d.a.j,<clinit>,0.9387,1,,1,1,
-K0104,renaming,benign,bw_apkpure_Chrome Nails_____V1.4.2,com.squareup.picasso.BitmapHunter$1,initialValue,0.1912,0,,0,0,
-K0105,renaming,malware,mw_krono_real_e8d03c36313ecd4f33029f7b914858c290ddb8a62f7c1d892e4dae1715d30303,com.nostra13.universalimageloader.core.LoadAndDisplayImageTask,isViewReused,0.0884,0,,0,0,
-K0106,renaming,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,jfcahnfrjk.gckgroajkmdbzmathyck.rcglnobmejhujkc.pphxdfyekttmadwjolx.Zcaughtcoil,construct,0.0625,0,,1,1,
-K0119,renaming,malware,mw_krono_real_22d97d1b6d40ee21ea3a051ab6d6f34414fad87c94f33dbbc1408807501adb88,e.a.a.a.a.b.d,e,0.9921,1,,1,1,
-K0121,renaming,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.yandex.metrica.YandexMetricaConfig$Builder,setCollectInstalledApps,0.6344,1,,1,1,
-K0127,renaming,benign,bw_apkpure_1Q_____V1.87,com.facebook.appevents.AppEventsLogger$ProductAvailability,<clinit>,0.0124,0,,0,0,
-K0129,renaming,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.umeng.analytics.Gender,transGender,0.871,1,,1,1,
-K0132,renaming,benign,bw_apkpure_Coin_____V2.17.1,zendesk.support.SupportSdkStartupProvider,onStartUp,0.0128,0,,0,0,
-K0138,renaming,benign,bw_apkpure_Canny_____ 5.0 (5005),org.opencv.features2d.BRISK,create,0.0189,0,,0,0,
-K0139,renaming,benign,bw_apkpure_Dazz Cam_____V1.0.1,com.a.a.c.c.u,b,0.9503,1,,1,1,
-K0140,renaming,malware,mw_krono_real_7dd71f75105d97d6bbeb6e805a850790eff7ad5d4a223150e446300c64aeb66d,ch.boye.httpclientandroidlib.entity.mime.HttpRFC6532Multipart,formatMultipartHeader,0.0272,0,,0,0,
-K0143,renaming,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,com.beacon.drill.app,DWWVperNEqWDuRjS,0.4217,1,,1,1,
-K0150,renaming,benign,bw_apkpure_+Download 4 Instagram Twitter_____V5.40,com.bumptech.glide.load.p.g.c,onBoundsChange,0.9179,1,,1,1,
-K0151,renaming,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,io.reactivex.internal.operators.flowable.FlowableWindowTimed$WindowExactUnboundedSubscriber,drainLoop,0.0448,0,,0,0,
-K0153,renaming,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.umeng.commonsdk.framework.d,g,0.974,1,,1,1,
-K0155,renaming,malware,mw_krono_real_981ec345470598f1e85f9207e9e2f9ff8574abdd35cc196b0061f6a415e719ec,yflyfij.tdtmtifcaraoux.riomitmwxdcwoafmqrrypqml.Nfileboy,c,0.9854,1,,1,1,
-K0157,renaming,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,txreagrnnkihfqfmxmpnue.wpiejgtkhbbbrqlzonault.nraximlexftzessfyuznym.Gtypicalderive,emptySet,0.0154,0,,1,1,
-K0160,renaming,benign,bw_apkpure_2nr_____V1.0.35.x64,f.a.a.a.a.k,<init>,0.9943,1,,1,1,
-K0162,renaming,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.rkuetymn.vsoobrno213830.AdView,loadRichMediaAd,0.6567,1,,1,1,
-K0168,renaming,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.geofence.DeliveryStatusNative,getCPtr,0.0422,0,,0,0,
-K0169,renaming,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.mopub.common.event.EventDispatcher,<init>,0.0121,0,,0,0,
-K0176,renaming,benign,bw_apkpure_Assistive Touch_____V1.5.3.13.11,c.c.b.b.b.e.g,createFromParcel,0.7665,1,,1,1,
-K0177,renaming,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),a.b.f.a.i0,a,0.9318,1,,1,1,
-K0181,renaming,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,org.apache.commons.mail.resolver.DataSourceFileResolver,<init>,0.006,0,,0,0,
-K0183,renaming,benign,bw_apkpure_Camera To PDF Scanner_____V2.1.6,com.itextpdf.text.pdf.parser.Subpath,getStartPoint,0.0149,0,,0,0,
-K0184,renaming,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,b.c.f.c,e,0.9955,1,,1,1,
-K0186,renaming,benign,bw_apkpure_Claro Club_____ 2.0.0 (6200000),org.apache.cordova.whitelist.WhitelistPlugin,setAllowedIntents,0.0143,0,,0,0,
-K0189,renaming,benign,bw_apkpure_AlAwail Prayer Times - Assalatu Noor (Free)_____V1.2.4.8,com.bumptech.glide.load.engine.af,toString,0.6279,1,,1,1,
-K0191,renaming,benign,bw_apkpure_Chat Styles_____V6.0,e.b.b.b.m.a$a,onAnimationEnd,0.99,1,,1,1,
-K0192,renaming,benign,bw_apkpure_7 Ways Navigator_____ 1.82.1308 (13080003),com.navikey.seven_ways.Device,access$100,0.0053,0,,0,0,
-K0193,renaming,benign,bw_apkpure_Aksara Jawa - Nulis Aksara Jawa _ Ketik & Konversi_____V4.0.7,com.onesignal.NotificationExtenderService,onHandleWork,0.0271,0,,0,0,
-K0195,renaming,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.myphone.Notifications$QueueStatistics,access$108302,0.0129,0,,0,0,
-K0196,renaming,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.facebook.internal.FileLruCache$1,<init>,0.0154,0,,0,0,
-K0201,renaming,benign,bw_apkpure_Create apps fast with beautiful design and no code_____ 7.3 (394),com.ansca.corona.CoronaEnvironment,<init>,0.3134,0,,0,0,
-K0202,renaming,benign,bw_apkpure_4D Live Wallpaper_____ 1.3.1 (12),e.e.a.b.d,k,0.9954,1,,1,1,
-K0204,renaming,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.my.target.core.providers.a,getData,0.1858,0,,1,1,
-K0206,renaming,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber8,n217,0.5119,1,,1,1,
-K0210,renaming,malware,mw_krono_real_b9c4d89e219a0c264c9c5bd3bf0c91525d4e778d533c360fa8e77e799c4fd5d0,sys.power.sys.AutoStartUp,<init>,0.2482,0,,1,1,
-K0211,renaming,benign,bw_apkpure_Bookshelf_____V9.0.1,e.b.n.h.f,a,0.9872,1,,1,1,
-K0216,renaming,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.bumptech.glide.load.engine.bitmap_recycle.LruBitmapPool,get,0.0059,0,,0,0,
-K0217,renaming,benign,bw_apkpure_AndroXLS_____V6.1.8,com.googlecode.concurrenttrees.common.LazyIterator,<init>,0.0189,0,,0,0,
-K0220,renaming,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,rx.Scheduler,<init>,0.3735,1,,0,0,
-K0222,renaming,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.lidroid.xutils.task.Priority,<init>,0.243,0,,0,0,
-K0224,renaming,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.b.b.m.d30,a,0.9735,1,,1,1,
-K0234,renaming,benign,bw_apkpure_Art Camera -Cartoon Pencil Sketch Art Effect Photo_____V3.0,a.b.c.g.c,a,0.9713,1,,1,1,
-K0235,renaming,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.yandex.metrica.impl.ob.ah,a,0.9791,1,,1,1,
-K0238,renaming,benign,bw_apkpure_Asana_____V6.11.2,com.asana.datastore.models.ae,e,0.9663,1,,1,1,
-K0239,renaming,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.manateeworks.BarcodeScanner$MWResults,getResult,0.0223,0,,0,0,
-K0457,control_flow,benign,bw_apkpure_Bookshelf_____V9.0.1,b.e.a.j.e$d,<clinit>,0.0125,0,,0,0,
-K0459,control_flow,benign,bw_apkpure_Ambience_____V1.30.1,c.b.a.t.c,<clinit>,0.0008,0,,0,0,
-K0462,control_flow,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,com.everyday.compass.ctrl,UWQpqqLcDlOlXJaB,0.6661,1,,1,1,
-K0463,control_flow,benign,bw_apkpure_BlueDriver_____ 6.12.2 (201),com.crashlytics.android.answers.AnswersEventsHandler$5,run,0.4788,1,,0,0,
-K0464,control_flow,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,com.beacon.drill.ctrl,onStartCommand,0.3324,1,,1,1,
-K0466,control_flow,malware,mw_krono_real_b3d586b76859526870b16a0aed8b7ce2cf9b67a1e286b44b4bcb036d077f3e4c,b.a.a.s,XyhfCsMvreizWdqU,1.0,1,,1,1,
-K0470,control_flow,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.p5,<init>,0.0103,0,,0,0,
-K0478,control_flow,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.vungle.publisher.tj,<clinit>,0.427,1,,0,0,
-K0479,control_flow,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,okhttp3.internal.framed.Hpack$Reader,evictToRecoverBytes,0.0176,0,,0,0,
-K0480,control_flow,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,a.a.a,a,0.9718,1,,1,1,
-K0481,control_flow,benign,bw_apkpure_cliQ_____ 2.0 (603),org.joda.time.tz.FixedDateTimeZone,toTimeZone,0.0299,0,,0,0,
-K0484,control_flow,benign,bw_apkpure_Coinhako_____V1.16.2,com.coinhako.android.awr,isGooglePlayServicesAvailable,0.015,0,,0,0,
-K0486,control_flow,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.iflytek.thirdparty.E$2,a,0.0158,0,,0,0,
-K0488,control_flow,benign,bw_apkpure_Abs Workout_____V1.0.1,abi,a,0.458,1,,0,0,
-K0495,control_flow,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.tencent.smtt.export.external.extension.proxy.ProxyWebViewClientExtension,onSetButtonStatus,0.0118,0,,0,0,
-K0497,control_flow,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,bsh.BSHAllocationExpression,constructWithClassBody,0.0417,0,,0,0,
-K0498,control_flow,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.Meteosolutions.Meteo3b.fragment.media.PhotoFragment$MyPagerAdapter,isViewFromObject,0.4148,1,,0,0,
-K0499,control_flow,benign,bw_apkpure_Baxi Thermostat_____V2.34.1,com.fasterxml.jackson.databind.jsontype.impl.AsArrayTypeDeserializer,deserializeTypedFromScalar,0.0474,0,,0,0,
-K0501,control_flow,benign,bw_apkpure_Aoun_____V3.0.86,com.onesignal.OneSignal,runGetTags,0.7713,1,,0,0,
-K0503,control_flow,malware,mw_krono_real_3684981feac175b9dd8d538cd1963565e865f47dc08416a040297f316bff7ebe,com.everyday.compass.app,pZusNNTculJrJpXV,0.6561,1,,1,1,
-K0506,control_flow,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,com.beacon.drill.ma,<init>,0.6776,1,,1,1,
-K0507,control_flow,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.startapp.android.publish.list3d.a$a,doInBackground,0.0185,0,,1,1,
-K0509,control_flow,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.dataeye.sdk.api.app.DCError,reportError,0.3674,1,,0,0,
-K0511,control_flow,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.c.a.a.d,m,0.0062,0,,0,0,
-K0512,control_flow,malware,mw_krono_real_2a14ad20acba89234060d49c53799c612187d6918265befd66a9482e8a301ae8,org.kidney.tolerant.Enjoy2,n2161,0.0169,0,,1,1,
-K0516,control_flow,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,org.jsoup.nodes.Element,insertChildren,0.1141,0,,0,0,
-K0517,control_flow,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,b.a.d.a.a.b$a,c,0.301,1,,0,0,
-K0520,control_flow,malware,mw_krono_real_b6534569c66b247263e086f3d0141b3f1e2b86c69423379fe8eb0480ce2123f2,com.sgdlcuti.sgdlcuti.ZqzsjfvmylPh,<init>,0.5044,1,,0,0,
-K0522,control_flow,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,rx.internal.util.InternalObservableUtils$ReplaySupplierTime,<init>,0.0,0,,0,0,
-K0523,control_flow,benign,bw_apkpure_Assistive Touch_____V1.5.3.13.11,b.f.e.e,b,0.3005,1,,0,0,
-K0525,control_flow,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,pxfjndchlbifb.Qwireboard,comparator,0.0003,0,,0,0,
-K0529,control_flow,benign,bw_apkpure_Clickmate_____V3.4.0,io.github.inflationx.calligraphy3.Calligraphy,getStyleForTextView,0.4847,1,,0,0,
-K0530,control_flow,malware,mw_krono_real_3123ec707141c44f24eb65677dd14a80985a658d04ebf145e05c9e053faf534f,com.chest.golf.b,b,0.0197,0,,0,0,
-K0531,control_flow,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,b.a.a.f,a,0.9768,1,,1,1,
-K0535,control_flow,benign,bw_apkpure_BimmerCode_____V2.16.0-6315,com.amazonaws.util.VersionInfoUtils,<clinit>,0.0001,0,,0,0,
-K0538,control_flow,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.zero.iad.core.config.TAdManager,init,0.4589,1,,0,0,
-K0541,control_flow,benign,bw_apkpure_Backgrounds (HD Wallpapers)_____V2.6.6,b.v,a,0.0362,0,,0,0,
-K0545,control_flow,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,okhttp3.ConnectionPool,connectionBecameIdle,0.0146,0,,0,0,
-K0546,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.tripinsight.SwigWeightUnit,FromWeightUnit,0.0039,0,,0,0,
-K0548,control_flow,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.qr.CameraUtils,getCameraInstance,0.3025,1,,0,0,
-K0549,control_flow,benign,bw_apkpure_Brain Waves_____V5.9.1,io.realm.t,b,0.7059,1,,0,0,
-K0558,control_flow,benign,bw_apkpure_Connexx Smart Remote_____V2.60.1.207,com.adobe.mobile.Analytics,clearQueue,0.4975,1,,0,0,
-K0559,control_flow,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),jq,a,0.312,1,,0,0,
-K0560,control_flow,benign,bw_apkpure_Cooking Games_____ 1.13 (55),com.unity3d.ads.api.Cache,getMetaData,0.0231,0,,0,0,
-K0562,control_flow,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.badlogic.gdx.graphics.a.g.a.c,a,0.3953,1,,0,0,
-K0563,control_flow,benign,bw_apkpure_Create apps fast with beautiful design and no code_____ 7.3 (394),com.ansca.corona.ViewManager$2,run,0.3001,1,,0,0,
-K0567,control_flow,benign,bw_apkpure_Aoun_____V3.0.86,com.uxcam.internals.ea,<init>,0.0002,0,,0,0,
-K0569,control_flow,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ff,e,0.3916,1,,0,0,
-K0573,control_flow,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,b.a.a.i$a,onTransact,0.9644,1,,1,1,
-K0578,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.joda.time.format.PeriodFormatter,isParser,0.3591,1,,0,0,
-K0579,control_flow,benign,bw_apkpure_Cardio Ex_____V0.0.10,bo.app.fm,<init>,0.0002,0,,0,0,
-K0582,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.marioherzberg.easyfit.n,a,0.0038,0,,0,0,
-K0583,control_flow,benign,bw_apkpure_AntiPhone_____V3.2.13,okhttp3.internal.e.g$1,c,0.3551,1,,0,0,
-K0584,control_flow,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,b.b.b.a.e.a.a,e,0.3977,1,,0,0,
-K0588,control_flow,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,com.beacon.drill.mp,EZucRrxFPLIRyoFG,1.0,1,,1,1,
-K0593,control_flow,malware,mw_krono_real_63d4ac6493822c4f9fa069e385eb4870bf03418cbe7262f632593396fa09492b,com.app.mioetbsbiob.f,e,0.0102,0,,0,0,
-K0595,control_flow,benign,bw_apkpure_Abs Workout_____V1.18,com.b.a.c.c,a,0.3002,1,,0,0,
-K0596,control_flow,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.amazon.device.ads.UserAgentManager$1,<init>,0.0,0,,0,0,
-K0599,control_flow,benign,bw_apkpure_Code de la route 2020_____V1.7.3,c.m.x.a.gv.ba$d,<init>,0.0084,0,,0,0,
-K0600,control_flow,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.umeng.commonsdk.proguard.aq$a,<init>,0.0001,0,,0,0,
-K0605,control_flow,benign,bw_apkpure_1Q_____V1.87,com.facebook.share.internal.ShareFeedContent$Builder,setLinkName,0.0002,0,,0,0,
-K0606,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),lecho.lib.hellocharts.model.ColumnChartData,setFillRatio,0.012,0,,0,0,
-K0611,control_flow,malware,mw_krono_real_a78ca4c9d186dd37d13a2570f38730897a863e9c1d439869c1ef9fae7be9a61a,com.sun.mail.pop3.POP3Folder,getPermanentFlags,0.0004,0,,0,0,
-K0623,control_flow,benign,bw_apkpure_8k Full HD Video Camera_____V81.80,net.sourceforge.opencamera.ScriptC_histogram_adjust,get_hdr_alpha,0.0011,0,,0,0,
-K0627,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,m.framework.ui.widget.asyncview.BitmapProcessor$ManagerThread,access$0,0.0003,0,,0,0,
-K0629,control_flow,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.facebook.ads.internal.adapters.k,a,0.3032,1,,0,0,
-K0632,control_flow,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.a.a.d,b,0.0209,0,,0,0,
-K0635,control_flow,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.dataeye.sdk.a.a,g,0.0474,0,,0,0,
-K0640,control_flow,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.appodeal.ads.c.i$2,<init>,0.0,0,,0,0,
-K0644,control_flow,malware,mw_krono_real_60d598b81c6d29ddd03c69abd50513d63883e6b1cbd7552d1318f35f0eb7161c,com.mognaeod.tsodnloe.HSeOaIi,rFqefV,0.3662,1,,1,1,
-K0658,control_flow,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,com.beacon.drill.ctrl,XoTrAOMBRCYqwPhP,0.6623,1,,1,1,
-K0664,control_flow,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.c,rnfIuOMMEkrJjCIR,0.9705,1,,1,1,
-K0665,control_flow,malware,mw_krono_real_894c34351e6dc5096f637b79c095453f9ab00781d89ae06f024a0ed6cb3c8fdc,com.a.a.d.a,c,0.0496,0,,0,0,
-K0670,control_flow,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.http2.Http2Stream,<clinit>,0.4365,1,,0,0,
-K0675,control_flow,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,com.beacon.drill.eh$b,iGcTkACAUXdihiXC,0.986,1,,1,1,
-K0677,control_flow,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,d.a.a.c,<clinit>,0.011,0,,0,0,
-K0680,control_flow,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.a.h,a,0.4055,1,,0,0,
-K0681,control_flow,benign,bw_apkpure_Dark Sky_____V3.3.0,com.mousebird.maply.OSMVectorTilePager,clear,0.0006,0,,0,0,
-K0685,control_flow,benign,bw_apkpure_Backgrounds (HD Wallpapers)_____V2.6.6,com.cm.kinfoc.b.b,a,0.4219,1,,0,0,
-K0688,control_flow,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.nativeads.MoPubStreamAdPlacer,registerAdRenderer,0.3818,1,,0,0,
-K0691,string_encryption,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,b.a.a.m,run,0.9687,1,decoder_call,1,1,
-K0692,string_encryption,benign,bw_apkpure_Audio Elements Demo_____V1.5.3,b.a.c.c,<init>,0.8623,1,,0,0,
-K0693,string_encryption,malware,mw_krono_real_91947967d823f5fb5aeefd094f70a0a5e977fddc21cf368df8298435ffd1caf5,com.evernote.android.job.util.support.XmlUtils,readFloatAttribute,0.0234,0,,0,0,
-K0694,string_encryption,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,b.a.a.e,a,0.8913,1,decoder_call,1,1,
-K0695,string_encryption,benign,bw_apkpure_ASUS AiCam_____V2.0.71.0,com.bumptech.glide.c.b.a.j,a,0.0408,0,,0,0,
-K0696,string_encryption,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),a.b.f.a.j,s,0.6807,1,,0,0,
-K0697,string_encryption,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.platform.Jdk9Platform,buildIfSupported,0.0175,0,,0,0,
-K0698,string_encryption,benign,bw_apkpure_Camera One_____V43,shu.galaxy.camera.PrefActivity,d,0.0274,0,,0,0,
-K0699,string_encryption,malware,mw_krono_real_fdc58796dcc3e7be3d5e450251b72729d2d9e95548a6f66f8f3b6eaf2ad14e82,com.baidu.location.a.m,b,0.0443,0,,0,0,
-K0700,string_encryption,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.facebook.ads.internal.server.a,a,0.716,1,,1,1,
-K0701,string_encryption,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,com.everyday.compass.eh,b,0.684,1,decoder_call,1,1,
-K0702,string_encryption,benign,bw_apkpure_2nr_____V1.0.35.x64,f.a.a.a.k.h,a,0.6478,1,,0,0,
-K0703,string_encryption,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.android.publish.inappbrowser.a,A,0.0377,0,,0,0,
-K0704,string_encryption,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,b.a.a.l,a,0.9718,1,decoder_call,1,1,
-K0705,string_encryption,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,b.a.a.a,h,0.8823,1,decoder_call,1,1,
-K0706,string_encryption,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.u,run,0.9749,1,decoder_call,1,1,
-K0707,string_encryption,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.holly.marge.b.b,a,0.0103,0,,0,0,
-K0708,string_encryption,benign,bw_apkpure_Airlift_____V1.2.56,e.a.a.a.n.e.h,a,0.8502,1,,0,0,
-K0709,string_encryption,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,com.sdk.e.i,c,0.0396,0,,0,0,
-K0710,string_encryption,malware,mw_krono_real_3684981feac175b9dd8d538cd1963565e865f47dc08416a040297f316bff7ebe,b.a.a.j,c,0.9522,1,decoder_call,1,1,
-K0711,string_encryption,malware,mw_krono_real_2e2de3535e80fcc7a685ccd79718eca574b811cabaaa30d100d1b1612040ab88,cnixtcohhqox.hlkup.rftco.API.b.d,a,0.0717,0,,0,0,
-K0712,string_encryption,malware,mw_krono_real_e8d03c36313ecd4f33029f7b914858c290ddb8a62f7c1d892e4dae1715d30303,com.bumptech.glide.Priority,<clinit>,0.0005,0,,0,0,
-K0713,string_encryption,benign,bw_apkpure_bimmer-tool (BTool) Lite_____V2.145-lite,pl.pw.edek.ecu.dme.msd8x.MSD80,noxRegenRequest,0.5599,0,,0,0,
-K0714,string_encryption,benign,bw_apkpure_Best Piano_____ 5.0 (69),com.bumptech.glide.load.engine.a.k,c,0.0183,0,,0,0,
-K0715,string_encryption,benign,bw_apkpure_Accurate Compass_____V2.0.5,o.hz,<clinit>,0.6561,1,,0,0,
-K0716,string_encryption,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p77a3150f.p66e95f79,matchEntire,0.9642,1,decoder_call,1,1,
-K0717,string_encryption,malware,mw_krono_real_7dd71f75105d97d6bbeb6e805a850790eff7ad5d4a223150e446300c64aeb66d,org.voicer.progged.breached.reemerged.Wb,A,0.9401,1,decoder_call,1,1,
-K0718,string_encryption,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.testfairy.e.f.a,a,0.0211,0,,0,0,
-K0719,string_encryption,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,com.beacon.drill.mp$a,a,0.9766,1,decoder_call,1,1,
-K0720,string_encryption,benign,bw_apkpure_Apowersoft Screen Recorder_____V1.6.8.7,com.apowersoft.screenrecord.activity.VideoPlayerActivity2,a,0.6953,1,,0,0,
-K0721,string_encryption,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.iab.omid.library.inmobi.adsession.VerificationScriptResource,createVerificationScriptResourceWithoutParameters,0.0389,0,,0,0,
-K0722,string_encryption,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.moat.analytics.mobile.inm.f,a,0.7294,1,,0,0,
-K0723,string_encryption,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.share.mvp.presenter.AppVersionUpdatePresenter,onErrorResponse,0.0095,0,,0,0,
-K0724,string_encryption,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.s5.f$a,run,0.8636,1,,0,0,
-K0725,string_encryption,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.squareup.picasso.Request$Builder,centerInside,0.0013,0,,0,0,
-K0726,string_encryption,benign,bw_apkpure_BZ Reminder_____V2.6.2,a.a.a.o.h,toString,0.8035,1,,0,0,
-K0727,string_encryption,benign,bw_apkpure_Change photo background_____V1.0.16,com.crashlytics.android.c.ag,b,0.0985,0,,0,0,
-K0728,string_encryption,benign,bw_apkpure_Cymath_____V2.39,com.cymath.cymath.a.a.d,a,0.1289,0,,0,0,
-K0729,string_encryption,benign,bw_apkpure_AlReader_____V1.931910300,org.apache.commons.codec.net.QCodec,doEncoding,0.0,0,,0,0,
-K0730,string_encryption,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ns1,a,0.8841,1,,0,0,
-K0731,string_encryption,malware,mw_krono_real_b3d586b76859526870b16a0aed8b7ce2cf9b67a1e286b44b4bcb036d077f3e4c,b.a.a.q,a,0.9739,1,decoder_call,1,1,
-K0732,string_encryption,benign,bw_apkpure_Decision Roulette_____V3.0.71,es.treebit.AndroidFilePicker.AndroidFilePicker,URI2Path3,0.0247,0,,0,0,
-K0733,string_encryption,benign,bw_apkpure_bimmer-tool (BTool) Lite_____V2.145-lite,pl.pw.edek.interf.ecu.Ds2KwpErrorMemoryHandler,clearEmCmd,0.7333,1,,0,0,
-K0734,string_encryption,benign,bw_apkpure_BZ Reminder_____V2.6.2,com.mopub.common.Preconditions$NoThrow,checkNotNull,0.0137,0,,0,0,
-K0735,string_encryption,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.sun.mail.pop3.DefaultFolder,expunge,0.0,0,,0,0,
-K0736,string_encryption,benign,bw_apkpure_Benz S600 Drift Simulator_____V3.2,com.android.vending.billing.IInAppBillingService$Stub,onTransact,0.0456,0,,0,0,
-K0737,string_encryption,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.squareup.okhttp.internal.framed.Http2$Reader,readConnectionPreface,0.0306,0,,0,0,
-K0738,string_encryption,malware,mw_krono_real_5284fa644f761e15c5ff181027788a0bf63669681baab5911d7793a89bc52815,com.a.a.a.b.g$aq$1,b,0.9716,1,,0,0,
-K0739,string_encryption,malware,mw_krono_real_23879dc71709cf1af6ee2c782e5d82dcfdff767677eef07d8673f3ca8a2f3237,com.lhsmuli.tiersxg.clmcikuhm,ilgyltixo,0.753,1,,1,0,
-K0740,string_encryption,benign,bw_apkpure_30 Day Home Workout_____V5.9,b.f,d,0.0353,0,,0,0,
-K0741,string_encryption,malware,mw_krono_real_a232e3ba618ae72ad57ec85dccacfa8e3b0465c342277125092e684e7a2ca7a4,ru.hypothesis.distance.Loyalty,b,0.0704,0,,0,0,
-K0742,string_encryption,benign,bw_apkpure_Dazz Cam_____V1.0.1,kgs.com.glitchvideoeffects.billingold.c,h,0.8553,1,,0,0,
-K0743,string_encryption,benign,bw_apkpure_Chemistry_____V2.11,io.realm.m0,b,0.0089,0,,0,0,
-K0744,string_encryption,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,b.a.a.e,<init>,0.9935,1,decoder_call,1,1,
-K0745,string_encryption,benign,bw_apkpure_Alexandra - Scary Stories Chat 2_____V1.1.0.6,com.unity3d.player.h,onRequestPermissionsResult,0.0254,0,,0,0,
-K0746,string_encryption,benign,bw_apkpure_Bass Booster &EQ Music Player_____V1.7.8,com.ijoysoft.music.model.equalizer.f,a,0.8328,1,,0,0,
-K0747,string_encryption,benign,bw_apkpure_Cooking World - Food Fever & Restaurant Craze_____ 1.12 (31),com.facebook.applinks.AppLinkData,fetchDeferredAppLinkData,0.0335,0,,0,0,
-K0748,string_encryption,benign,bw_apkpure_BikeWale_____V2.5.1,com.bikewale.app.utils.Utils,<clinit>,0.0408,0,,0,0,
-K0749,string_encryption,malware,mw_krono_real_4b672ec76c50ca4754f6b87333b030430ad06122a27ea713cbc7bae0dbae2ad2,okio.RealBufferedSource,indexOf,0.133,0,,0,0,
-K0750,string_encryption,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.coc,m,0.7427,1,decoder_call,0,0,
-K0751,string_encryption,benign,bw_apkpure_ABCmouse.com_____V7.27.1,com.unity3d.player.GoogleVrProxy,a,0.0221,0,,0,0,
-K0752,string_encryption,benign,bw_apkpure_3D Kitchen Design for IKEA_ Room Interior Planner_____ 931 (2976),com.androidnative.features.social.fb.FBAppRequestCompleteListner,onComplete,0.0321,0,,0,0,
-K0753,string_encryption,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.unity3d.player.i,b,0.2746,0,,0,0,
-K0754,string_encryption,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.Kcoindesert,a,0.9382,1,,0,0,
-K0755,string_encryption,benign,bw_apkpure_Car Key Lock Remote Simulator_____V1.11.1,c.b.d.d.a,a,0.9384,1,,0,0,
-K0756,string_encryption,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),net.fortuna.ical4j.model.Calendar,a,0.6827,1,,0,0,
-K0757,string_encryption,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),d.b.i0,a,0.9409,1,,0,0,
-K0758,string_encryption,benign,bw_apkpure_AlAwail Prayer Times - Assalatu Noor (Free)_____V1.2.4.8,awail.compass_lib.compass._2D.a,b,0.8397,1,,0,0,
-K0759,string_encryption,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,gbimhg.Bdisplayflock,nextResponseBodyConverter,0.0001,0,,0,0,
-K0760,string_encryption,benign,bw_apkpure_3d Home designs layouts_____V9.3,c.c.b.b.b.k,a,0.9358,1,,0,0,
-K0761,string_encryption,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.inmobi.rendering.RenderView,h,0.3864,0,,0,0,
-K0762,string_encryption,benign,bw_apkpure_Asana_____V6.11.2,com.asana.ui.f.ba,b,0.0779,0,,0,0,
-K0763,string_encryption,malware,mw_krono_real_a63c36c31aeec880a7ab05a5993718825aaee5b37923ed6900947b787cd8fa9d,sys.power.sys.MainActivity$b$34,run,0.6299,1,,0,0,
-K0764,string_encryption,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,org.apache.http.conn.MultihomePlainSocketFactory,isSecure,0.0,0,,0,0,
-K0765,string_encryption,benign,bw_apkpure_4D Live Wallpaper_____ 1.3.1 (12),e.c.a.c.wa,e,0.8623,1,,0,0,
-K0766,string_encryption,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,com.umeng.message.UTrack,c,0.0397,0,,0,0,
-K0767,string_encryption,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,b.a.a.h,a,0.9588,1,decoder_call,1,1,
-K0768,string_encryption,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.mb.num.c.g,a,0.9615,1,decoder_call,1,1,
-K0769,string_encryption,benign,bw_apkpure_AIO Launcher_____V2.2.12,rm,a,0.8693,1,decoder_call,0,0,
-K0770,string_encryption,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.inmobi.ads.bc,<init>,0.0345,0,,0,0,
-K0771,control_flow,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,com.beacon.drill.ctrl,yhswbkQysPNyZNzL,0.6588,1,,1,1,
-K0772,control_flow,benign,bw_apkpure_3DMap. 3D Modeling textures 4 game and home design_____VLite 3.739,com.portable3d.okt.a3dmap1.c.b.b,G,0.5878,1,,0,0,
-K0773,control_flow,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.mopub.mraid.MraidJavascriptCommand$4,requiresClick,0.2948,0,,0,0,
-K0774,control_flow,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.l,FybWmKxPurtzLVen,0.6661,1,,1,1,
-K0775,control_flow,benign,bw_apkpure_Beauty tips_____V3.0.86,c.b.b.a.f.i.s6,next,0.0234,0,,0,0,
-K0776,control_flow,benign,bw_apkpure_Car Key Lock Remote Simulator_____V1.11.1,c.b.b.a.h.a.sf,e,0.5157,1,,0,0,
-K0777,control_flow,malware,mw_krono_real_8aaffc759dd63fe53215625f6df956376fcc0efc080b6f21a38dda6d1addf11e,com.sun.mail.smtp.SMTPOutputStream,ensureAtBOL,0.0106,0,,0,0,
-K0778,control_flow,benign,bw_apkpure_Alexandra - Scary Stories Chat 3_____V1.0.0.5,com.android.vending.billing.IInAppBillingService$Stub,asBinder,0.0034,0,,0,0,
-K0779,control_flow,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.lutongnet.ott.lib.pay.interfaces.constant.UpgOrderConstants,<init>,0.0001,0,,0,0,
-K0780,control_flow,malware,mw_krono_real_c36c1067682754406b104290310ad6284c91bf475ca5e9e8a983481fbf7ef775,com.yandex.metrica.impl.utils.CommonUtils,convertListToSpaceDelimitedString,0.3177,1,,0,0,
-K0781,control_flow,malware,mw_krono_real_26d9b03afb19e720ecd101beca1fd09331160655a5d9ba1f5cc3ec8abf2366cc,com.fasterxml.jackson.databind.ser.BeanPropertyWriter,hasNullSerializer,0.3688,1,,0,0,
-K0782,control_flow,benign,bw_apkpure_Blue Bird MDT Driver 2.0_____V2.7.4,org.apache.log4j.Level,toLevel,0.6132,1,,0,0,
-K0783,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.facebook.drawee.drawable.ScalingUtils$ScaleTypeFitEnd,<init>,0.0001,0,,0,0,
-K0784,control_flow,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,b.a.a.l,IXTKLknIYjJQZcDS,0.9686,1,,1,1,
-K0785,control_flow,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,a.a.d,a,0.9641,1,,1,1,
-K0786,control_flow,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,b.a.a.b,c,0.9798,1,,1,1,
-K0787,control_flow,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.hippo.easyrecyclerview.EasyRecyclerView,updateOnScreenCheckedViews,0.0025,0,,0,0,
-K0788,control_flow,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.bitdefender.parentalcontrol.cloud.receivers.BdConnectEventsReceiver,a,0.3205,1,,0,0,
-K0789,control_flow,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.cyjh.elfin.AppContext,onKeyEvent,0.2445,0,,0,0,
-K0790,control_flow,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.course.search.SearchActivity,<clinit>,0.443,1,,0,0,
-K0791,control_flow,malware,mw_krono_real_91947967d823f5fb5aeefd094f70a0a5e977fddc21cf368df8298435ffd1caf5,anywheresoftware.b4a.phone.RingtoneManagerWrapper,access$0,0.0004,0,,0,0,
-K0792,control_flow,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,ki,<clinit>,0.0005,0,,0,0,
-K0793,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.route.SWIGTYPE_p_VehicleAttributeAllowance,<init>,0.0,0,,0,0,
-K0794,control_flow,benign,bw_apkpure_Cooking World_____ 1.03 (10),com.unity3d.ads.device.AdvertisingId$GoogleAdvertisingInfo$GoogleAdvertisingInfoBinder$GoogleAdvertisingInfoImplementation,getId,0.0274,0,,0,0,
-K0795,control_flow,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.zero.iad.core.utils.g,M,0.5127,1,,0,0,
-K0796,control_flow,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.h$a$a,xDtEgXaQRrvJuOBq,0.9932,1,,1,1,
-K0797,control_flow,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,a.a.b,cEASiXejEJmgUmEG,0.9712,1,,1,1,
-K0798,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.amazon.device.ads.eh,e,0.0003,0,,0,0,
-K0799,control_flow,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,a.a.e,ENLueimRuUrNhZLA,0.6785,1,,1,1,
-K0800,control_flow,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.cey,a,0.6288,1,,0,0,
-K0801,control_flow,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.Objects$PropertyInitializer,<init>,0.0001,0,,0,0,
-K0802,control_flow,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,com.squareup.okhttp.internal.FaultHidingSink,flush,0.3354,1,,0,0,
-K0803,control_flow,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,com.aigestudio.wheelpicker.widgets.WheelDatePicker,setMaximumWidthText,0.0005,0,,0,0,
-K0804,control_flow,benign,bw_apkpure_BMI Calculator_____V1.4.10,com.appovo.bmicalculator.ui.common.a.b,a,0.3121,1,,0,0,
-K0805,control_flow,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,io.reactivex.internal.operators.mixed.FlowableConcatMapCompletable$ConcatMapCompletableObserver$ConcatMapInnerObserver,onComplete,0.0002,0,,0,0,
-K0806,control_flow,benign,bw_apkpure_Cupace_____V1.3.5,com.bumptech.glide.load.c.b.a,a,0.5249,1,,0,0,
-K0807,control_flow,benign,bw_apkpure_1Q_____V1.87,com.facebook.appevents.internal.AppEventsLoggerUtility$1,<init>,0.0048,0,,0,0,
-K0808,control_flow,benign,bw_apkpure_4K AMOLED Wallpapers - Live Wallpapers Changer_____V1.4.6.3,b.b.a.b.b,b,0.0474,0,,0,0,
-K0809,control_flow,benign,bw_apkpure_9square_____V4.00.08,com.theartofdev.edmodo.cropper.CropImageView$j,valueOf,0.0013,0,,0,0,
-K0810,control_flow,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ff,c,0.3943,1,,0,0,
-K0811,control_flow,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p45d176a9.p062d4b0a$p3fb64f0c$2,<clinit>,0.9928,1,,1,1,
-K0812,control_flow,benign,bw_apkpure_Brain Waves_____V5.9.1,net.luizmello.brainwaves.app.MainActivity,s,0.0284,0,,0,0,
-K0813,control_flow,benign,bw_apkpure_comico_____V4.0.2,com.nhn.android.nativecode.crash.Ij1jjj1jiIiiI1llIl1,Ilji1l1I1IlilIi11il,0.9364,1,,1,1,
-K0814,control_flow,benign,bw_apkpure_Audio Evolution Mobile Studio TRIAL_____V4.9.8.8,com.extreamsd.aeshared.fr,c,0.0106,0,,0,0,
-K0815,control_flow,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,jc.behavior.message.UserActionReportRequest,setBrowserType1,0.0004,0,,0,0,
-K0816,control_flow,benign,bw_apkpure_30 Day Home Workout_____V5.9,com.ssstudio.thirtydayhomeworkouts.a.f,<init>,0.0073,0,,0,0,
-K0817,control_flow,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.aym,<init>,0.013,0,,0,0,
-K0818,control_flow,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.backends.android.surfaceview.GLSurfaceViewAPI18$EglHelper,getErrorString,0.325,1,,0,0,
-K0819,control_flow,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,com.beacon.drill.app,WFsEGnsFMUffjVXM,0.6561,1,,1,1,
-K0820,control_flow,benign,bw_apkpure_4PDA_____V1.8.15,ru.fourpda.client.Widgets$ScrollingEditText,setFastScrollEnabled,0.0188,0,,0,0,
-K0821,control_flow,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.paycenter.checkout.OrderInfo,getSuggestPay,0.0003,0,,0,0,
-K0822,control_flow,benign,bw_apkpure_Asana_____V6.11.2,org.c.a.h,e,0.4377,1,,0,0,
-K0823,control_flow,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),id.co.dayagroup.alwaysdaya.view.profile.ap,onSuccessResponse,0.0138,0,,0,0,
-K0824,control_flow,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,b.a.a.n,sAWDwAwaiQncyyeR,0.6665,1,,1,1,
-K0825,control_flow,benign,bw_apkpure_Cooking Games_____ 1.13 (55),com.facebook.internal.FileLruCache$ModifiedFile,<init>,0.0,0,,0,0,
-K0826,control_flow,benign,bw_apkpure_Adobe Connect_____V2.6.9,com.adobe.air.AndroidStageText$AndroidStageTextEditText,onTextChanged,0.3284,1,,0,0,
-K0827,control_flow,benign,bw_apkpure_Chat Styles_____V6.0,b.h.m.a$a,onPopulateAccessibilityEvent,0.0001,0,,0,0,
-K0828,control_flow,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),c.f.a.b.h.f.a1,equals,0.0508,0,,0,0,
-K0829,control_flow,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber1$127,run,0.0006,0,,0,0,
-K0830,control_flow,benign,bw_apkpure_Bass Booster &EQ Music Player_____V1.7.8,com.c.a.a.aa,a,0.3173,1,,0,0,
-K0831,control_flow,benign,bw_apkpure_Dark Sky_____V3.3.0,a.a.a.a.g,b,0.0357,0,,0,0,
-K0832,control_flow,benign,bw_apkpure_Chemistry_____V2.11,b.h.j.a$a$a,a,0.0002,0,,0,0,
-K0833,control_flow,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.appodeal.ads.e.k,a,0.102,0,,0,0,
-K0834,control_flow,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.appodeal.ads.az,e,0.4507,1,,0,0,
-K0835,control_flow,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.a.a.c.c.d$a,a,0.555,1,,0,0,
-K0836,control_flow,benign,bw_apkpure_AndroXLS_____V6.1.8,net.lingala.zip4j.io.SplitOutputStream,write,0.3664,1,,0,0,
-K0837,control_flow,benign,bw_apkpure_Add Reminder_____V1.66,com.appbrain.c.Q,a,0.3109,1,,0,0,
-K0838,control_flow,benign,bw_apkpure_1Q_____V1.87,c.a.c.l.b.j,a,0.5945,1,,0,0,
-K0839,control_flow,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,net.oazuuycsixjci.b.a,a,0.0104,0,,0,0,
-K0840,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.joda.time.Years,years,0.4004,1,,0,0,
-K0841,control_flow,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.client.stub.ShadowActivity$P81,<init>,0.0001,0,,0,0,
-K0842,control_flow,benign,bw_apkpure_Bluetooth Chat_____V1.3.2,okhttp3.OkHttpClient,<init>,0.0002,0,,0,0,
-K0843,control_flow,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,com.everyday.compass.ctrl,PqSdMbcUvJsaNCVA,0.6588,1,,1,1,
-K0844,control_flow,malware,mw_krono_real_67bf73a6743cdee17247fb1699ccdb72665767f225ceee9d538f0c4124c142aa,com.ranch.agony.Global4,n931,0.0299,0,,1,0,
-K0845,control_flow,benign,bw_apkpure_Big Profile Photo_____V1.3.1,com.github.ybq.android.spinkit.c.m$a,a,0.5107,1,,0,0,
-K0846,control_flow,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.utils.XmlWriter,element,0.0017,0,,0,0,
-K0847,control_flow,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,com.isseiaoki.simplecropview.CropImageView,getRotatedHeight,0.6633,1,,0,0,
-K0848,control_flow,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,com.beacon.drill.bur,CoVDUbPITRDRRxEt,0.6623,1,,1,1,
-K0849,control_flow,benign,bw_apkpure_Chrome Nails_____V1.4.2,smartgr.chrome.nails.be,c,0.5851,1,,0,0,
-K0850,control_flow,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,io.reactivex.internal.operators.maybe.MaybeFlatMapBiSelector$FlatMapBiMainObserver,onComplete,0.0004,0,,0,0,
-K1121,renaming,malware,mw_krono_real_30bd3c1b4b789e301eea65f2f0923d659580ea4e15f68fff45136ae620b88d79,xxx.idyllic.fizzle.GcontroleKFriday7,run,0.0154,0,,0,1,
-K1122,renaming,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.g,findClass,0.2766,0,,1,1,
-K1123,renaming,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,com.nostra13.universalimageloader.core.assist.deque.LinkedBlockingDeque$AbstractItr,<init>,0.0078,0,,0,0,
-K1124,renaming,benign,bw_apkpure_AntiPhone_____V3.2.13,a.a.a.a.a.e.d$b$1,<init>,0.9804,1,,1,1,
-K1125,renaming,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.la,q,0.9831,1,,1,1,
-K1126,renaming,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.my.target.core.ui.views.fspromo.FSPromoMediaView,e,0.8738,1,,1,1,
-K1127,renaming,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,com.sdk.b.a.f$1$1,a,0.9713,1,,1,1,
-K1128,renaming,benign,bw_apkpure_Caller ID & Number Locator_____V7.0.2,com.droid.developer.dr,E,0.9356,1,,1,1,
-K1129,renaming,benign,bw_apkpure_Camera One_____V43,com.samsung.android.sdk.accessory.SAPeerAgent,a,0.9517,1,,1,1,
-K1130,renaming,benign,bw_apkpure_Connexx Smart Remote_____V2.60.1.207,com.adobe.mobile.MobileConfig,getClientCode,0.0267,0,,0,0,
-K1131,renaming,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,okhttp3.a.e.j,b,0.982,1,,1,1,
-K1132,renaming,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.appodeal.ads.b.ag,onInterstitialShown,0.9564,1,,1,1,
-K1133,renaming,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.cuebiq.cuebiqsdk.model.wrapper.Geo,getHaccuracy,0.0067,0,,0,0,
-K1134,renaming,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,u.aly.bp$e,a,0.9852,1,,1,1,
-K1135,renaming,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,com.a.a.b,a,0.978,1,,1,1,
-K1136,renaming,benign,bw_apkpure_2go_____Vv4.6.3,im.twogo.godroid.activities.ImageViewerActivity,performSaveImagePermissionCheck,0.9784,1,,1,1,
-K1137,renaming,benign,bw_apkpure_Baby Monitor_____V1.2.6+6e9a5d1,org.c.a.b.s$a,c,0.9736,1,,1,1,
-K1138,renaming,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),jo,onAnimationEnd,0.7781,1,,1,1,
-K1139,renaming,malware,mw_krono_real_fb26acc08e64b40eddbb0fc90ce55c626027437112a477a4b6369bd03add1c07,a.b.b.l,getName,0.8063,1,,1,1,
-K1140,renaming,benign,bw_apkpure_Astrill VPN_____V3.10.25,com.astrill.astrillvpn.h.a,a,0.9734,1,,1,1,
-K1141,renaming,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.heyzap.sdk.mediation.adapter.UnityadsAdapter,awaitAvailability,0.0247,0,,0,0,
-K1142,renaming,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.transsion.c.c,a,0.9703,1,,1,1,
-K1143,renaming,malware,mw_krono_real_894c34351e6dc5096f637b79c095453f9ab00781d89ae06f024a0ed6cb3c8fdc,com.a.a.g,b,0.967,1,,1,1,
-K1144,renaming,benign,bw_apkpure_BabyAppy_____ 1.0 (10012),com.gmail.bigmeapps.feedinganddiapers.MainFragment,access$300,0.0023,0,,0,0,
-K1145,renaming,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,com.squareup.okhttp.CacheControl$Builder,noTransform,0.0124,0,,0,0,
-K1146,renaming,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.alibaba.fastjson.JSONPath$JSONPathParser,readLongValue,0.0061,0,,0,0,
-K1147,renaming,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.inmobi.signals.p$b,b,0.9926,1,,1,1,
-K1148,renaming,malware,mw_krono_real_05b68ea25de64cf5dea470725d6131160ecf923d6851155fa0d5a2f59f15f2f1,de.appplant.cordova.plugin.notification.Notification,update,0.0098,0,,0,0,
-K1149,renaming,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,com.a.a.c,getTextBounds,0.6953,1,,1,1,
-K1150,renaming,benign,bw_apkpure_Cut Paste Photos_____V9.1.1,com.km.cutpaste.camouflage.a,d,0.9549,1,,1,1,
-K1151,renaming,benign,bw_apkpure_BikeWale_____V2.5.1,com.android.volley.toolbox.NetworkImageView,<init>,0.1313,0,,0,0,
-K1152,renaming,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,a.k.a.a.c,setVisible,0.9738,1,,1,1,
-K1153,renaming,malware,mw_krono_real_4b672ec76c50ca4754f6b87333b030430ad06122a27ea713cbc7bae0dbae2ad2,rx.observables.SyncOnSubscribe,createSingleState,0.0454,0,,0,0,
-K1154,renaming,benign,bw_apkpure_Apowersoft Screen Recorder_____V1.6.8.7,org.apache.commons.io.FileUtils,toSuffixes,0.0339,0,,0,0,
-K1155,renaming,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p5d6767da.pd47c5a6d,valueOf,0.2701,0,,1,1,
-K1156,renaming,benign,bw_apkpure_American English_____V2.26,com.elearning.englishspeaking.d.g$r,<init>,0.9834,1,,1,1,
-K1157,renaming,benign,bw_apkpure_COCOIN_____V2.2.75,com.airbnb.lottie.d,<clinit>,0.7041,1,,1,1,
-K1158,renaming,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,io.reactivex.internal.subscribers.BasicFuseableSubscriber,fail,0.3441,0,,0,0,
-K1159,renaming,benign,bw_apkpure_Brain Waves_____V5.9.1,com.crashlytics.android.core.ByteString,newOutput,0.0179,0,,0,0,
-K1160,renaming,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.jsoup.select.Evaluator$AttributeWithValueEnding,matches,0.0078,0,,0,0,
-K1161,renaming,benign,bw_apkpure_Beauty tips_____V3.0.86,b.g.l.b,flush,0.9725,1,,1,1,
-K1162,renaming,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.umeng.commonsdk.statistics.proto.c$d,<init>,0.8445,1,,1,1,
-K1163,renaming,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.mobileads.resource.CtaButtonDrawable,getCtaText,0.0054,0,,0,0,
-K1164,renaming,malware,mw_krono_real_c1b1ba71a10d79fd95f6b7da04ec1830d803d8f5ebdb43af0c5a492f0e92e1ba,io.socket.client.Socket$7,call,0.0482,0,,0,0,
-K1165,renaming,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.flurry.sdk.jr,f,0.912,1,,1,1,
-K1166,renaming,benign,bw_apkpure_Abs Workout_____V1.0.1,absworkout.abchallenge.waistworkout.fatburningworkout.activity.FitActivity,g,0.9649,1,,1,1,
-K1167,renaming,benign,bw_apkpure_Coinhako_____V1.16.2,com.coinhako.android.cdx,b,0.775,1,,1,1,
-K1168,renaming,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,b.q,a,0.9682,1,,1,1,
-K1169,renaming,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.http2.Http2Connection$ReaderRunnable,pushPromise,0.0168,0,,0,0,
-K1170,renaming,benign,bw_apkpure_Audio Elements Demo_____V1.5.3,b.a.b.a.e.e.n7,b,0.9525,1,,1,1,
-K1171,renaming,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),c.f.a.b.h.f.j0,r,0.3336,0,,1,1,
-K1172,renaming,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber8$8,run,0.0294,0,,0,1,
-K1173,renaming,benign,bw_apkpure_AIO Launcher_____V2.2.12,blb$a,<clinit>,0.9936,1,,1,1,
-K1174,renaming,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,uk.co.senab.photoview.log.LoggerDefault,<init>,0.3819,1,,0,0,
-K1175,renaming,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.facebook.ads.internal.view.m,a,0.9772,1,,1,1,
-K1176,renaming,malware,mw_krono_real_0e3d55a299b8be984159aefa801db715241df1e576e918554e7654bbf20d929f,org.attitude.light.GunSite,getFinished,0.0559,0,,0,0,
-K1177,renaming,benign,bw_apkpure_AR Tattoo_____V1.0.1,com.eyewind.nativead.b$3$1,<init>,0.9609,1,,1,1,
-K1178,renaming,malware,mw_krono_real_3cbf9e72b65efb29e74158e9ad6324e98d398efe60cb370634f3034ba7217f98,a.a.d$d,getValue,0.9701,1,,1,1,
-K1179,renaming,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.nhuzcpkmlahakhmf.Uwoodglow,<clinit>,0.9329,1,,1,1,
-K1180,renaming,benign,bw_apkpure_Ayah_____V5.3.0-p1,io.realm.internal.Table,getColumnCount,0.0149,0,,0,0,
-K1181,renaming,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.Trunk.ZomRise.b.c,e,0.9627,1,,1,1,
-K1182,renaming,malware,mw_krono_real_ef984c4ac6a1618ebe639124921b192cde29750f9f7080c57597b6ee20c20561,okio.Okio,isAndroidGetsocknameError,0.0292,0,,0,0,
-K1183,renaming,benign,bw_apkpure_Cut Paste Photo Pro_____V1.4,com.airbnb.lottie.network.NetworkCache,renameTempFile,0.0276,0,,0,0,
-K1184,renaming,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.adjust.sdk.AdjustFactory,setAttributionHandler,0.0094,0,,0,0,
-K1185,renaming,benign,bw_apkpure_Compass_____V1.6.4,org.acra.sender.SenderService,onHandleIntent,0.0587,0,,0,0,
-K1186,renaming,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.moat.analytics.mobile.inm.s$1,run,0.8124,1,,1,1,
-K1187,renaming,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.wmdoto.pbyajobwfbykxdsaehsmif.Zdustenlist,openSession,0.933,1,,1,1,
-K1188,renaming,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.facebook.ads.internal.view.i.d.a$1,isPlaying,0.9646,1,,1,1,
-K1189,renaming,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,com.bumptech.glide.manager.RequestManagerRetriever,get,0.0098,0,,0,0,
-K1190,renaming,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.moat.analytics.mobile.inm.ac,a,0.9846,1,,1,1,
-K1191,renaming,benign,bw_apkpure_Adan Maroc_____V1.8.1,ma.maznet.eladan.adanboot.AlarmService,showAthan,0.209,0,,0,0,
-K1192,renaming,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.yolanda.nohttp.URLConnectionNetworkExecutor,getInputStream,0.0198,0,,0,0,
-K1193,renaming,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,a.b.g.g.a,removeSpan,0.7881,1,,1,1,
-K1194,renaming,benign,bw_apkpure_ASUS AiCam_____V2.0.71.0,org.apache.http.ProtocolVersion,compareToVersion,0.0335,0,,0,0,
-K1195,renaming,benign,bw_apkpure_3D Kitchen Design for IKEA_ Room Interior Planner_____ 931 (2976),twitter4j.Query,setLang,0.0269,0,,0,0,
-K1196,renaming,benign,bw_apkpure_APK Downloader_____ 1.0 (40),b.a.b.b.j.c,a,0.9956,1,,1,1,
-K1197,renaming,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,a.d.b,PJjtsbJRYgVfvcnq,0.3159,0,,1,1,
-K1198,renaming,benign,bw_apkpure_Crowdyvest_____ 1.0.2 (4),com.facebook.AccessToken,createFromLegacyCache,0.0444,0,,0,0,
-K1199,renaming,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,b.a.b.a.d.e.f3,b,0.9565,1,,1,1,
-K1200,renaming,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.adcolony.sdk.AdColony$8,<init>,0.972,1,,1,1,
-K1201,renaming,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.closetsketcher.activities.MainActivity$5,a,0.8976,1,,1,1,
-K1202,renaming,benign,bw_apkpure_AutoResponder for WA_____V0.9.7,tkstudio.autoresponderforwa.MainActivity,k,0.9317,1,,1,1,
-K1203,renaming,benign,bw_apkpure_Ambience_____V1.30.1,c.b.a.o.k,<init>,0.9967,1,,1,1,
-K1204,renaming,benign,bw_apkpure_Aoun_____V3.0.86,com.facebook.AccessTokenManager$4,onBatchCompleted,0.0101,0,,0,0,
-K1205,renaming,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.common.b.b$a,d,0.9851,1,,1,1,
-K1206,renaming,benign,bw_apkpure_4K AMOLED Wallpapers - Live Wallpapers Changer_____V1.4.6.3,hd.uhd.amoled.wallpapers.best.quality.activities.ImageDisplayActivity,j,0.9653,1,,1,1,
-K1207,renaming,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,org.apache.http.protocol.RequestContent,process,0.2429,0,,0,0,
-K1208,renaming,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.crashlytics.android.core.SessionProtobufHelper,getEventAppSize,0.016,0,,0,0,
-K1209,renaming,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.facebook.ads.AdIconView,<init>,0.0507,0,,0,0,
-K1210,renaming,benign,bw_apkpure_Benz S600 Drift Simulator_____V3.2,com.onesignal.DraggableRelativeLayout$1,onViewReleased,0.0111,0,,0,0,
-K1211,renaming,benign,bw_apkpure_Blumeter_____V2.6.52,c.c.b.a.c.i.t0,q,0.7544,1,,1,1,
-K1212,renaming,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.bitdefender.websecurity.j.d$b,<init>,0.9684,1,,1,1,
-K1213,renaming,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,itdwegdwddqnbxegx.zeuhlffazmo.wwpjrtxm.Bbecomesock,loadServiceMethod,0.0469,0,,1,1,
-K1214,renaming,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,com.airbnb.lottie.LottieDrawable,<clinit>,0.0191,0,,0,0,
-K1215,renaming,benign,bw_apkpure_2go_____Vv4.6.3,views.ValidatorView$1$2,<init>,0.0142,0,,0,0,
-K1216,renaming,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.amazon.device.ads.ParameterMap,getDoubleParameter,0.0223,0,,0,0,
-K1217,renaming,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.对话框类$DialogBox,getItems,0.0228,0,,0,0,
-K1218,renaming,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.amazon.device.ads.AdLayout,createAdController,0.0147,0,,0,0,
-K1219,renaming,malware,mw_krono_real_5246b98462d4ebdc588c9fea9fa600acae242b32480823c754d7643e4a829cbb,com.m.android.data.util.ConfigUtil,getBoolean,0.0351,0,,0,0,
-K1220,renaming,benign,bw_apkpure_comico_____V4.0.2,com.nhn.android.nativecode.logger.storage.LogFileSortedDeque,removeLastOccurrence,0.0149,0,,0,0,
-K1221,renaming,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.szhxmd.app.androidma.bean.WifiInfoBean,getLatitude,0.0017,0,,0,0,
-K1222,renaming,benign,bw_apkpure_Cupace_____V1.3.5,com.picmax.cupace.activity.AddTextActivity$2,onStartTrackingTouch,0.1042,0,,1,1,
-K1223,renaming,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,cn.sharesdk.framework.f,h,0.9534,1,,1,1,
-K1224,renaming,malware,mw_krono_real_fdc58796dcc3e7be3d5e450251b72729d2d9e95548a6f66f8f3b6eaf2ad14e82,com.baidu.location.a.c$a,a,0.9899,1,,1,1,
-K1225,renaming,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.squareup.okhttp.internal.FaultHidingSink,close,0.0118,0,,0,0,
-K1226,renaming,benign,bw_apkpure_COCOIN_____V2.2.75,io.realm.x,retainAll,0.1218,0,,1,1,
-K1227,renaming,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.b.bm,a,0.9576,1,,1,1,
-K1228,renaming,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,io.fabric.sdk.android.services.events.QueueFileEventStorage,getMoveOutputStream,0.0461,0,,0,0,
-K1229,renaming,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,bo.app.q,b,0.9777,1,,1,1,
-K1230,renaming,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,go,h,0.9889,1,,1,1,
-K1231,renaming,benign,bw_apkpure_Calorie Counter HiKi_____V3.20,com.j256.ormlite.stmt.Where,like,0.0704,0,,0,0,
-K1232,renaming,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),com.facebook.TestUserManager,getPermissionsString,0.0623,0,,0,0,
-K1233,renaming,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,b.r,a,0.9813,1,,1,1,
-K1234,renaming,benign,bw_apkpure_Camsurf_____ 6.4.7 (604074),org.joda.time.DateTimeUtils,getPeriodType,0.0288,0,,0,0,
-K1235,renaming,malware,mw_krono_real_a78ca4c9d186dd37d13a2570f38730897a863e9c1d439869c1ef9fae7be9a61a,com.sun.mail.util.UUEncoderStream,writePrefix,0.0142,0,,0,0,
-K1236,renaming,malware,mw_krono_real_63d4ac6493822c4f9fa069e385eb4870bf03418cbe7262f632593396fa09492b,com.app.mioetbsbiob.d,c,0.9671,1,,1,1,
-K1237,renaming,benign,bw_apkpure_Car Computer - Olivia Drive _ ELM327 OBD2_____V20.226,c.d.b.a.f.i.h3,a,0.7825,1,,1,1,
-K1238,renaming,benign,bw_apkpure_Baby Monitor - Babywatcher_____ 0.4.10 (83),io.fabric.sdk.android.services.concurrency.internal.RetryState,<init>,0.0118,0,,0,0,
-K1239,renaming,benign,bw_apkpure_Beautiful breast workout_____V1.3.4,com.android.internal.http.multipart.ByteArrayPartSource,<init>,0.2373,0,,0,0,
-K1240,renaming,benign,bw_apkpure_3DC.io_____V1.27.1,com.facebook.login.widget.LoginButton,<init>,0.0174,0,,0,0,
-K1241,string_encryption,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,org.joda.time.chrono.LimitChronology$LimitDurationField,getDifferenceAsLong,0.0231,0,,0,0,
-K1242,string_encryption,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.apptracker.android.track.AppTracker,f,0.9593,1,decoder_call,1,1,
-K1243,string_encryption,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,hd.uhd.wallpapers.best.quality.activities.MainActivity,n,0.0466,0,,0,0,
-K1244,string_encryption,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.bumptech.glide.load.c.j$b,toString,0.0069,0,,0,0,
-K1245,string_encryption,benign,bw_apkpure_1Q_____V1.87,com.oneq.askvert.y0.a$a,doInBackground,0.7498,1,,0,0,
-K1246,string_encryption,benign,bw_apkpure_Audio Evolution Mobile Studio TRIAL_____V4.9.8.8,com.extreamsd.aeshared.ArmMixerComponent,a,0.802,1,,0,0,
-K1247,string_encryption,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,com.squareup.okhttp.ConnectionPool,<init>,0.0683,0,,0,0,
-K1248,string_encryption,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.a.a.c.a$2,a,0.0248,0,,0,0,
-K1249,string_encryption,benign,bw_apkpure_141_____V4.2.0,b.a.a.a.c.j,a,0.8452,1,,0,0,
-K1250,string_encryption,benign,bw_apkpure_Alkitab_____V4.6.4,yuku.kpri.model.VerseKind,<clinit>,0.0021,0,,0,0,
-K1251,string_encryption,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.a5,onRestoreInstanceState,0.0228,0,,0,0,
-K1252,string_encryption,benign,bw_apkpure_ARI_____V5670,org.apache.cordova.CordovaActivity,onStart,0.1329,0,,0,0,
-K1253,string_encryption,benign,bw_apkpure_AnyDesk_____V5.3.6,com.anydesk.anydeskandroid.m,b,0.8529,1,decoder_call,0,0,
-K1254,string_encryption,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.morningshine.crop.PaintUtil,newBackgroundPaint,0.663,1,,0,0,
-K1255,string_encryption,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.inmobi.ads.AdContainer$RenderingProperties$PlacementType,<clinit>,0.0003,0,,0,0,
-K1256,string_encryption,benign,bw_apkpure_Brain Waves_____V5.9.1,io.b.e,a,0.6962,1,,0,0,
-K1257,string_encryption,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.RoundImageView,a,0.8653,1,,0,0,
-K1258,string_encryption,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.heyzap.sdk.mediation.adapter.FractionalMediaAdapter,isOnBoard,0.6082,1,,0,0,
-K1259,string_encryption,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,c.i,<init>,0.0001,0,,0,0,
-K1260,string_encryption,benign,bw_apkpure_Deep OBD for BMW and VAG_____V1.2.240,com.android.vending.licensing.ILicensingService$Stub,asInterface,0.0391,0,,0,0,
-K1261,string_encryption,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.h,toString,0.0181,0,,0,0,
-K1262,string_encryption,benign,bw_apkpure_Dark Sky_____V3.3.0,a.a.a.s.g,b,0.9599,1,,0,0,
-K1263,string_encryption,benign,bw_apkpure_Aoun_____V3.0.86,com.onesignal.OneSignalSyncServiceUtils,scheduleSyncServiceAsJob,0.0235,0,,0,0,
-K1264,string_encryption,malware,mw_krono_real_8aaffc759dd63fe53215625f6df956376fcc0efc080b6f21a38dda6d1addf11e,com.sun.mail.imap.IMAPBodyPart,setHeader,0.0,0,,0,0,
-K1265,string_encryption,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.tencent.wxop.stat.StatConfig,setMaxDaySessionNumbers,0.0058,0,,0,0,
-K1266,string_encryption,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,com.wezyeqs.ugmxwdrymmezlrv.ks.Hrqc,onCreate,0.9337,1,decoder_call,1,1,
-K1267,string_encryption,benign,bw_apkpure_Chrome Nails_____V1.4.2,smartgr.chrome.nails.cn,b,0.0657,0,,0,0,
-K1268,string_encryption,benign,bw_apkpure_1Q_____V1.87,com.flurry.sdk.er,b,0.0369,0,,0,0,
-K1269,string_encryption,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.Trunk.ZomRise.b.r,a,0.7758,1,,0,0,
-K1270,string_encryption,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.foundation.b.a.a.a,a,0.8878,1,decoder_call,1,1,
-K1271,string_encryption,benign,bw_apkpure_CarWebGuru_____V2.69 R2,com.softartstudio.carwebguru.h,a,0.6401,1,,0,0,
-K1272,string_encryption,benign,bw_apkpure_Asana_____V6.11.2,com.b.a.c.y,a,0.8822,1,,0,0,
-K1273,string_encryption,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,w.MEP,XW,0.9248,1,,0,0,
-K1274,string_encryption,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.Aid_luaCode$26,onStartTrackingTouch,0.0335,0,,0,0,
-K1275,string_encryption,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.squareup.picasso.ResourceRequestHandler,canHandleRequest,0.0348,0,,0,0,
-K1276,string_encryption,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.startapp.networkTest.utils.l,a,0.7233,1,,0,0,
-K1277,string_encryption,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.baahesaln.Kchickentomato,a,0.946,1,,0,0,
-K1278,string_encryption,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.bqp,a,0.111,0,,0,0,
-K1279,string_encryption,malware,mw_krono_real_6ba4c80989bc635bb5318cb00d019f95a754c55064d27d8650d251f912995d65,com.c.bt$1,onProviderDisabled,0.072,0,,0,0,
-K1280,string_encryption,benign,bw_apkpure_AJ Forum_____V1.6,com.crashlytics.android.answers.Answers,logInvite,0.0063,0,,0,0,
-K1281,string_encryption,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.appodeal.ads.utils.a,getView,0.7795,1,,0,0,
-K1282,string_encryption,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,com.crashlytics.android.e.l,<init>,0.9603,1,,0,0,
-K1283,string_encryption,benign,bw_apkpure_BikeWale_____V2.5.1,com.squareup.okhttp.internal.framed.Hpack,checkLowercase,0.6559,1,,0,0,
-K1284,string_encryption,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.inmobi.commons.core.network.NetworkRequest,a,0.8339,1,decoder_call,0,0,
-K1285,string_encryption,benign,bw_apkpure_Anatomy 3D Atlas_____V2.0.4,com.unity3d.player.UnityPlayer,initializeGoogleVr,0.0834,0,,0,0,
-K1286,string_encryption,benign,bw_apkpure_Contacts VCF_____V4.0.61,by.androld.contactsvcf.WebActivity$a,a,0.7636,1,,0,0,
-K1287,string_encryption,benign,bw_apkpure_7 Minute Abs Workout - Home Workout for Men_____V1.12,d.a.a.a.a.b.y,a,0.0479,0,,0,0,
-K1288,string_encryption,benign,bw_apkpure_Beauty tips_____V3.0.86,com.rstream.beautyvideos.onboarding_activity.OnBoardingMainActivity$e,a,0.0346,0,,0,0,
-K1289,string_encryption,benign,bw_apkpure_9square_____V4.00.08,com.crashlytics.android.core.CrashlyticsCore,<init>,0.9603,1,,0,0,
-K1290,string_encryption,benign,bw_apkpure_AlReader_____V1.931910300,com.neverland.alr.AlReader3GridBookmark$OneFileItem,<init>,0.6252,1,,0,0,
-K1291,string_encryption,malware,mw_krono_real_c545322f91b9e4287e03a0ad4e1c8fa96f4ceba79a00970388a09ddd49b11985,org.jhbivqgswdkgrk.kxcik.vrucuaxx.Kvwxfoo,call,0.6397,1,decoder_call,1,1,
-K1292,string_encryption,benign,bw_apkpure_Beauty tips_____V3.0.86,c.b.b.a.i.a,a,0.7932,1,,0,0,
-K1293,string_encryption,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.baidu.location.d.j,b,0.649,1,,0,0,
-K1294,string_encryption,benign,bw_apkpure_Airlift_____V1.2.56,com.facebook.internal.w,b,0.0136,0,,0,0,
-K1295,string_encryption,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.Maccessexact,b,0.2072,0,,0,0,
-K1296,string_encryption,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.qq.e.comm.managers.status.DeviceStatus,getPhoneNet,0.0279,0,,0,0,
-K1297,string_encryption,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,org.apache.http.impl.AbstractHttpServerConnection,sendResponseHeader,0.0337,0,,0,0,
-K1298,string_encryption,benign,bw_apkpure_BimmerCode_____V2.16.0-6315,com.amazonaws.mobileconnectors.s3.transferutility.TransferRecord$1,run,0.0473,0,,0,0,
-K1299,string_encryption,benign,bw_apkpure_Ayah_____V5.3.0-p1,c.f.j.f,a,0.1156,0,,0,0,
-K1300,string_encryption,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.m,a,0.9128,1,decoder_call,1,1,
-K1301,string_encryption,benign,bw_apkpure_App Lock_____V1.4.65,c.a.b.a.a.u,b,0.9718,1,,0,0,
-K1302,string_encryption,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,org.apache.harmony.awt.internal.nls.Messages,format,0.081,0,,0,0,
-K1303,string_encryption,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.hippo.glview.c.d$c,a,0.0141,0,,0,0,
-K1304,string_encryption,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,yo,a,0.0525,0,,0,0,
-K1305,string_encryption,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.server.pm.VAppManagerService,sendUninstalledBroadcast,0.029,0,,0,0,
-K1306,string_encryption,malware,mw_krono_real_5a8baca2c747ea9a0f608088bffaaab54c7c8e0650a51f609c4f8466c141839e,myjava.awt.datatransfer.DataFlavor,getReaderForText,0.7128,1,decoder_call,0,0,
-K1307,string_encryption,benign,bw_apkpure_Chat Styles_____V6.0,b.h.f.f,a,0.6394,1,,0,0,
-K1308,string_encryption,benign,bw_apkpure_Ayah_____V5.3.0-p1,j.e,readShort,0.9499,1,,0,0,
-K1309,string_encryption,benign,bw_apkpure_Camera To PDF Scanner_____V2.1.6,com.itextpdf.text.pdf.PdfEncryption,setupAllKeys,0.6623,1,,0,0,
-K1310,string_encryption,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.ColorPickerDialog$LandscapeColorPickerView,<init>,0.7087,1,,0,0,
-K1311,string_encryption,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,org.apache.harmony.awt.datatransfer.DataProxy,getSerializedObject,0.7205,1,decoder_call,0,0,
-K1312,string_encryption,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.b.b.m.d90,b,0.583,0,,0,0,
-K1313,string_encryption,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.feedback.lib.adapter.ImageSelectAdapter,getView,0.8918,1,,0,0,
-K1314,string_encryption,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.mob.commons.clt.DvcClt$1,run,0.9403,1,,0,0,
-K1315,string_encryption,malware,mw_krono_real_1801c3dc42e79938a31f6a51f635c41cf2110db7bbff19f610fbfeea4e82488f,com.eryneu.osgcmdeb.ypxfhfvjd,dfcsabv,0.7836,1,,1,0,
-K1316,string_encryption,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.inmobi.ads.bc,b,0.047,0,,0,0,
-K1317,string_encryption,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.sipphone.Biz,_stopRinging,0.0249,0,,0,0,
-K1318,string_encryption,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.cyjh.feedback.lib.dialog.FeedBackDialog,getTextPartColor,0.6983,1,,0,0,
-K1319,string_encryption,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.squareup.okhttp.internal.spdy.Spdy3$Writer,settings,0.0313,0,,0,0,
-K1320,string_encryption,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.android.internal.http.multipart.MultipartEntity,getContentLength,0.0,0,,0,0,
-K1321,string_encryption,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,com.onesignal.lb,e,0.0466,0,,0,0,
-K1322,string_encryption,benign,bw_apkpure_AIO Launcher_____V2.2.12,bjy,onReceive,0.1917,0,,0,0,
-K1323,string_encryption,malware,mw_krono_real_05b68ea25de64cf5dea470725d6131160ecf923d6851155fa0d5a2f59f15f2f1,org.apache.cordova.engine.SystemWebViewClient,needsKitKatContentUrlFix,0.015,0,,0,0,
-K1324,string_encryption,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.b.x,a,0.6176,1,decoder_call,0,0,
-K1325,string_encryption,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.common.AdUrlGenerator,setCarrierName,0.0036,0,,0,0,
-K1326,string_encryption,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),okhttp3.aq,a,0.0106,0,,0,0,
-K1327,string_encryption,malware,mw_krono_real_921503e8b2e77bfca1ee45a74378216575e7da2cf280686e8241ec3aacbfe4c1,com.sun.mail.dsn.multipart_report,<init>,0.0037,0,,0,0,
-K1328,string_encryption,benign,bw_apkpure_American English_____V2.26,com.elearning.englishspeaking.d.k,b,0.6493,1,,0,0,
-K1329,string_encryption,malware,mw_krono_real_c1b1ba71a10d79fd95f6b7da04ec1830d803d8f5ebdb43af0c5a492f0e92e1ba,okhttp3.internal.platform.OptionalMethod,invoke,0.0099,0,,0,0,
-K1330,string_encryption,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.client.ipc.VirtualLocationManager,getRemoteInterface,0.6528,1,,0,0,
-K1331,string_encryption,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,b.a.a.f,g,0.928,1,decoder_call,1,1,
-K1332,string_encryption,benign,bw_apkpure_8k Full HD Video Camera_____V81.80,net.sourceforge.opencamera.process_hdrBitCode,getSegment32_1,0.7263,1,,0,0,
-K1333,string_encryption,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,com.airbnb.lottie.manager.FontAssetManager,getFontFamily,0.0558,0,,0,0,
-K1334,string_encryption,benign,bw_apkpure_Boxing Round Interval Timer_____V3.7,com.facebook.login.j,a,0.6695,1,,0,0,
-K1335,string_encryption,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.testfairy.h.h.d,a,0.7234,1,,0,0,
-K1336,string_encryption,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,net.oazuuycsixjci.f.a,a,0.9731,1,decoder_call,1,1,
-K1337,string_encryption,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.yandex.metrica.impl.r,a,0.6219,1,,0,0,
-K1338,string_encryption,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,b.a.a.c$a,<init>,0.9799,1,decoder_call,1,1,
-K1339,string_encryption,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.mopub.mobileads.GooglePlayServicesInterstitial$a,onAdLeftApplication,0.0174,0,,0,0,
-K1340,string_encryption,benign,bw_apkpure_2go_____Vv4.6.3,f.d,draw,0.6055,1,,0,0,
-K1341,string_encryption,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.sipphone.AndroidNotifications,<clinit>,0.8057,1,decoder_call,0,0,
-K1342,string_encryption,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.startapp.android.publish.c.c,b,0.2679,0,,0,0,
-K1343,string_encryption,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.yolanda.nohttp.HttpConnection,parseResponseHeaders,0.0539,0,,0,0,
-K1344,string_encryption,benign,bw_apkpure_Alfa_____V4.1.6,com.apps2you.alfa.RechargeviaCreditCardTermsAndConditionsActivity,a,0.397,0,,0,0,
-K1345,string_encryption,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,com.bumptech.glide.manager.DefaultConnectivityMonitor,register,0.0027,0,,0,0,
-K1346,string_encryption,benign,bw_apkpure_Comi_____ 1.0.9 (50),com.onesignal.l,a,0.7419,1,,0,0,
-K1347,string_encryption,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.mb.num.d.d,d,0.9483,1,decoder_call,1,1,
-K1348,string_encryption,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.mn.kt.c.a,s,0.6642,1,decoder_call,1,1,
-K1349,string_encryption,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,b.a.b.c,n,0.0196,0,,0,0,
-K1350,string_encryption,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.adobe.air.CameraUI,getCameraRollDirectory,0.2791,0,,0,0,
-K1351,string_encryption,benign,bw_apkpure_Cardio Ex_____V0.0.10,com.appboy.support.StringUtils,getByteSize,0.6109,1,,0,0,
-K1352,string_encryption,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.mopub.common.GpsHelper$FetchAdvertisingInfoTask,doInBackground,0.633,1,,0,0,
-K1353,string_encryption,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.ConnectionInfo,generateConnectionType,0.0277,0,,0,0,
-K1354,string_encryption,benign,bw_apkpure_Camsurf_____ 6.4.7 (604074),org.webrtc.RendererCommon$ScalingType,<clinit>,0.0003,0,,0,0,
-K1355,string_encryption,benign,bw_apkpure_AGAMA Car Launcher_____ 2.0.9 (2092),altergames.carlauncher.MainActivity,change_color_k,0.6772,1,,0,0,
-K1356,string_encryption,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.iflytek.thirdparty.L,c,0.0296,0,,0,0,
-K1357,string_encryption,benign,bw_apkpure_2nr_____V1.0.35.x64,d.a.c.a,<init>,0.0102,0,,0,0,
-K1358,string_encryption,benign,bw_apkpure_Castlight_____V6.4.1,nl.xservices.plugins.accessor.LegacyCalendarAccessor,deleteEvent,0.6151,1,,0,0,
-K1359,string_encryption,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.tencent.mapsdk.rastercore.e.a.f,<init>,0.04,0,,0,0,
-K1360,string_encryption,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,kr.pe.designerj.airbudspopup.a.f,c,0.6362,1,,0,0,
-K1361,control_flow,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.h.h0.a,f,0.0498,0,,0,0,
-K1362,control_flow,malware,mw_krono_real_22887badb312efc8a8f4a0ba49a4a67c9615a75e13eeb6383a65efbf4b3a156a,com.squareup.okhttp.HttpUrl,d,0.1508,0,,0,0,
-K1363,control_flow,benign,bw_apkpure_Baby Care_____V0.1,com.applovin.impl.sdk.d.m,<init>,0.009,0,,0,0,
-K1364,control_flow,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.android.publish.adsCommon.StartAppAd,getState,0.0416,0,,0,0,
-K1365,control_flow,malware,mw_krono_real_2e535eaffa92c85b5eb4a4e323176592e31b2c461b69964be229c5ff006016de,org.broadcast.hero.b,a,0.4541,1,,0,0,
-K1366,control_flow,benign,bw_apkpure_Beautiful breast workout_____V1.3.4,com.ansca.corona.input.InputDeviceMonitor,canMonitorDevices,0.3441,1,,0,0,
-K1367,control_flow,benign,bw_apkpure_BikeWale_____V2.5.1,com.bikewale.app.pojo.ModelDetail.CampaignLeadSource,getLeadSourceId,0.0003,0,,0,0,
-K1368,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.facebook.ads.internal.g.b,f,0.5844,1,,0,0,
-K1369,control_flow,benign,bw_apkpure_Control Center_____ 2.433 (108),com.facebook.ads.internal.cq$1,b,0.0001,0,,0,0,
-K1370,control_flow,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.journeyapps.barcodescanner.CaptureManager,onResume,0.4187,1,,0,0,
-K1371,control_flow,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.integralads.avid.library.inmobi.h.c,b,0.3103,1,,0,0,
-K1372,control_flow,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.zhy.m.permission.PermissionProcessor,getClassName,0.0128,0,,0,0,
-K1373,control_flow,benign,bw_apkpure_Alkitab_____V4.6.4,yuku.alkitab.base.IsiActivity,initNfcIfAvailable,0.01,0,,0,0,
-K1374,control_flow,benign,bw_apkpure_ColorNote_____V4.1.4,com.socialnmobile.colornote.i.h,a,0.3519,1,,0,0,
-K1375,control_flow,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,com.airbnb.lottie.animation.Keyframe$Factory,<init>,0.0001,0,,0,0,
-K1376,control_flow,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,kr.pe.designerj.airbudspopup.MainService,z,0.318,1,,0,0,
-K1377,control_flow,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,com.algolia.search.saas.AbstractQuery$LatLng,<init>,0.0,0,,0,0,
-K1378,control_flow,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,com.service.webview.activity.MainActivity,onClick,0.3583,1,,0,0,
-K1379,control_flow,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.share.mvp.presenter.AppStatisticsPresenter,setCallback,0.0002,0,,0,0,
-K1380,control_flow,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.tencent.mm.opensdk.utils.d,a,0.3458,1,,0,0,
-K1381,control_flow,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,b.a.b.a.d.e.ob,a,0.0004,0,,0,0,
-K1382,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.guidance.GuidanceSettings,setSpeedAlert,0.2987,1,,0,0,
-K1383,control_flow,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.apptracker.android.advert.AppJSInterface,loadUrl,0.9063,1,,1,1,
-K1384,control_flow,benign,bw_apkpure_AndroXLS_____V6.1.8,com.bumptech.glide.load.engine.bitmap_recycle.AttributeStrategy$KeyPool,create,0.0004,0,,0,0,
-K1385,control_flow,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.bumptech.glide.GenericRequestBuilder,<init>,0.0247,0,,0,0,
-K1386,control_flow,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.ViewManager$PreloadWebViewClient,onPageFinished,0.0132,0,,0,0,
-K1387,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.alibaba.fastjson.serializer.SerializeWriter,writeString,0.3298,1,,0,0,
-K1388,control_flow,malware,mw_krono_real_981ec345470598f1e85f9207e9e2f9ff8574abdd35cc196b0061f6a415e719ec,com.badoo.mvicore.feature.internal.a,<init>,0.0009,0,,0,0,
-K1389,control_flow,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,okhttp3.internal.cache.CacheStrategy$Factory,cacheResponseAge,0.5686,1,,0,0,
-K1390,control_flow,malware,mw_krono_real_7601f0b68551b57bb051a2884c48f1735d8ce9883ad738655c6978ca97c05780,a.a.g.f,a,0.3458,1,,0,0,
-K1391,control_flow,benign,bw_apkpure_Best Piano_____ 5.0 (69),io.realm.BinaryListOperator,checkValidValue,0.49,1,,0,0,
-K1392,control_flow,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.lidroid.xutils.util.MimeTypeUtils,getMimeType,0.0089,0,,0,0,
-K1393,control_flow,malware,mw_krono_real_921503e8b2e77bfca1ee45a74378216575e7da2cf280686e8241ec3aacbfe4c1,com.baidu.lbsapi.auth.a,b,0.3855,1,,0,0,
-K1394,control_flow,benign,bw_apkpure_Cupace_____V1.3.5,io.fabric.sdk.android.services.b.q,a,0.0301,0,,0,0,
-K1395,control_flow,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.cognex.dataman.sdk.PartialView,getLastFrame,0.3402,1,,0,0,
-K1396,control_flow,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.codtehdnjjltrlkc.Rcoolstick,<clinit>,0.0009,0,,0,0,
-K1397,control_flow,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,org.joda.time.chrono.CopticChronology,getInstance,0.3201,1,,0,0,
-K1398,control_flow,malware,mw_krono_real_c6ad8bc42827f0af8a54f0c3e67ad7428476578d778a578df20460991179fde3,com.bumptech.glide.i.c,b,0.0004,0,,0,0,
-K1399,control_flow,benign,bw_apkpure_Bitcoin Wallet_____V7.61,org.bouncycastle.math.ec.custom.sec.SecP521R1Point,threeTimes,0.9096,1,,0,0,
-K1400,control_flow,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.amazon.device.iap.internal.b.e,e,0.3728,1,,0,0,
+method_id,technique,corpus,app,class,method,n_params,parameter_lists,ensemble_score,stratum_detected,se_decoding_pattern,manual_label,llm_label
+K0002,renaming,malware,mw_krono_real_2a14ad20acba89234060d49c53799c612187d6918265befd66a9482e8a301ae8,org.kidney.tolerant.Enjoy3,n1707,0,(),0.962951,1,,1,1
+K0004,renaming,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.morningshine.autocutpaste.EraserActivity,access$1500,1,(com.morningshine.autocutpaste.EraserActivity),0.000745,0,,0,0
+K0006,renaming,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.backends.android.AndroidGL30,glIsQuery,1,(int),0.02047,0,,0,0
+K0008,renaming,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.views.text.ShowHidePasswordEditText,a,1,(android.util.AttributeSet);(boolean),0.954004,1,,1,1
+K0010,renaming,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,okhttp3.internal.cache.DiskLruCache$2,<init>,2,"(okhttp3.internal.cache.DiskLruCache,okio.Sink)",0.01281,0,,0,0
+K0012,renaming,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,org.apache.http.impl.io.SessionInputBufferImpl,<init>,5,"(org.apache.http.impl.io.HttpTransportMetricsImpl,int,int,org.apache.http.config.MessageConstraints,java.nio.charset.CharsetDecoder)",0.018066,0,,0,0
+K0014,renaming,benign,bw_apkpure_Comi_____ 1.0.9 (50),com.bumptech.glide.c.c.a.a,<clinit>,0,(),0.97011,1,,1,1
+K0018,renaming,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.lutongnet.ott.lib.animation.multi.UpDownTextView,startAutoScroll,0,(),0.012645,0,,0,0
+K0022,renaming,benign,bw_apkpure_Airlift_____V1.2.56,b.f.a.a,a,0,(),0.976302,1,,1,1
+K0029,renaming,benign,bw_apkpure_Ayah_____V5.3.0-p1,e.b.w.g.e,<init>,1,(android.content.Context),0.980232,1,,1,1
+K0033,renaming,malware,mw_krono_real_26d9b03afb19e720ecd101beca1fd09331160655a5d9ba1f5cc3ec8abf2366cc,com.fasterxml.jackson.databind.type.MapLikeType,withContentTypeHandler,1,(java.lang.Object),0.022644,0,,0,0
+K0038,renaming,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,com.everyday.compass.ctrl,XDZAAcEWigQalUaJ,1,(java.lang.String),0.466784,1,,1,1
+K0041,renaming,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.download.DownloadCourse,getCourseId,0,(),0.001818,0,,0,0
+K0049,renaming,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.appodeal.ads.c.f,onAdDismissed,1,(com.amazon.device.ads.Ad),0.15758,0,,1,1
+K0054,renaming,benign,bw_apkpure_Artecture_____V5.2.0.4,com.samsung.android.sdrawing.sdk.network.a.a,a,0,(),0.951517,1,,1,1
+K0059,renaming,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.appodeal.ads.utils.s$a,setReceiveBufferSize,1,(int),0.92809,1,,1,1
+K0063,renaming,benign,bw_apkpure_Bitcoin Wallet_____V7.61,org.bouncycastle.math.raw.Nat192,gte,2,"(int[],int[])",0.774726,1,,0,0
+K0070,renaming,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.WebRequest,createUri,0,(),0.015136,0,,0,0
+K0072,renaming,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,com.baidu.location.LocationClientOption,setSema,3,"(boolean,boolean,boolean)",0.02094,0,,0,0
+K0075,renaming,benign,bw_apkpure_BikeWale_____V2.5.1,a.a.c.a.f,getIntrinsicHeight,0,(),0.783525,1,,1,1
+K0076,renaming,benign,bw_apkpure_Blue Bird MDT Driver 2.0_____V2.7.4,server.flow.inst.FlowNode,getCode,0,(),0.002407,0,,0,0
+K0078,renaming,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,com.baidu.location.a.k,a,0,(),0.991985,1,,1,1
+K0079,renaming,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.mobileanjian.ipc.share.proto.Ipc$ReturnValue$Builder,setValLong,1,(long),0.14529,0,,0,0
+K0080,renaming,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.die.idb.a.z,f,0,(),0.963941,1,,1,1
+K0081,renaming,benign,bw_apkpure_BlueDriver_____ 6.12.2 (201),com.zopim.android.sdk.chatlog.ZopimChatLogFragment$4,<init>,1,(com.zopim.android.sdk.chatlog.ZopimChatLogFragment),0.215624,0,,1,1
+K0082,renaming,benign,bw_apkpure_AJ Forum_____V1.6,com.urbanairship.messagecenter.ImageLoader,access$100,1,(com.urbanairship.messagecenter.ImageLoader),0.001192,0,,0,0
+K0087,renaming,benign,bw_apkpure_AIO Launcher_____V2.2.12,ru.execbit.aiolauncher.models.CalEvent,component2,0,(),0.037922,0,,0,0
+K0092,renaming,malware,mw_krono_real_67bf73a6743cdee17247fb1699ccdb72665767f225ceee9d538f0c4124c142aa,com.ranch.agony.Global0,n1025,0,(),0.902502,1,,1,1
+K0093,renaming,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.appodeal.ads.ay,d,2,"(int,com.appodeal.ads.bb)",0.922422,1,,1,1
+K0094,renaming,malware,mw_krono_real_c6ad8bc42827f0af8a54f0c3e67ad7428476578d778a578df20460991179fde3,com.query.aiqiyi.fragment.HomeHotFragment,c,1,(com.query.aiqiyi.fragment.HomeHotFragment);(android.os.Bundle),0.992897,1,,1,1
+K0095,renaming,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.Aid_javaCode,<init>,1,(android.app.Activity),0.810564,1,,1,1
+K0097,renaming,benign,bw_apkpure_Clonapp Messenger_____VClonapp_1.9.4,com.a.a.c.d.a.j,<clinit>,0,(),0.978851,1,,1,1
+K0104,renaming,benign,bw_apkpure_Chrome Nails_____V1.4.2,com.squareup.picasso.BitmapHunter$1,initialValue,0,(),0.088588,0,,0,0
+K0105,renaming,malware,mw_krono_real_e8d03c36313ecd4f33029f7b914858c290ddb8a62f7c1d892e4dae1715d30303,com.nostra13.universalimageloader.core.LoadAndDisplayImageTask,isViewReused,0,(),0.116831,0,,0,0
+K0106,renaming,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,jfcahnfrjk.gckgroajkmdbzmathyck.rcglnobmejhujkc.pphxdfyekttmadwjolx.Zcaughtcoil,construct,3,"(java.util.Comparator,int,E...)",0.260253,0,,1,1
+K0119,renaming,malware,mw_krono_real_22d97d1b6d40ee21ea3a051ab6d6f34414fad87c94f33dbbc1408807501adb88,e.a.a.a.a.b.d,e,0,(),0.993233,1,,1,1
+K0121,renaming,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.yandex.metrica.YandexMetricaConfig$Builder,setCollectInstalledApps,1,(boolean),0.598538,1,,1,1
+K0127,renaming,benign,bw_apkpure_1Q_____V1.87,com.facebook.appevents.AppEventsLogger$ProductAvailability,<clinit>,0,(),0.054838,0,,0,0
+K0129,renaming,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.umeng.analytics.Gender,transGender,1,(com.umeng.analytics.Gender),0.696719,1,,1,1
+K0132,renaming,benign,bw_apkpure_Coin_____V2.17.1,zendesk.support.SupportSdkStartupProvider,onStartUp,1,(android.content.Context),0.025428,0,,0,0
+K0138,renaming,benign,bw_apkpure_Canny_____ 5.0 (5005),org.opencv.features2d.BRISK,create,7,"(int,int,org.opencv.core.MatOfFloat,org.opencv.core.MatOfInt,float,float,org.opencv.core.MatOfInt)",0.025276,0,,0,0
+K0139,renaming,benign,bw_apkpure_Dazz Cam_____V1.0.1,com.a.a.c.c.u,b,1,(java.lang.String),0.966297,1,,1,1
+K0140,renaming,malware,mw_krono_real_7dd71f75105d97d6bbeb6e805a850790eff7ad5d4a223150e446300c64aeb66d,ch.boye.httpclientandroidlib.entity.mime.HttpRFC6532Multipart,formatMultipartHeader,2,"(ch.boye.httpclientandroidlib.entity.mime.FormBodyPart,java.io.OutputStream)",0.028784,0,,0,0
+K0143,renaming,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,com.beacon.drill.app,DWWVperNEqWDuRjS,1,(java.util.Stack),0.444616,1,,1,1
+K0150,renaming,benign,bw_apkpure_+Download 4 Instagram Twitter_____V5.40,com.bumptech.glide.load.p.g.c,onBoundsChange,1,(android.graphics.Rect),0.855607,1,,1,1
+K0151,renaming,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,io.reactivex.internal.operators.flowable.FlowableWindowTimed$WindowExactUnboundedSubscriber,drainLoop,0,(),0.055464,0,,0,0
+K0153,renaming,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.umeng.commonsdk.framework.d,g,0,(),0.988848,1,,1,1
+K0155,renaming,malware,mw_krono_real_981ec345470598f1e85f9207e9e2f9ff8574abdd35cc196b0061f6a415e719ec,yflyfij.tdtmtifcaraoux.riomitmwxdcwoafmqrrypqml.Nfileboy,c,1,(java.lang.String),0.992748,1,,1,1
+K0157,renaming,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,txreagrnnkihfqfmxmpnue.wpiejgtkhbbbrqlzonault.nraximlexftzessfyuznym.Gtypicalderive,emptySet,0,(),0.011592,0,,1,1
+K0160,renaming,benign,bw_apkpure_2nr_____V1.0.35.x64,f.a.a.a.a.k,<init>,1,(f.a.a.a.a.l),0.99443,1,,1,1
+K0162,renaming,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.rkuetymn.vsoobrno213830.AdView,loadRichMediaAd,0,(),0.520317,1,,1,1
+K0168,renaming,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.geofence.DeliveryStatusNative,getCPtr,1,(com.alk.cpik.geofence.DeliveryStatusNative),0.077186,0,,0,0
+K0169,renaming,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.mopub.common.event.EventDispatcher,<init>,2,"(java.lang.Iterable,android.os.Looper)",0.019562,0,,0,0
+K0176,renaming,benign,bw_apkpure_Assistive Touch_____V1.5.3.13.11,c.c.b.b.b.e.g,createFromParcel,1,(android.os.Parcel),0.930135,1,,1,1
+K0177,renaming,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),a.b.f.a.i0,a,2,"(android.view.View,java.lang.Runnable)",0.965514,1,,1,1
+K0181,renaming,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,org.apache.commons.mail.resolver.DataSourceFileResolver,<init>,1,(java.io.File),0.004029,0,,0,0
+K0183,renaming,benign,bw_apkpure_Camera To PDF Scanner_____V2.1.6,com.itextpdf.text.pdf.parser.Subpath,getStartPoint,0,(),0.030402,0,,0,0
+K0184,renaming,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,b.c.f.c,e,1,(b.c.f.e),0.997205,1,,1,1
+K0186,renaming,benign,bw_apkpure_Claro Club_____ 2.0.0 (6200000),org.apache.cordova.whitelist.WhitelistPlugin,setAllowedIntents,1,(org.apache.cordova.Whitelist),0.010708,0,,0,0
+K0189,renaming,benign,bw_apkpure_AlAwail Prayer Times - Assalatu Noor (Free)_____V1.2.4.8,com.bumptech.glide.load.engine.af,toString,0,(),0.622343,1,,1,1
+K0191,renaming,benign,bw_apkpure_Chat Styles_____V6.0,e.b.b.b.m.a$a,onAnimationEnd,1,(android.animation.Animator),0.994334,1,,1,1
+K0192,renaming,benign,bw_apkpure_7 Ways Navigator_____ 1.82.1308 (13080003),com.navikey.seven_ways.Device,access$100,1,(com.navikey.seven_ways.Device),0.021192,0,,0,0
+K0193,renaming,benign,bw_apkpure_Aksara Jawa - Nulis Aksara Jawa _ Ketik & Konversi_____V4.0.7,com.onesignal.NotificationExtenderService,onHandleWork,1,(android.content.Intent),0.02977,0,,0,0
+K0195,renaming,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.myphone.Notifications$QueueStatistics,access$108302,2,"(com.tcx.myphone.Notifications$QueueStatistics,com.tcx.myphone.Notifications$ActionType)",0.002129,0,,0,0
+K0196,renaming,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.facebook.internal.FileLruCache$1,<init>,4,"(com.facebook.internal.FileLruCache,long,java.io.File,java.lang.String)",0.016186,0,,0,0
+K0201,renaming,benign,bw_apkpure_Create apps fast with beautiful design and no code_____ 7.3 (394),com.ansca.corona.CoronaEnvironment,<init>,0,(),0.321689,0,,0,0
+K0202,renaming,benign,bw_apkpure_4D Live Wallpaper_____ 1.3.1 (12),e.e.a.b.d,k,0,(),0.996182,1,,1,1
+K0204,renaming,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.my.target.core.providers.a,getData,0,(),0.229121,0,,1,1
+K0206,renaming,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber8,n217,0,(),0.790079,1,,1,1
+K0210,renaming,malware,mw_krono_real_b9c4d89e219a0c264c9c5bd3bf0c91525d4e778d533c360fa8e77e799c4fd5d0,sys.power.sys.AutoStartUp,<init>,0,(),0.086948,0,,1,1
+K0211,renaming,benign,bw_apkpure_Bookshelf_____V9.0.1,e.b.n.h.f,a,4,"(e.b.h,T,java.util.concurrent.atomic.AtomicInteger,e.b.n.h.c);(e.b.h,java.lang.Throwable,java.util.concurrent.atomic.AtomicInteger,e.b.n.h.c)",0.98732,1,,1,1
+K0216,renaming,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.bumptech.glide.load.engine.bitmap_recycle.LruBitmapPool,get,3,"(int,int,android.graphics.Bitmap$Config)",0.002897,0,,0,0
+K0217,renaming,benign,bw_apkpure_AndroXLS_____V6.1.8,com.googlecode.concurrenttrees.common.LazyIterator,<init>,0,(),0.026882,0,,0,0
+K0220,renaming,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,rx.Scheduler,<init>,0,(),0.313145,1,,0,0
+K0222,renaming,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.lidroid.xutils.task.Priority,<init>,2,"(java.lang.String,int)",0.257508,0,,0,0
+K0224,renaming,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.b.b.m.d30,a,1,(android.content.Context);(android.app.Activity),0.984014,1,,1,1
+K0234,renaming,benign,bw_apkpure_Art Camera -Cartoon Pencil Sketch Art Effect Photo_____V3.0,a.b.c.g.c,a,2,"(int,int);(int,android.graphics.Path)",0.974801,1,,1,1
+K0235,renaming,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.yandex.metrica.impl.ob.ah,a,1,(com.yandex.metrica.impl.h),0.975165,1,,1,1
+K0238,renaming,benign,bw_apkpure_Asana_____V6.11.2,com.asana.datastore.models.ae,e,1,(java.lang.String),0.973488,1,,1,1
+K0239,renaming,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.manateeworks.BarcodeScanner$MWResults,getResult,1,(int),0.016823,0,,0,0
+K0457,control_flow,benign,bw_apkpure_Bookshelf_____V9.0.1,b.e.a.j.e$d,<clinit>,0,(),0.0125,0,,0,0
+K0459,control_flow,benign,bw_apkpure_Ambience_____V1.30.1,c.b.a.t.c,<clinit>,0,(),0.0008,0,,0,0
+K0462,control_flow,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,com.everyday.compass.ctrl,UWQpqqLcDlOlXJaB,1,(java.lang.String),0.6661,1,,1,1
+K0463,control_flow,benign,bw_apkpure_BlueDriver_____ 6.12.2 (201),com.crashlytics.android.answers.AnswersEventsHandler$5,run,0,(),0.4788,1,,0,0
+K0464,control_flow,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,com.beacon.drill.ctrl,onStartCommand,3,"(android.content.Intent,int,int)",0.3324,1,,1,1
+K0466,control_flow,malware,mw_krono_real_b3d586b76859526870b16a0aed8b7ce2cf9b67a1e286b44b4bcb036d077f3e4c,b.a.a.s,XyhfCsMvreizWdqU,2,"(java.lang.StringBuilder,java.lang.String)",1.0,1,,1,1
+K0470,control_flow,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.p5,<init>,1,(android.app.Application),0.0103,0,,0,0
+K0478,control_flow,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.vungle.publisher.tj,<clinit>,0,(),0.427,1,,0,0
+K0479,control_flow,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,okhttp3.internal.framed.Hpack$Reader,evictToRecoverBytes,1,(int),0.0176,0,,0,0
+K0480,control_flow,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,a.a.a,a,1,(java.lang.Object),0.9718,1,,1,1
+K0481,control_flow,benign,bw_apkpure_cliQ_____ 2.0 (603),org.joda.time.tz.FixedDateTimeZone,toTimeZone,0,(),0.0299,0,,0,0
+K0484,control_flow,benign,bw_apkpure_Coinhako_____V1.16.2,com.coinhako.android.awr,isGooglePlayServicesAvailable,1,(android.content.Context),0.015,0,,0,0
+K0486,control_flow,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.iflytek.thirdparty.E$2,a,3,"(int,int,int)",0.0158,0,,0,0
+K0488,control_flow,benign,bw_apkpure_Abs Workout_____V1.0.1,abi,a,1,(T);(java.lang.String);(boolean),0.458,1,,0,0
+K0495,control_flow,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.tencent.smtt.export.external.extension.proxy.ProxyWebViewClientExtension,onSetButtonStatus,2,"(boolean,boolean)",0.0118,0,,0,0
+K0497,control_flow,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,bsh.BSHAllocationExpression,constructWithClassBody,5,"(java.lang.Class,java.lang.Object[],bsh.BSHBlock,bsh.CallStack,bsh.Interpreter)",0.0417,0,,0,0
+K0498,control_flow,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.Meteosolutions.Meteo3b.fragment.media.PhotoFragment$MyPagerAdapter,isViewFromObject,2,"(android.view.View,java.lang.Object)",0.4148,1,,0,0
+K0499,control_flow,benign,bw_apkpure_Baxi Thermostat_____V2.34.1,com.fasterxml.jackson.databind.jsontype.impl.AsArrayTypeDeserializer,deserializeTypedFromScalar,2,"(com.fasterxml.jackson.core.JsonParser,com.fasterxml.jackson.databind.DeserializationContext)",0.0474,0,,0,0
+K0501,control_flow,benign,bw_apkpure_Aoun_____V3.0.86,com.onesignal.OneSignal,runGetTags,0,(),0.7713,1,,0,0
+K0503,control_flow,malware,mw_krono_real_3684981feac175b9dd8d538cd1963565e865f47dc08416a040297f316bff7ebe,com.everyday.compass.app,pZusNNTculJrJpXV,1,(java.util.Stack),0.6561,1,,1,1
+K0506,control_flow,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,com.beacon.drill.ma,<init>,0,(),0.6776,1,,1,1
+K0507,control_flow,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.startapp.android.publish.list3d.a$a,doInBackground,1,(java.lang.Object[]),0.0185,0,,1,1
+K0509,control_flow,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.dataeye.sdk.api.app.DCError,reportError,2,"(java.lang.String,java.lang.String);(java.lang.String,java.lang.Throwable)",0.3674,1,,0,0
+K0511,control_flow,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.c.a.a.d,m,0,(),0.0062,0,,0,0
+K0512,control_flow,malware,mw_krono_real_2a14ad20acba89234060d49c53799c612187d6918265befd66a9482e8a301ae8,org.kidney.tolerant.Enjoy2,n2161,0,(),0.0169,0,,1,1
+K0516,control_flow,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,org.jsoup.nodes.Element,insertChildren,2,"(int,java.util.Collection)",0.1141,0,,0,0
+K0517,control_flow,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,b.a.d.a.a.b$a,c,0,(),0.301,1,,0,0
+K0520,control_flow,malware,mw_krono_real_b6534569c66b247263e086f3d0141b3f1e2b86c69423379fe8eb0480ce2123f2,com.sgdlcuti.sgdlcuti.ZqzsjfvmylPh,<init>,8,"(java.lang.String,java.util.ArrayMap,int,int,char,boolean,java.lang.String,int)",0.5044,1,,0,0
+K0522,control_flow,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,rx.internal.util.InternalObservableUtils$ReplaySupplierTime,<init>,5,"(rx.Observable,int,long,java.util.concurrent.TimeUnit,rx.Scheduler)",0.0,0,,0,0
+K0523,control_flow,benign,bw_apkpure_Assistive Touch_____V1.5.3.13.11,b.f.e.e,b,0,(),0.3005,1,,0,0
+K0525,control_flow,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,pxfjndchlbifb.Qwireboard,comparator,0,(),0.0003,0,,0,0
+K0529,control_flow,benign,bw_apkpure_Clickmate_____V3.4.0,io.github.inflationx.calligraphy3.Calligraphy,getStyleForTextView,1,(android.widget.TextView),0.4847,1,,0,0
+K0530,control_flow,malware,mw_krono_real_3123ec707141c44f24eb65677dd14a80985a658d04ebf145e05c9e053faf534f,com.chest.golf.b,b,1,(android.content.Context),0.0197,0,,0,0
+K0531,control_flow,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,b.a.a.f,a,0,(),0.9768,1,,1,1
+K0535,control_flow,benign,bw_apkpure_BimmerCode_____V2.16.0-6315,com.amazonaws.util.VersionInfoUtils,<clinit>,0,(),0.0001,0,,0,0
+K0538,control_flow,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.zero.iad.core.config.TAdManager,init,1,(com.zero.iad.core.config.TAdManager$AdConfig),0.4589,1,,0,0
+K0541,control_flow,benign,bw_apkpure_Backgrounds (HD Wallpapers)_____V2.6.6,b.v,a,3,"(long,long,long)",0.0362,0,,0,0
+K0545,control_flow,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,okhttp3.ConnectionPool,connectionBecameIdle,1,(okhttp3.internal.connection.RealConnection),0.0146,0,,0,0
+K0546,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.tripinsight.SwigWeightUnit,FromWeightUnit,1,(com.alk.cpik.tripinsight.WeightUnitNative),0.0039,0,,0,0
+K0548,control_flow,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.qr.CameraUtils,getCameraInstance,1,(int),0.3025,1,,0,0
+K0549,control_flow,benign,bw_apkpure_Brain Waves_____V5.9.1,io.realm.t,b,1,(android.content.Context);(io.realm.w);(java.lang.Class);(E),0.7059,1,,0,0
+K0558,control_flow,benign,bw_apkpure_Connexx Smart Remote_____V2.60.1.207,com.adobe.mobile.Analytics,clearQueue,0,(),0.4975,1,,0,0
+K0559,control_flow,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),jq,a,1,(jq);(float);(int);(boolean);(int...),0.312,1,,0,0
+K0560,control_flow,benign,bw_apkpure_Cooking Games_____ 1.13 (55),com.unity3d.ads.api.Cache,getMetaData,3,"(java.lang.String,org.json.JSONArray,com.unity3d.ads.webview.bridge.WebViewCallback)",0.0231,0,,0,0
+K0562,control_flow,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.badlogic.gdx.graphics.a.g.a.c,a,20,"(com.badlogic.gdx.graphics.a.g.f,float,float,float,float,int,float,float,float,float,float,float,float,float,float,float,float,float,float,float)",0.3953,1,,0,0
+K0563,control_flow,benign,bw_apkpure_Create apps fast with beautiful design and no code_____ 7.3 (394),com.ansca.corona.ViewManager$2,run,0,(),0.3001,1,,0,0
+K0567,control_flow,benign,bw_apkpure_Aoun_____V3.0.86,com.uxcam.internals.ea,<init>,0,(),0.0002,0,,0,0
+K0569,control_flow,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ff,e,1,(com.google.android.gms.ads.reward.mediation.MediationRewardedVideoAdAdapter),0.3916,1,,0,0
+K0573,control_flow,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,b.a.a.i$a,onTransact,4,"(int,android.os.Parcel,android.os.Parcel,int)",0.9644,1,,1,1
+K0578,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.joda.time.format.PeriodFormatter,isParser,0,(),0.3591,1,,0,0
+K0579,control_flow,benign,bw_apkpure_Cardio Ex_____V0.0.10,bo.app.fm,<init>,1,(java.util.List),0.0002,0,,0,0
+K0582,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.marioherzberg.easyfit.n,a,7,"(com.marioherzberg.easyfit.n,int,int,int,int,int,int)",0.0038,0,,0,0
+K0583,control_flow,benign,bw_apkpure_AntiPhone_____V3.2.13,okhttp3.internal.e.g$1,c,0,(),0.3551,1,,0,0
+K0584,control_flow,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,b.b.b.a.e.a.a,e,0,(),0.3977,1,,0,0
+K0588,control_flow,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,com.beacon.drill.mp,EZucRrxFPLIRyoFG,1,(int),1.0,1,,1,1
+K0593,control_flow,malware,mw_krono_real_63d4ac6493822c4f9fa069e385eb4870bf03418cbe7262f632593396fa09492b,com.app.mioetbsbiob.f,e,0,(),0.0102,0,,0,0
+K0595,control_flow,benign,bw_apkpure_Abs Workout_____V1.18,com.b.a.c.c,a,5,"(int,int,int,int,int)",0.3002,1,,0,0
+K0596,control_flow,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.amazon.device.ads.UserAgentManager$1,<init>,2,"(com.amazon.device.ads.UserAgentManager,android.content.Context)",0.0,0,,0,0
+K0599,control_flow,benign,bw_apkpure_Code de la route 2020_____V1.7.3,c.m.x.a.gv.ba$d,<init>,1,(c.m.x.a.gv.ba),0.0084,0,,0,0
+K0600,control_flow,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.umeng.commonsdk.proguard.aq$a,<init>,0,(),0.0001,0,,0,0
+K0605,control_flow,benign,bw_apkpure_1Q_____V1.87,com.facebook.share.internal.ShareFeedContent$Builder,setLinkName,1,(java.lang.String),0.0002,0,,0,0
+K0606,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),lecho.lib.hellocharts.model.ColumnChartData,setFillRatio,1,(float),0.012,0,,0,0
+K0611,control_flow,malware,mw_krono_real_a78ca4c9d186dd37d13a2570f38730897a863e9c1d439869c1ef9fae7be9a61a,com.sun.mail.pop3.POP3Folder,getPermanentFlags,0,(),0.0004,0,,0,0
+K0623,control_flow,benign,bw_apkpure_8k Full HD Video Camera_____V81.80,net.sourceforge.opencamera.ScriptC_histogram_adjust,get_hdr_alpha,0,(),0.0011,0,,0,0
+K0627,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,m.framework.ui.widget.asyncview.BitmapProcessor$ManagerThread,access$0,1,(m.framework.ui.widget.asyncview.BitmapProcessor$ManagerThread),0.0003,0,,0,0
+K0629,control_flow,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.facebook.ads.internal.adapters.k,a,0,(),0.3032,1,,0,0
+K0632,control_flow,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.a.a.d,b,0,(),0.0209,0,,0,0
+K0635,control_flow,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.dataeye.sdk.a.a,g,0,(),0.0474,0,,0,0
+K0640,control_flow,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.appodeal.ads.c.i$2,<init>,1,(com.appodeal.ads.c.i),0.0,0,,0,0
+K0644,control_flow,malware,mw_krono_real_60d598b81c6d29ddd03c69abd50513d63883e6b1cbd7552d1318f35f0eb7161c,com.mognaeod.tsodnloe.HSeOaIi,rFqefV,6,"(int,int,boolean,boolean,int,boolean);(java.lang.String,int,int,java.lang.String,int,int)",0.3662,1,,1,1
+K0658,control_flow,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,com.beacon.drill.ctrl,XoTrAOMBRCYqwPhP,3,"(android.content.ContentValues,java.lang.String,java.lang.Boolean)",0.6623,1,,1,1
+K0664,control_flow,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.c,rnfIuOMMEkrJjCIR,1,(b.a.a.e),0.9705,1,,1,1
+K0665,control_flow,malware,mw_krono_real_894c34351e6dc5096f637b79c095453f9ab00781d89ae06f024a0ed6cb3c8fdc,com.a.a.d.a,c,1,(char),0.0496,0,,0,0
+K0670,control_flow,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.http2.Http2Stream,<clinit>,0,(),0.4365,1,,0,0
+K0675,control_flow,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,com.beacon.drill.eh$b,iGcTkACAUXdihiXC,1,(java.util.concurrent.atomic.AtomicBoolean),0.986,1,,1,1
+K0677,control_flow,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,d.a.a.c,<clinit>,0,(),0.011,0,,0,0
+K0680,control_flow,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.a.h,a,2,"(T[],T[]);(java.lang.String,boolean);(java.io.Closeable,java.io.Closeable);(java.lang.Object,java.lang.Object);(java.lang.String[],java.lang.String)",0.4055,1,,0,0
+K0681,control_flow,benign,bw_apkpure_Dark Sky_____V3.3.0,com.mousebird.maply.OSMVectorTilePager,clear,0,(),0.0006,0,,0,0
+K0685,control_flow,benign,bw_apkpure_Backgrounds (HD Wallpapers)_____V2.6.6,com.cm.kinfoc.b.b,a,1,(com.cm.kinfoc.a.d$a);(com.cm.kinfoc.a.d$c),0.4219,1,,0,0
+K0688,control_flow,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.nativeads.MoPubStreamAdPlacer,registerAdRenderer,1,(com.mopub.nativeads.MoPubAdRenderer),0.3818,1,,0,0
+K0691,string_encryption,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,b.a.a.m,run,0,(),0.9687,1,decoder_call,1,1
+K0692,string_encryption,benign,bw_apkpure_Audio Elements Demo_____V1.5.3,b.a.c.c,<init>,3,"(android.content.Context,java.lang.String,b.a.c.d)",0.8623,1,,0,0
+K0693,string_encryption,malware,mw_krono_real_91947967d823f5fb5aeefd094f70a0a5e977fddc21cf368df8298435ffd1caf5,com.evernote.android.job.util.support.XmlUtils,readFloatAttribute,2,"(org.xmlpull.v1.XmlPullParser,java.lang.String)",0.0234,0,,0,0
+K0694,string_encryption,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,b.a.a.e,a,1,(b.a.a.e);(android.content.Context),0.8913,1,decoder_call,1,1
+K0695,string_encryption,benign,bw_apkpure_ASUS AiCam_____V2.0.71.0,com.bumptech.glide.c.b.a.j,a,1,(int);(android.graphics.Bitmap),0.0408,0,,0,0
+K0696,string_encryption,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),a.b.f.a.j,s,0,(),0.6807,1,,0,0
+K0697,string_encryption,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.platform.Jdk9Platform,buildIfSupported,0,(),0.0175,0,,0,0
+K0698,string_encryption,benign,bw_apkpure_Camera One_____V43,shu.galaxy.camera.PrefActivity,d,0,(),0.0274,0,,0,0
+K0699,string_encryption,malware,mw_krono_real_fdc58796dcc3e7be3d5e450251b72729d2d9e95548a6f66f8f3b6eaf2ad14e82,com.baidu.location.a.m,b,0,(),0.0443,0,,0,0
+K0700,string_encryption,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.facebook.ads.internal.server.a,a,1,(com.facebook.ads.internal.server.a);(com.facebook.ads.internal.b);(com.facebook.ads.internal.server.f);(java.lang.String);(com.facebook.ads.internal.g.g);(com.facebook.ads.internal.server.a$a),0.716,1,,1,1
+K0701,string_encryption,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,com.everyday.compass.eh,b,2,"(boolean,boolean)",0.684,1,decoder_call,1,1
+K0702,string_encryption,benign,bw_apkpure_2nr_____V1.0.35.x64,f.a.a.a.k.h,a,1,(boolean),0.6478,1,,0,0
+K0703,string_encryption,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.android.publish.inappbrowser.a,A,0,(),0.0377,0,,0,0
+K0704,string_encryption,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,b.a.a.l,a,4,"(b.a.a.a,java.lang.String,java.lang.String,org.json.JSONObject);(java.lang.String,int,boolean,java.lang.String)",0.9718,1,decoder_call,1,1
+K0705,string_encryption,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,b.a.a.a,h,0,(),0.8823,1,decoder_call,1,1
+K0706,string_encryption,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.u,run,0,(),0.9749,1,decoder_call,1,1
+K0707,string_encryption,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.holly.marge.b.b,a,2,"(java.lang.String,java.lang.String)",0.0103,0,,0,0
+K0708,string_encryption,benign,bw_apkpure_Airlift_____V1.2.56,e.a.a.a.n.e.h,a,1,(java.security.cert.X509Certificate[]);(java.security.cert.X509Certificate);(java.lang.String);(e.a.a.a.n.e.i),0.8502,1,,0,0
+K0709,string_encryption,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,com.sdk.e.i,c,1,(android.content.Context),0.0396,0,,0,0
+K0710,string_encryption,malware,mw_krono_real_3684981feac175b9dd8d538cd1963565e865f47dc08416a040297f316bff7ebe,b.a.a.j,c,0,(),0.9522,1,decoder_call,1,1
+K0711,string_encryption,malware,mw_krono_real_2e2de3535e80fcc7a685ccd79718eca574b811cabaaa30d100d1b1612040ab88,cnixtcohhqox.hlkup.rftco.API.b.d,a,1,(int);(java.lang.String),0.0717,0,,0,0
+K0712,string_encryption,malware,mw_krono_real_e8d03c36313ecd4f33029f7b914858c290ddb8a62f7c1d892e4dae1715d30303,com.bumptech.glide.Priority,<clinit>,0,(),0.0005,0,,0,0
+K0713,string_encryption,benign,bw_apkpure_bimmer-tool (BTool) Lite_____V2.145-lite,pl.pw.edek.ecu.dme.msd8x.MSD80,noxRegenRequest,0,(),0.5599,0,,0,0
+K0714,string_encryption,benign,bw_apkpure_Best Piano_____ 5.0 (69),com.bumptech.glide.load.engine.a.k,c,0,(),0.0183,0,,0,0
+K0715,string_encryption,benign,bw_apkpure_Accurate Compass_____V2.0.5,o.hz,<clinit>,0,(),0.6561,1,,0,0
+K0716,string_encryption,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p77a3150f.p66e95f79,matchEntire,1,(java.lang.CharSequence),0.9642,1,decoder_call,1,1
+K0717,string_encryption,malware,mw_krono_real_7dd71f75105d97d6bbeb6e805a850790eff7ad5d4a223150e446300c64aeb66d,org.voicer.progged.breached.reemerged.Wb,A,1,(android.content.Context),0.9401,1,decoder_call,1,1
+K0718,string_encryption,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.testfairy.e.f.a,a,4,"(android.content.Context,java.lang.String,java.lang.String,android.content.DialogInterface$OnKeyListener)",0.0211,0,,0,0
+K0719,string_encryption,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,com.beacon.drill.mp$a,a,0,(),0.9766,1,decoder_call,1,1
+K0720,string_encryption,benign,bw_apkpure_Apowersoft Screen Recorder_____V1.6.8.7,com.apowersoft.screenrecord.activity.VideoPlayerActivity2,a,1,(long);(com.apowersoft.screenrecord.activity.VideoPlayerActivity2);(float),0.6953,1,,0,0
+K0721,string_encryption,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.iab.omid.library.inmobi.adsession.VerificationScriptResource,createVerificationScriptResourceWithoutParameters,1,(java.net.URL),0.0389,0,,0,0
+K0722,string_encryption,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.moat.analytics.mobile.inm.f,a,1,(android.media.AudioManager);(java.util.Map);(com.moat.analytics.mobile.inm.f);(com.moat.analytics.mobile.inm.MoatAdEvent);(java.lang.String),0.7294,1,,0,0
+K0723,string_encryption,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.share.mvp.presenter.AppVersionUpdatePresenter,onErrorResponse,1,(java.lang.String),0.0095,0,,0,0
+K0724,string_encryption,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.s5.f$a,run,0,(),0.8636,1,,0,0
+K0725,string_encryption,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.squareup.picasso.Request$Builder,centerInside,0,(),0.0013,0,,0,0
+K0726,string_encryption,benign,bw_apkpure_BZ Reminder_____V2.6.2,a.a.a.o.h,toString,0,(),0.8035,1,,0,0
+K0727,string_encryption,benign,bw_apkpure_Change photo background_____V1.0.16,com.crashlytics.android.c.ag,b,1,(java.io.File),0.0985,0,,0,0
+K0728,string_encryption,benign,bw_apkpure_Cymath_____V2.39,com.cymath.cymath.a.a.d,a,4,"(android.hardware.Camera$Size,java.util.List,java.util.List,boolean)",0.1289,0,,0,0
+K0729,string_encryption,benign,bw_apkpure_AlReader_____V1.931910300,org.apache.commons.codec.net.QCodec,doEncoding,1,(byte[]),0.0,0,,0,0
+K0730,string_encryption,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ns1,a,1,(b.c.b.a.f.a.lr1),0.8841,1,,0,0
+K0731,string_encryption,malware,mw_krono_real_b3d586b76859526870b16a0aed8b7ce2cf9b67a1e286b44b4bcb036d077f3e4c,b.a.a.q,a,4,"(b.a.a.f,java.lang.String,java.lang.String,org.json.JSONObject);(java.lang.String,int,boolean,java.lang.String)",0.9739,1,decoder_call,1,1
+K0732,string_encryption,benign,bw_apkpure_Decision Roulette_____V3.0.71,es.treebit.AndroidFilePicker.AndroidFilePicker,URI2Path3,2,"(android.content.Context,android.net.Uri)",0.0247,0,,0,0
+K0733,string_encryption,benign,bw_apkpure_bimmer-tool (BTool) Lite_____V2.145-lite,pl.pw.edek.interf.ecu.Ds2KwpErrorMemoryHandler,clearEmCmd,0,(),0.7333,1,,0,0
+K0734,string_encryption,benign,bw_apkpure_BZ Reminder_____V2.6.2,com.mopub.common.Preconditions$NoThrow,checkNotNull,1,(java.lang.Object),0.0137,0,,0,0
+K0735,string_encryption,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.sun.mail.pop3.DefaultFolder,expunge,0,(),0.0,0,,0,0
+K0736,string_encryption,benign,bw_apkpure_Benz S600 Drift Simulator_____V3.2,com.android.vending.billing.IInAppBillingService$Stub,onTransact,4,"(int,android.os.Parcel,android.os.Parcel,int)",0.0456,0,,0,0
+K0737,string_encryption,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.squareup.okhttp.internal.framed.Http2$Reader,readConnectionPreface,0,(),0.0306,0,,0,0
+K0738,string_encryption,malware,mw_krono_real_5284fa644f761e15c5ff181027788a0bf63669681baab5911d7793a89bc52815,com.a.a.a.b.g$aq$1,b,0,(),0.9716,1,,0,0
+K0739,string_encryption,malware,mw_krono_real_23879dc71709cf1af6ee2c782e5d82dcfdff767677eef07d8673f3ca8a2f3237,com.lhsmuli.tiersxg.clmcikuhm,ilgyltixo,2,"(byte[],byte[]);(java.lang.Object,java.lang.Object)",0.753,1,,1,0
+K0740,string_encryption,benign,bw_apkpure_30 Day Home Workout_____V5.9,b.f,d,0,(),0.0353,0,,0,0
+K0741,string_encryption,malware,mw_krono_real_a232e3ba618ae72ad57ec85dccacfa8e3b0465c342277125092e684e7a2ca7a4,ru.hypothesis.distance.Loyalty,b,2,"(android.content.Context,android.content.Intent)",0.0704,0,,0,0
+K0742,string_encryption,benign,bw_apkpure_Dazz Cam_____V1.0.1,kgs.com.glitchvideoeffects.billingold.c,h,1,(android.content.Context),0.8553,1,,0,0
+K0743,string_encryption,benign,bw_apkpure_Chemistry_____V2.11,io.realm.m0,b,6,"(io.realm.u,io.realm.m0$a,com.chemistry.ReactionLoaders.local.Index,boolean,java.util.Map,java.util.Set)",0.0089,0,,0,0
+K0744,string_encryption,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,b.a.a.e,<init>,2,"(android.content.Context,b.a.a.a)",0.9935,1,decoder_call,1,1
+K0745,string_encryption,benign,bw_apkpure_Alexandra - Scary Stories Chat 2_____V1.1.0.6,com.unity3d.player.h,onRequestPermissionsResult,3,"(int,java.lang.String[],int[])",0.0254,0,,0,0
+K0746,string_encryption,benign,bw_apkpure_Bass Booster &EQ Music Player_____V1.7.8,com.ijoysoft.music.model.equalizer.f,a,1,(com.ijoysoft.music.model.equalizer.f);(int);(float);(com.ijoysoft.music.entity.Effect);(boolean),0.8328,1,,0,0
+K0747,string_encryption,benign,bw_apkpure_Cooking World - Food Fever & Restaurant Craze_____ 1.12 (31),com.facebook.applinks.AppLinkData,fetchDeferredAppLinkData,3,"(android.content.Context,java.lang.String,com.facebook.applinks.AppLinkData$CompletionHandler)",0.0335,0,,0,0
+K0748,string_encryption,benign,bw_apkpure_BikeWale_____V2.5.1,com.bikewale.app.utils.Utils,<clinit>,0,(),0.0408,0,,0,0
+K0749,string_encryption,malware,mw_krono_real_4b672ec76c50ca4754f6b87333b030430ad06122a27ea713cbc7bae0dbae2ad2,okio.RealBufferedSource,indexOf,2,"(byte,long);(okio.ByteString,long)",0.133,0,,0,0
+K0750,string_encryption,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.coc,m,0,(),0.7427,1,decoder_call,0,0
+K0751,string_encryption,benign,bw_apkpure_ABCmouse.com_____V7.27.1,com.unity3d.player.GoogleVrProxy,a,4,"(android.app.Activity,android.content.Context,android.view.SurfaceView,java.lang.Runnable)",0.0221,0,,0,0
+K0752,string_encryption,benign,bw_apkpure_3D Kitchen Design for IKEA_ Room Interior Planner_____ 931 (2976),com.androidnative.features.social.fb.FBAppRequestCompleteListner,onComplete,2,"(android.os.Bundle,com.facebook.FacebookException)",0.0321,0,,0,0
+K0753,string_encryption,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.unity3d.player.i,b,0,(),0.2746,0,,0,0
+K0754,string_encryption,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.Kcoindesert,a,1,(ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.auth.a);(boolean);(com.webimapp.android.sdk.WebimSession);(ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.Kcoindesert);(java.lang.Throwable),0.9382,1,,0,0
+K0755,string_encryption,benign,bw_apkpure_Car Key Lock Remote Simulator_____V1.11.1,c.b.d.d.a,a,1,(c.b.d.d.b),0.9384,1,,0,0
+K0756,string_encryption,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),net.fortuna.ical4j.model.Calendar,a,1,(java.lang.String);(boolean),0.6827,1,,0,0
+K0757,string_encryption,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),d.b.i0,a,1,(byte[]);(d.b.i0);(java.lang.String);(java.lang.Throwable),0.9409,1,,0,0
+K0758,string_encryption,benign,bw_apkpure_AlAwail Prayer Times - Assalatu Noor (Free)_____V1.2.4.8,awail.compass_lib.compass._2D.a,b,0,(),0.8397,1,,0,0
+K0759,string_encryption,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,gbimhg.Bdisplayflock,nextResponseBodyConverter,3,"(gbimhg.Converter$Factory,java.lang.reflect.Type,java.lang.annotation.Annotation[])",0.0001,0,,0,0
+K0760,string_encryption,benign,bw_apkpure_3d Home designs layouts_____V9.3,c.c.b.b.b.k,a,2,"(java.lang.String,int);(android.content.pm.PackageInfo,c.c.b.b.b.u...);(android.content.pm.PackageInfo,boolean)",0.9358,1,,0,0
+K0761,string_encryption,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.inmobi.rendering.RenderView,h,1,(java.lang.String);(com.inmobi.rendering.RenderView),0.3864,0,,0,0
+K0762,string_encryption,benign,bw_apkpure_Asana_____V6.11.2,com.asana.ui.f.ba,b,1,(java.lang.Object),0.0779,0,,0,0
+K0763,string_encryption,malware,mw_krono_real_a63c36c31aeec880a7ab05a5993718825aaee5b37923ed6900947b787cd8fa9d,sys.power.sys.MainActivity$b$34,run,0,(),0.6299,1,,0,0
+K0764,string_encryption,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,org.apache.http.conn.MultihomePlainSocketFactory,isSecure,1,(java.net.Socket),0.0,0,,0,0
+K0765,string_encryption,benign,bw_apkpure_4D Live Wallpaper_____ 1.3.1 (12),e.c.a.c.wa,e,0,(),0.8623,1,,0,0
+K0766,string_encryption,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,com.umeng.message.UTrack,c,4,"(java.lang.String,int,long,java.lang.String)",0.0397,0,,0,0
+K0767,string_encryption,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,b.a.a.h,a,0,(),0.9588,1,decoder_call,1,1
+K0768,string_encryption,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.mb.num.c.g,a,0,(),0.9615,1,decoder_call,1,1
+K0769,string_encryption,benign,bw_apkpure_AIO Launcher_____V2.2.12,rm,a,3,"(android.content.Context,int,int);(android.content.Context,int,java.lang.String)",0.8693,1,decoder_call,0,0
+K0770,string_encryption,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.inmobi.ads.bc,<init>,0,(),0.0345,0,,0,0
+K0771,control_flow,malware,mw_krono_real_764fbf7dee78951c733ac6200716476fa41ba483612241e4884b9ec7f5a84939,com.beacon.drill.ctrl,yhswbkQysPNyZNzL,2,"(java.lang.ClassLoader,java.lang.String)",0.6588,1,,1,1
+K0772,control_flow,benign,bw_apkpure_3DMap. 3D Modeling textures 4 game and home design_____VLite 3.739,com.portable3d.okt.a3dmap1.c.b.b,G,0,(),0.5878,1,,0,0
+K0773,control_flow,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.mopub.mraid.MraidJavascriptCommand$4,requiresClick,1,(com.mopub.mraid.PlacementType),0.2948,0,,0,0
+K0774,control_flow,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.l,FybWmKxPurtzLVen,1,(java.lang.String),0.6661,1,,1,1
+K0775,control_flow,benign,bw_apkpure_Beauty tips_____V3.0.86,c.b.b.a.f.i.s6,next,0,(),0.0234,0,,0,0
+K0776,control_flow,benign,bw_apkpure_Car Key Lock Remote Simulator_____V1.11.1,c.b.b.a.h.a.sf,e,1,(com.google.android.gms.ads.mediation.MediationBannerAdapter);(com.google.android.gms.ads.mediation.MediationInterstitialAdapter);(com.google.android.gms.ads.mediation.MediationNativeAdapter),0.5157,1,,0,0
+K0777,control_flow,malware,mw_krono_real_8aaffc759dd63fe53215625f6df956376fcc0efc080b6f21a38dda6d1addf11e,com.sun.mail.smtp.SMTPOutputStream,ensureAtBOL,0,(),0.0106,0,,0,0
+K0778,control_flow,benign,bw_apkpure_Alexandra - Scary Stories Chat 3_____V1.0.0.5,com.android.vending.billing.IInAppBillingService$Stub,asBinder,0,(),0.0034,0,,0,0
+K0779,control_flow,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.lutongnet.ott.lib.pay.interfaces.constant.UpgOrderConstants,<init>,0,(),0.0001,0,,0,0
+K0780,control_flow,malware,mw_krono_real_c36c1067682754406b104290310ad6284c91bf475ca5e9e8a983481fbf7ef775,com.yandex.metrica.impl.utils.CommonUtils,convertListToSpaceDelimitedString,1,(java.util.List),0.3177,1,,0,0
+K0781,control_flow,malware,mw_krono_real_26d9b03afb19e720ecd101beca1fd09331160655a5d9ba1f5cc3ec8abf2366cc,com.fasterxml.jackson.databind.ser.BeanPropertyWriter,hasNullSerializer,0,(),0.3688,1,,0,0
+K0782,control_flow,benign,bw_apkpure_Blue Bird MDT Driver 2.0_____V2.7.4,org.apache.log4j.Level,toLevel,2,"(int,org.apache.log4j.Level);(java.lang.String,org.apache.log4j.Level)",0.6132,1,,0,0
+K0783,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.facebook.drawee.drawable.ScalingUtils$ScaleTypeFitEnd,<init>,0,(),0.0001,0,,0,0
+K0784,control_flow,malware,mw_krono_real_ed47055844d8b944784686b406db075c97e5039adcc96bcab9ba1263ea898cfb,b.a.a.l,IXTKLknIYjJQZcDS,2,"(java.io.Reader,char[])",0.9686,1,,1,1
+K0785,control_flow,malware,mw_krono_real_e3476d0312e3e6a7ee71a68c6f2f48aaf545c46e6b385b42132ae5b6a3573b1c,a.a.d,a,2,"(java.util.Set,java.lang.Object);(T[],int)",0.9641,1,,1,1
+K0786,control_flow,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,b.a.a.b,c,0,(),0.9798,1,,1,1
+K0787,control_flow,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.hippo.easyrecyclerview.EasyRecyclerView,updateOnScreenCheckedViews,0,(),0.0025,0,,0,0
+K0788,control_flow,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.bitdefender.parentalcontrol.cloud.receivers.BdConnectEventsReceiver,a,2,"(java.lang.String,java.util.Set);(org.json.JSONObject,android.content.Context)",0.3205,1,,0,0
+K0789,control_flow,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.cyjh.elfin.AppContext,onKeyEvent,1,(int),0.2445,0,,0,0
+K0790,control_flow,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.course.search.SearchActivity,<clinit>,0,(),0.443,1,,0,0
+K0791,control_flow,malware,mw_krono_real_91947967d823f5fb5aeefd094f70a0a5e977fddc21cf368df8298435ffd1caf5,anywheresoftware.b4a.phone.RingtoneManagerWrapper,access$0,2,"(anywheresoftware.b4a.phone.RingtoneManagerWrapper,anywheresoftware.b4a.IOnActivityResult)",0.0004,0,,0,0
+K0792,control_flow,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,ki,<clinit>,0,(),0.0005,0,,0,0
+K0793,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.route.SWIGTYPE_p_VehicleAttributeAllowance,<init>,2,"(long,boolean)",0.0,0,,0,0
+K0794,control_flow,benign,bw_apkpure_Cooking World_____ 1.03 (10),com.unity3d.ads.device.AdvertisingId$GoogleAdvertisingInfo$GoogleAdvertisingInfoBinder$GoogleAdvertisingInfoImplementation,getId,0,(),0.0274,0,,0,0
+K0795,control_flow,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.zero.iad.core.utils.g,M,0,(),0.5127,1,,0,0
+K0796,control_flow,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.h$a$a,xDtEgXaQRrvJuOBq,2,"(android.os.Parcel,java.lang.String)",0.9932,1,,1,1
+K0797,control_flow,malware,mw_krono_real_cafa00b7899e2fa14ca717e206fd87c6ff4a5f72a083cb04198f0309bfa10f82,a.a.b,cEASiXejEJmgUmEG,1,(java.util.Map$Entry),0.9712,1,,1,1
+K0798,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.amazon.device.ads.eh,e,0,(),0.0003,0,,0,0
+K0799,control_flow,malware,mw_krono_real_b529b9a60b511adf647abe7ebb4644ea1b5a7d56b81af3f4a74b3031441c8411,a.a.e,ENLueimRuUrNhZLA,5,"(java.lang.Object,int,java.lang.Object,int,int)",0.6785,1,,1,1
+K0800,control_flow,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.cey,a,3,"(android.app.Activity,int,boolean);(android.app.Activity,boolean,boolean);(android.content.Context,android.content.res.Configuration,java.util.Locale);(android.content.Context,java.lang.CharSequence,java.lang.CharSequence)",0.6288,1,,0,0
+K0801,control_flow,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.Objects$PropertyInitializer,<init>,0,(),0.0001,0,,0,0
+K0802,control_flow,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,com.squareup.okhttp.internal.FaultHidingSink,flush,0,(),0.3354,1,,0,0
+K0803,control_flow,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,com.aigestudio.wheelpicker.widgets.WheelDatePicker,setMaximumWidthText,1,(java.lang.String),0.0005,0,,0,0
+K0804,control_flow,benign,bw_apkpure_BMI Calculator_____V1.4.10,com.appovo.bmicalculator.ui.common.a.b,a,2,"(float,float)",0.3121,1,,0,0
+K0805,control_flow,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,io.reactivex.internal.operators.mixed.FlowableConcatMapCompletable$ConcatMapCompletableObserver$ConcatMapInnerObserver,onComplete,0,(),0.0002,0,,0,0
+K0806,control_flow,benign,bw_apkpure_Cupace_____V1.3.5,com.bumptech.glide.load.c.b.a,a,3,"(com.bumptech.glide.load.c.d,int,int);(java.lang.Object,int,int)",0.5249,1,,0,0
+K0807,control_flow,benign,bw_apkpure_1Q_____V1.87,com.facebook.appevents.internal.AppEventsLoggerUtility$1,<init>,0,(),0.0048,0,,0,0
+K0808,control_flow,benign,bw_apkpure_4K AMOLED Wallpapers - Live Wallpapers Changer_____V1.4.6.3,b.b.a.b.b,b,2,"(K,V)",0.0474,0,,0,0
+K0809,control_flow,benign,bw_apkpure_9square_____V4.00.08,com.theartofdev.edmodo.cropper.CropImageView$j,valueOf,1,(java.lang.String),0.0013,0,,0,0
+K0810,control_flow,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.ff,c,1,(com.google.android.gms.ads.reward.mediation.MediationRewardedVideoAdAdapter),0.3943,1,,0,0
+K0811,control_flow,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p45d176a9.p062d4b0a$p3fb64f0c$2,<clinit>,0,(),0.9928,1,,1,1
+K0812,control_flow,benign,bw_apkpure_Brain Waves_____V5.9.1,net.luizmello.brainwaves.app.MainActivity,s,0,(),0.0284,0,,0,0
+K0813,control_flow,benign,bw_apkpure_comico_____V4.0.2,com.nhn.android.nativecode.crash.Ij1jjj1jiIiiI1llIl1,Ilji1l1I1IlilIi11il,0,(),0.9364,1,,1,1
+K0814,control_flow,benign,bw_apkpure_Audio Evolution Mobile Studio TRIAL_____V4.9.8.8,com.extreamsd.aeshared.fr,c,2,"(int,int)",0.0106,0,,0,0
+K0815,control_flow,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,jc.behavior.message.UserActionReportRequest,setBrowserType1,1,(java.lang.String),0.0004,0,,0,0
+K0816,control_flow,benign,bw_apkpure_30 Day Home Workout_____V5.9,com.ssstudio.thirtydayhomeworkouts.a.f,<init>,4,"(android.content.Context,int,java.lang.String[],int[])",0.0073,0,,0,0
+K0817,control_flow,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.aym,<init>,1,(android.content.Context),0.013,0,,0,0
+K0818,control_flow,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.backends.android.surfaceview.GLSurfaceViewAPI18$EglHelper,getErrorString,1,(int),0.325,1,,0,0
+K0819,control_flow,malware,mw_krono_real_be56e1dfcbc55e923ad602c8e23175d2fa0a06b88eb8475b15252932da70529a,com.beacon.drill.app,WFsEGnsFMUffjVXM,1,(android.content.Context),0.6561,1,,1,1
+K0820,control_flow,benign,bw_apkpure_4PDA_____V1.8.15,ru.fourpda.client.Widgets$ScrollingEditText,setFastScrollEnabled,1,(boolean),0.0188,0,,0,0
+K0821,control_flow,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.paycenter.checkout.OrderInfo,getSuggestPay,0,(),0.0003,0,,0,0
+K0822,control_flow,benign,bw_apkpure_Asana_____V6.11.2,org.c.a.h,e,1,(org.c.a.d.i);(long),0.4377,1,,0,0
+K0823,control_flow,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),id.co.dayagroup.alwaysdaya.view.profile.ap,onSuccessResponse,2,"(b.h,b.ax)",0.0138,0,,0,0
+K0824,control_flow,malware,mw_krono_real_9c8830df7141cebe0d88259a0e88ec14240debc3c18248e32d169f3932ab0e53,b.a.a.n,sAWDwAwaiQncyyeR,1,(android.app.Service),0.6665,1,,1,1
+K0825,control_flow,benign,bw_apkpure_Cooking Games_____ 1.13 (55),com.facebook.internal.FileLruCache$ModifiedFile,<init>,1,(java.io.File),0.0,0,,0,0
+K0826,control_flow,benign,bw_apkpure_Adobe Connect_____V2.6.9,com.adobe.air.AndroidStageText$AndroidStageTextEditText,onTextChanged,4,"(java.lang.CharSequence,int,int,int)",0.3284,1,,0,0
+K0827,control_flow,benign,bw_apkpure_Chat Styles_____V6.0,b.h.m.a$a,onPopulateAccessibilityEvent,2,"(android.view.View,android.view.accessibility.AccessibilityEvent)",0.0001,0,,0,0
+K0828,control_flow,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),c.f.a.b.h.f.a1,equals,1,(java.lang.Object),0.0508,0,,0,0
+K0829,control_flow,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber1$127,run,0,(),0.0006,0,,0,0
+K0830,control_flow,benign,bw_apkpure_Bass Booster &EQ Music Player_____V1.7.8,com.c.a.a.aa,a,2,"(java.lang.String,org.json.JSONObject);(java.lang.String,boolean);(java.lang.String,java.util.Map)",0.3173,1,,0,0
+K0831,control_flow,benign,bw_apkpure_Dark Sky_____V3.3.0,a.a.a.a.g,b,1,(a.a.a.a.g),0.0357,0,,0,0
+K0832,control_flow,benign,bw_apkpure_Chemistry_____V2.11,b.h.j.a$a$a,a,0,(),0.0002,0,,0,0
+K0833,control_flow,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.appodeal.ads.e.k,a,3,"(android.app.Activity,int,int)",0.102,0,,0,0
+K0834,control_flow,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.appodeal.ads.az,e,1,(android.content.Context);(java.lang.String);(android.app.Activity),0.4507,1,,0,0
+K0835,control_flow,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.a.a.c.c.d$a,a,2,"(com.a.a.g,com.a.a.c.a.d$a)",0.555,1,,0,0
+K0836,control_flow,benign,bw_apkpure_AndroXLS_____V6.1.8,net.lingala.zip4j.io.SplitOutputStream,write,3,"(byte[],int,int)",0.3664,1,,0,0
+K0837,control_flow,benign,bw_apkpure_Add Reminder_____V1.66,com.appbrain.c.Q,a,1,(android.content.Context),0.3109,1,,0,0
+K0838,control_flow,benign,bw_apkpure_1Q_____V1.87,c.a.c.l.b.j,a,3,"(java.lang.CharSequence,int,int)",0.5945,1,,0,0
+K0839,control_flow,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,net.oazuuycsixjci.b.a,a,0,(),0.0104,0,,0,0
+K0840,control_flow,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.joda.time.Years,years,1,(int),0.4004,1,,0,0
+K0841,control_flow,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.client.stub.ShadowActivity$P81,<init>,0,(),0.0001,0,,0,0
+K0842,control_flow,benign,bw_apkpure_Bluetooth Chat_____V1.3.2,okhttp3.OkHttpClient,<init>,0,(),0.0002,0,,0,0
+K0843,control_flow,malware,mw_krono_real_84199e0f485f3fe8e8230b695e2ff26a2d9914b70d57b7d9689c62c0190de411,com.everyday.compass.ctrl,PqSdMbcUvJsaNCVA,2,"(java.lang.ClassLoader,java.lang.String)",0.6588,1,,1,1
+K0844,control_flow,malware,mw_krono_real_67bf73a6743cdee17247fb1699ccdb72665767f225ceee9d538f0c4124c142aa,com.ranch.agony.Global4,n931,0,(),0.0299,0,,1,0
+K0845,control_flow,benign,bw_apkpure_Big Profile Photo_____V1.3.1,com.github.ybq.android.spinkit.c.m$a,a,0,(),0.5107,1,,0,0
+K0846,control_flow,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.badlogic.gdx.utils.XmlWriter,element,2,"(java.lang.String,java.lang.Object)",0.0017,0,,0,0
+K0847,control_flow,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,com.isseiaoki.simplecropview.CropImageView,getRotatedHeight,3,"(float,float,float)",0.6633,1,,0,0
+K0848,control_flow,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,com.beacon.drill.bur,CoVDUbPITRDRRxEt,3,"(android.content.ContentValues,java.lang.String,java.lang.Boolean)",0.6623,1,,1,1
+K0849,control_flow,benign,bw_apkpure_Chrome Nails_____V1.4.2,smartgr.chrome.nails.be,c,1,(int),0.5851,1,,0,0
+K0850,control_flow,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,io.reactivex.internal.operators.maybe.MaybeFlatMapBiSelector$FlatMapBiMainObserver,onComplete,0,(),0.0004,0,,0,0
+K1121,renaming,malware,mw_krono_real_30bd3c1b4b789e301eea65f2f0923d659580ea4e15f68fff45136ae620b88d79,xxx.idyllic.fizzle.GcontroleKFriday7,run,0,(),0.055663,0,,0,1
+K1122,renaming,malware,mw_krono_real_f3d9a26218f95b564b9128a77313fecbfbfb0a87e7e3df6e35fbbd2a9ffe2dc8,b.a.a.g,findClass,1,(java.lang.String),0.287924,0,,1,1
+K1123,renaming,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,com.nostra13.universalimageloader.core.assist.deque.LinkedBlockingDeque$AbstractItr,<init>,1,(com.nostra13.universalimageloader.core.assist.deque.LinkedBlockingDeque),0.014751,0,,0,0
+K1124,renaming,benign,bw_apkpure_AntiPhone_____V3.2.13,a.a.a.a.a.e.d$b$1,<init>,0,(),0.974494,1,,1,1
+K1125,renaming,benign,bw_apkpure_3DMap. Constructor_____Vversion 7.496,b.c.b.a.f.a.la,q,0,(),0.992456,1,,1,1
+K1126,renaming,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.my.target.core.ui.views.fspromo.FSPromoMediaView,e,0,(),0.92666,1,,1,1
+K1127,renaming,malware,mw_krono_real_3a781da5463aa1cc074987b1d23fcb97dff2caf0cddb34d0ee2f7a806acde0c3,com.sdk.b.a.f$1$1,a,1,(java.lang.String),0.957774,1,,1,1
+K1128,renaming,benign,bw_apkpure_Caller ID & Number Locator_____V7.0.2,com.droid.developer.dr,E,1,(int);(android.app.ActivityManager),0.949057,1,,1,1
+K1129,renaming,benign,bw_apkpure_Camera One_____V43,com.samsung.android.sdk.accessory.SAPeerAgent,a,0,(),0.980501,1,,1,1
+K1130,renaming,benign,bw_apkpure_Connexx Smart Remote_____V2.60.1.207,com.adobe.mobile.MobileConfig,getClientCode,0,(),0.002223,0,,0,0
+K1131,renaming,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,okhttp3.a.e.j,b,1,(okhttp3.a.e.n),0.983694,1,,1,1
+K1132,renaming,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.appodeal.ads.b.ag,onInterstitialShown,0,(),0.958493,1,,1,1
+K1133,renaming,benign,bw_apkpure_3B Meteo - Weather Forecasts_____ 3.3.3 (12301052),com.cuebiq.cuebiqsdk.model.wrapper.Geo,getHaccuracy,0,(),0.011834,0,,0,0
+K1134,renaming,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,u.aly.bp$e,a,1,(int);(java.lang.String),0.994285,1,,1,1
+K1135,renaming,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,com.a.a.b,a,2,"(android.view.View,java.lang.CharSequence)",0.985633,1,,1,1
+K1136,renaming,benign,bw_apkpure_2go_____Vv4.6.3,im.twogo.godroid.activities.ImageViewerActivity,performSaveImagePermissionCheck,0,(),0.977894,1,,1,1
+K1137,renaming,benign,bw_apkpure_Baby Monitor_____V1.2.6+6e9a5d1,org.c.a.b.s$a,c,2,"(long,long)",0.9796,1,,1,1
+K1138,renaming,benign,bw_apkpure_Content Transfer_____ 3.5.15 (150),jo,onAnimationEnd,0,(),0.917316,1,,1,1
+K1139,renaming,malware,mw_krono_real_fb26acc08e64b40eddbb0fc90ce55c626027437112a477a4b6369bd03add1c07,a.b.b.l,getName,0,(),0.98716,1,,1,1
+K1140,renaming,benign,bw_apkpure_Astrill VPN_____V3.10.25,com.astrill.astrillvpn.h.a,a,1,(java.lang.String),0.981017,1,,1,1
+K1141,renaming,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.heyzap.sdk.mediation.adapter.UnityadsAdapter,awaitAvailability,1,(com.heyzap.internal.Constants$AdUnit),0.018282,0,,0,0
+K1142,renaming,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.transsion.c.c,a,0,(),0.962676,1,,1,1
+K1143,renaming,malware,mw_krono_real_894c34351e6dc5096f637b79c095453f9ab00781d89ae06f024a0ed6cb3c8fdc,com.a.a.g,b,0,(),0.980522,1,,1,1
+K1144,renaming,benign,bw_apkpure_BabyAppy_____ 1.0 (10012),com.gmail.bigmeapps.feedinganddiapers.MainFragment,access$300,1,(com.gmail.bigmeapps.feedinganddiapers.MainFragment),0.0012,0,,0,0
+K1145,renaming,malware,mw_krono_real_92455ffdea606f7359bb7dfe52757a1d20e2059d8c919128aad9ed729713f147,com.squareup.okhttp.CacheControl$Builder,noTransform,0,(),0.003687,0,,0,0
+K1146,renaming,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.alibaba.fastjson.JSONPath$JSONPathParser,readLongValue,0,(),0.008609,0,,0,0
+K1147,renaming,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.inmobi.signals.p$b,b,0,(),0.994651,1,,1,1
+K1148,renaming,malware,mw_krono_real_05b68ea25de64cf5dea470725d6131160ecf923d6851155fa0d5a2f59f15f2f1,de.appplant.cordova.plugin.notification.Notification,update,2,"(org.json.JSONObject,java.lang.Class)",0.014176,0,,0,0
+K1149,renaming,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,com.a.a.c,getTextBounds,0,(),0.885107,1,,1,1
+K1150,renaming,benign,bw_apkpure_Cut Paste Photos_____V9.1.1,com.km.cutpaste.camouflage.a,d,1,(com.km.cutpaste.camouflage.a);(android.os.Bundle),0.980866,1,,1,1
+K1151,renaming,benign,bw_apkpure_BikeWale_____V2.5.1,com.android.volley.toolbox.NetworkImageView,<init>,1,(android.content.Context),0.112237,0,,0,0
+K1152,renaming,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,a.k.a.a.c,setVisible,2,"(boolean,boolean)",0.956802,1,,1,1
+K1153,renaming,malware,mw_krono_real_4b672ec76c50ca4754f6b87333b030430ad06122a27ea713cbc7bae0dbae2ad2,rx.observables.SyncOnSubscribe,createSingleState,3,"(rx.functions.Func0,rx.functions.Action2,rx.functions.Action1)",0.049216,0,,0,0
+K1154,renaming,benign,bw_apkpure_Apowersoft Screen Recorder_____V1.6.8.7,org.apache.commons.io.FileUtils,toSuffixes,1,(java.lang.String[]),0.032552,0,,0,0
+K1155,renaming,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,p1869752b.p5d6767da.pd47c5a6d,valueOf,1,(java.lang.String),0.671628,0,,1,1
+K1156,renaming,benign,bw_apkpure_American English_____V2.26,com.elearning.englishspeaking.d.g$r,<init>,1,(com.elearning.englishspeaking.d.g),0.995635,1,,1,1
+K1157,renaming,benign,bw_apkpure_COCOIN_____V2.2.75,com.airbnb.lottie.d,<clinit>,0,(),0.753778,1,,1,1
+K1158,renaming,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,io.reactivex.internal.subscribers.BasicFuseableSubscriber,fail,1,(java.lang.Throwable),0.288792,0,,0,0
+K1159,renaming,benign,bw_apkpure_Brain Waves_____V5.9.1,com.crashlytics.android.core.ByteString,newOutput,0,(),0.026943,0,,0,0
+K1160,renaming,benign,bw_apkpure_Baby weight control_____ 2.0 (33),org.jsoup.select.Evaluator$AttributeWithValueEnding,matches,2,"(org.jsoup.nodes.Element,org.jsoup.nodes.Element)",0.020411,0,,0,0
+K1161,renaming,benign,bw_apkpure_Beauty tips_____V3.0.86,b.g.l.b,flush,0,(),0.989417,1,,1,1
+K1162,renaming,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,com.umeng.commonsdk.statistics.proto.c$d,<init>,0,(),0.819246,1,,1,1
+K1163,renaming,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.mobileads.resource.CtaButtonDrawable,getCtaText,0,(),0.004216,0,,0,0
+K1164,renaming,malware,mw_krono_real_c1b1ba71a10d79fd95f6b7da04ec1830d803d8f5ebdb43af0c5a492f0e92e1ba,io.socket.client.Socket$7,call,1,(java.lang.Object...),0.028644,0,,0,0
+K1165,renaming,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.flurry.sdk.jr,f,0,(),0.978718,1,,1,1
+K1166,renaming,benign,bw_apkpure_Abs Workout_____V1.0.1,absworkout.abchallenge.waistworkout.fatburningworkout.activity.FitActivity,g,0,(),0.975438,1,,1,1
+K1167,renaming,benign,bw_apkpure_Coinhako_____V1.16.2,com.coinhako.android.cdx,b,2,"(java.lang.Class,com.coinhako.android.ccs)",0.929952,1,,1,1
+K1168,renaming,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,b.q,a,1,(javax.net.ssl.SSLSession),0.984,1,,1,1
+K1169,renaming,malware,mw_krono_real_958fd2718c6102ff994e1e611485ba791043ad47b5d7badf673bb6e06133c100,okhttp3.internal.http2.Http2Connection$ReaderRunnable,pushPromise,3,"(int,int,java.util.List)",0.016555,0,,0,0
+K1170,renaming,benign,bw_apkpure_Audio Elements Demo_____V1.5.3,b.a.b.a.e.e.n7,b,3,"(byte,char[],int)",0.960932,1,,1,1
+K1171,renaming,benign,bw_apkpure_Cocktail Flow_____ 2.2 (46),c.f.a.b.h.f.j0,r,0,(),0.558876,0,,1,1
+K1172,renaming,malware,mw_krono_real_c1db9b80738478107db8b5c3d7041c9e55d8f19ccb0e65fd6388fdc835b4736a,org.exclude.modest.Timber8$8,run,0,(),0.030935,0,,0,1
+K1173,renaming,benign,bw_apkpure_AIO Launcher_____V2.2.12,blb$a,<clinit>,0,(),0.995688,1,,1,1
+K1174,renaming,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,uk.co.senab.photoview.log.LoggerDefault,<init>,0,(),0.455598,1,,0,0
+K1175,renaming,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.facebook.ads.internal.view.m,a,0,(),0.977782,1,,1,1
+K1176,renaming,malware,mw_krono_real_0e3d55a299b8be984159aefa801db715241df1e576e918554e7654bbf20d929f,org.attitude.light.GunSite,getFinished,0,(),0.053794,0,,0,0
+K1177,renaming,benign,bw_apkpure_AR Tattoo_____V1.0.1,com.eyewind.nativead.b$3$1,<init>,1,(com.eyewind.nativead.b$3),0.954557,1,,1,1
+K1178,renaming,malware,mw_krono_real_3cbf9e72b65efb29e74158e9ad6324e98d398efe60cb370634f3034ba7217f98,a.a.d$d,getValue,0,(),0.97757,1,,1,1
+K1179,renaming,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.nhuzcpkmlahakhmf.Uwoodglow,<clinit>,0,(),0.957869,1,,1,1
+K1180,renaming,benign,bw_apkpure_Ayah_____V5.3.0-p1,io.realm.internal.Table,getColumnCount,0,(),0.022244,0,,0,0
+K1181,renaming,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.Trunk.ZomRise.b.c,e,1,(android.content.Context),0.976195,1,,1,1
+K1182,renaming,malware,mw_krono_real_ef984c4ac6a1618ebe639124921b192cde29750f9f7080c57597b6ee20c20561,okio.Okio,isAndroidGetsocknameError,1,(java.lang.AssertionError),0.026142,0,,0,0
+K1183,renaming,benign,bw_apkpure_Cut Paste Photo Pro_____V1.4,com.airbnb.lottie.network.NetworkCache,renameTempFile,1,(com.airbnb.lottie.network.FileExtension),0.029397,0,,0,0
+K1184,renaming,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.adjust.sdk.AdjustFactory,setAttributionHandler,1,(com.adjust.sdk.IAttributionHandler),0.00471,0,,0,0
+K1185,renaming,benign,bw_apkpure_Compass_____V1.6.4,org.acra.sender.SenderService,onHandleIntent,1,(android.content.Intent),0.042517,0,,0,0
+K1186,renaming,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.moat.analytics.mobile.inm.s$1,run,0,(),0.939273,1,,1,1
+K1187,renaming,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.wmdoto.pbyajobwfbykxdsaehsmif.Zdustenlist,openSession,0,(),0.964732,1,,1,1
+K1188,renaming,malware,mw_krono_real_cd4fb254cb3cca949e7239188e43e7cbbad23452292d200f48cd4b0f67d24cdb,com.facebook.ads.internal.view.i.d.a$1,isPlaying,0,(),0.969972,1,,1,1
+K1189,renaming,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,com.bumptech.glide.manager.RequestManagerRetriever,get,0,(),0.026263,0,,0,0
+K1190,renaming,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.moat.analytics.mobile.inm.ac,a,2,"(com.moat.analytics.mobile.inm.ac,boolean)",0.995638,1,,1,1
+K1191,renaming,benign,bw_apkpure_Adan Maroc_____V1.8.1,ma.maznet.eladan.adanboot.AlarmService,showAthan,1,(android.content.Intent),0.042655,0,,0,0
+K1192,renaming,malware,mw_krono_real_1c3b529564e10407dafb54fe13598f2f933d66058ba0ebdab3b8aede93e08825,com.yolanda.nohttp.URLConnectionNetworkExecutor,getInputStream,2,"(java.lang.String,java.net.HttpURLConnection)",0.021664,0,,0,0
+K1193,renaming,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,a.b.g.g.a,removeSpan,1,(java.lang.Object),0.866866,1,,1,1
+K1194,renaming,benign,bw_apkpure_ASUS AiCam_____V2.0.71.0,org.apache.http.ProtocolVersion,compareToVersion,1,(org.apache.http.ProtocolVersion),0.03019,0,,0,0
+K1195,renaming,benign,bw_apkpure_3D Kitchen Design for IKEA_ Room Interior Planner_____ 931 (2976),twitter4j.Query,setLang,1,(java.lang.String),0.011643,0,,0,0
+K1196,renaming,benign,bw_apkpure_APK Downloader_____ 1.0 (40),b.a.b.b.j.c,a,0,(),0.997516,1,,1,1
+K1197,renaming,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,a.d.b,PJjtsbJRYgVfvcnq,3,"(java.lang.reflect.Method,java.lang.Object,java.lang.Object[])",0.332749,0,,1,1
+K1198,renaming,benign,bw_apkpure_Crowdyvest_____ 1.0.2 (4),com.facebook.AccessToken,createFromLegacyCache,1,(android.os.Bundle),0.032116,0,,0,0
+K1199,renaming,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,b.a.b.a.d.e.f3,b,1,(byte),0.959746,1,,1,1
+K1200,renaming,malware,mw_krono_real_16e5937a76d993af26b3f6f094f451bf6de849d5f87ca71363d7fedea4c4b82f,com.adcolony.sdk.AdColony$8,<init>,1,(java.lang.String),0.989673,1,,1,1
+K1201,renaming,benign,bw_apkpure_Closet Planner 3D_____V2.7.1,com.closetsketcher.activities.MainActivity$5,a,1,(android.view.MenuItem),0.929067,1,,1,1
+K1202,renaming,benign,bw_apkpure_AutoResponder for WA_____V0.9.7,tkstudio.autoresponderforwa.MainActivity,k,0,(),0.962477,1,,1,1
+K1203,renaming,benign,bw_apkpure_Ambience_____V1.30.1,c.b.a.o.k,<init>,0,(),0.999398,1,,1,1
+K1204,renaming,benign,bw_apkpure_Aoun_____V3.0.86,com.facebook.AccessTokenManager$4,onBatchCompleted,1,(com.facebook.GraphRequestBatch),0.015699,0,,0,0
+K1205,renaming,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.common.b.b$a,d,1,(com.startapp.common.b.b$a),0.990894,1,,1,1
+K1206,renaming,benign,bw_apkpure_4K AMOLED Wallpapers - Live Wallpapers Changer_____V1.4.6.3,hd.uhd.amoled.wallpapers.best.quality.activities.ImageDisplayActivity,j,1,(hd.uhd.amoled.wallpapers.best.quality.activities.ImageDisplayActivity),0.991256,1,,1,1
+K1207,renaming,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,org.apache.http.protocol.RequestContent,process,2,"(org.apache.http.HttpRequest,org.apache.http.protocol.HttpContext)",0.252742,0,,0,0
+K1208,renaming,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.crashlytics.android.core.SessionProtobufHelper,getEventAppSize,11,"(com.crashlytics.android.core.TrimmedThrowableData,java.lang.Thread,java.lang.StackTraceElement[],java.lang.Thread[],java.util.List,int,com.crashlytics.android.core.ByteString,com.crashlytics.android.core.ByteString,java.util.Map,android.app.ActivityManager$RunningAppProcessInfo,int)",0.030306,0,,0,0
+K1209,renaming,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.facebook.ads.AdIconView,<init>,3,"(android.content.Context,android.util.AttributeSet,int)",0.066502,0,,0,0
+K1210,renaming,benign,bw_apkpure_Benz S600 Drift Simulator_____V3.2,com.onesignal.DraggableRelativeLayout$1,onViewReleased,3,"(android.view.View,float,float)",0.0143,0,,0,0
+K1211,renaming,benign,bw_apkpure_Blumeter_____V2.6.52,c.c.b.a.c.i.t0,q,0,(),0.782959,1,,1,1
+K1212,renaming,benign,bw_apkpure_Bitdefender Parental Control_____V1.4.6.246,com.bitdefender.websecurity.j.d$b,<init>,2,"(com.bitdefender.websecurity.j.d,android.view.accessibility.AccessibilityNodeInfo)",0.974297,1,,1,1
+K1213,renaming,malware,mw_krono_real_f6a98a77f03cfafd50b66b8777083a6250fd52478918aea85356d39e0be3057f,itdwegdwddqnbxegx.zeuhlffazmo.wwpjrtxm.Bbecomesock,loadServiceMethod,1,(java.lang.reflect.Method),0.04749,0,,1,1
+K1214,renaming,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,com.airbnb.lottie.LottieDrawable,<clinit>,0,(),0.014772,0,,0,0
+K1215,renaming,benign,bw_apkpure_2go_____Vv4.6.3,views.ValidatorView$1$2,<init>,1,(views.ValidatorView$1),0.010052,0,,0,0
+K1216,renaming,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.amazon.device.ads.ParameterMap,getDoubleParameter,1,(java.lang.String),0.015094,0,,0,0
+K1217,renaming,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.对话框类$DialogBox,getItems,0,(),0.0319,0,,0,0
+K1218,renaming,malware,mw_krono_real_db27891462b36cb3a7d7a9b73ad767f356b77161aec0c2f0e40dda5bd7c80ac7,com.amazon.device.ads.AdLayout,createAdController,2,"(com.amazon.device.ads.AdSize,android.content.Context)",0.013654,0,,0,0
+K1219,renaming,malware,mw_krono_real_5246b98462d4ebdc588c9fea9fa600acae242b32480823c754d7643e4a829cbb,com.m.android.data.util.ConfigUtil,getBoolean,3,"(android.content.SharedPreferences,java.lang.String,boolean)",0.028688,0,,0,0
+K1220,renaming,benign,bw_apkpure_comico_____V4.0.2,com.nhn.android.nativecode.logger.storage.LogFileSortedDeque,removeLastOccurrence,1,(java.lang.Object),0.023337,0,,0,0
+K1221,renaming,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.szhxmd.app.androidma.bean.WifiInfoBean,getLatitude,0,(),0.019074,0,,0,0
+K1222,renaming,benign,bw_apkpure_Cupace_____V1.3.5,com.picmax.cupace.activity.AddTextActivity$2,onStartTrackingTouch,1,(android.widget.SeekBar),0.115884,0,,1,1
+K1223,renaming,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,cn.sharesdk.framework.f,h,0,(),0.968964,1,,1,1
+K1224,renaming,malware,mw_krono_real_fdc58796dcc3e7be3d5e450251b72729d2d9e95548a6f66f8f3b6eaf2ad14e82,com.baidu.location.a.c$a,a,1,(com.baidu.location.a.c$a),0.995028,1,,1,1
+K1225,renaming,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.squareup.okhttp.internal.FaultHidingSink,close,0,(),0.014767,0,,0,0
+K1226,renaming,benign,bw_apkpure_COCOIN_____V2.2.75,io.realm.x,retainAll,1,(java.util.Collection),0.312008,0,,1,1
+K1227,renaming,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.b.bm,a,2,"(java.lang.String,int);(byte[],int)",0.972942,1,,1,1
+K1228,renaming,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,io.fabric.sdk.android.services.events.QueueFileEventStorage,getMoveOutputStream,1,(java.io.File),0.087033,0,,0,0
+K1229,renaming,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,bo.app.q,b,1,(bo.app.q),0.991901,1,,1,1
+K1230,renaming,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,go,h,0,(),0.992742,1,,1,1
+K1231,renaming,benign,bw_apkpure_Calorie Counter HiKi_____V3.20,com.j256.ormlite.stmt.Where,like,2,"(java.lang.String,java.lang.Object)",0.057935,0,,0,0
+K1232,renaming,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),com.facebook.TestUserManager,getPermissionsString,1,(java.util.List),0.037737,0,,0,0
+K1233,renaming,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,b.r,a,4,"(java.lang.String,int,int,boolean)",0.988628,1,,1,1
+K1234,renaming,benign,bw_apkpure_Camsurf_____ 6.4.7 (604074),org.joda.time.DateTimeUtils,getPeriodType,1,(org.joda.time.PeriodType),0.018126,0,,0,0
+K1235,renaming,malware,mw_krono_real_a78ca4c9d186dd37d13a2570f38730897a863e9c1d439869c1ef9fae7be9a61a,com.sun.mail.util.UUEncoderStream,writePrefix,0,(),0.016577,0,,0,0
+K1236,renaming,malware,mw_krono_real_63d4ac6493822c4f9fa069e385eb4870bf03418cbe7262f632593396fa09492b,com.app.mioetbsbiob.d,c,1,(android.content.Context),0.981379,1,,1,1
+K1237,renaming,benign,bw_apkpure_Car Computer - Olivia Drive _ ELM327 OBD2_____V20.226,c.d.b.a.f.i.h3,a,3,"(byte[],int,int)",0.879539,1,,1,1
+K1238,renaming,benign,bw_apkpure_Baby Monitor - Babywatcher_____ 0.4.10 (83),io.fabric.sdk.android.services.concurrency.internal.RetryState,<init>,3,"(int,io.fabric.sdk.android.services.concurrency.internal.Backoff,io.fabric.sdk.android.services.concurrency.internal.RetryPolicy)",0.008412,0,,0,0
+K1239,renaming,benign,bw_apkpure_Beautiful breast workout_____V1.3.4,com.android.internal.http.multipart.ByteArrayPartSource,<init>,2,"(java.lang.String,byte[])",0.240523,0,,0,0
+K1240,renaming,benign,bw_apkpure_3DC.io_____V1.27.1,com.facebook.login.widget.LoginButton,<init>,1,(android.content.Context),0.024583,0,,0,0
+K1241,string_encryption,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,org.joda.time.chrono.LimitChronology$LimitDurationField,getDifferenceAsLong,2,"(long,long)",0.0231,0,,0,0
+K1242,string_encryption,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.apptracker.android.track.AppTracker,f,0,(),0.9593,1,decoder_call,1,1
+K1243,string_encryption,benign,bw_apkpure_4K Wallpapers_____V1.6.6.2,hd.uhd.wallpapers.best.quality.activities.MainActivity,n,0,(),0.0466,0,,0,0
+K1244,string_encryption,benign,bw_apkpure_Carlcare_____ V5.5.0 (512),com.bumptech.glide.load.c.j$b,toString,0,(),0.0069,0,,0,0
+K1245,string_encryption,benign,bw_apkpure_1Q_____V1.87,com.oneq.askvert.y0.a$a,doInBackground,1,(java.lang.Object...);(java.lang.Object[]),0.7498,1,,0,0
+K1246,string_encryption,benign,bw_apkpure_Audio Evolution Mobile Studio TRIAL_____V4.9.8.8,com.extreamsd.aeshared.ArmMixerComponent,a,2,"(boolean,int);(android.graphics.Canvas,android.graphics.Paint);(int,int)",0.802,1,,0,0
+K1247,string_encryption,malware,mw_krono_real_67e8f8cc621b56dbaee0e058bb9c7688ada9a0d672b352e86d1e575cd8f129d6,com.squareup.okhttp.ConnectionPool,<init>,2,"(int,long)",0.0683,0,,0,0
+K1248,string_encryption,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.a.a.c.a$2,a,2,"(java.lang.Exception,com.a.a.c.e)",0.0248,0,,0,0
+K1249,string_encryption,benign,bw_apkpure_141_____V4.2.0,b.a.a.a.c.j,a,1,(android.content.Context);(int);(android.content.pm.PackageInfo),0.8452,1,,0,0
+K1250,string_encryption,benign,bw_apkpure_Alkitab_____V4.6.4,yuku.kpri.model.VerseKind,<clinit>,0,(),0.0021,0,,0,0
+K1251,string_encryption,benign,bw_apkpure_Carista_____V4.0.4,c.e.a.a5,onRestoreInstanceState,1,(android.os.Bundle),0.0228,0,,0,0
+K1252,string_encryption,benign,bw_apkpure_ARI_____V5670,org.apache.cordova.CordovaActivity,onStart,0,(),0.1329,0,,0,0
+K1253,string_encryption,benign,bw_apkpure_AnyDesk_____V5.3.6,com.anydesk.anydeskandroid.m,b,1,(java.lang.String);(byte[]);(android.content.Context);(int),0.8529,1,decoder_call,0,0
+K1254,string_encryption,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.morningshine.crop.PaintUtil,newBackgroundPaint,1,(android.content.Context),0.663,1,,0,0
+K1255,string_encryption,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.inmobi.ads.AdContainer$RenderingProperties$PlacementType,<clinit>,0,(),0.0003,0,,0,0
+K1256,string_encryption,benign,bw_apkpure_Brain Waves_____V5.9.1,io.b.e,a,1,(T);(io.b.d.d);(io.b.h);(io.b.g),0.6962,1,,0,0
+K1257,string_encryption,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.RoundImageView,a,2,"(android.graphics.Bitmap,int)",0.8653,1,,0,0
+K1258,string_encryption,malware,mw_krono_real_7a7ca8150b5f7e467d01b5d90f1108c322db92caacd199b534cee2c248b00831,com.heyzap.sdk.mediation.adapter.FractionalMediaAdapter,isOnBoard,0,(),0.6082,1,,0,0
+K1259,string_encryption,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,c.i,<init>,1,(c.s),0.0001,0,,0,0
+K1260,string_encryption,benign,bw_apkpure_Deep OBD for BMW and VAG_____V1.2.240,com.android.vending.licensing.ILicensingService$Stub,asInterface,1,(android.os.IBinder),0.0391,0,,0,0
+K1261,string_encryption,benign,bw_apkpure_Anime X Wallpaper_____ 2.5xMajor (51),com.c.a.h,toString,0,(),0.0181,0,,0,0
+K1262,string_encryption,benign,bw_apkpure_Dark Sky_____V3.3.0,a.a.a.s.g,b,0,(),0.9599,1,,0,0
+K1263,string_encryption,benign,bw_apkpure_Aoun_____V3.0.86,com.onesignal.OneSignalSyncServiceUtils,scheduleSyncServiceAsJob,2,"(android.content.Context,long)",0.0235,0,,0,0
+K1264,string_encryption,malware,mw_krono_real_8aaffc759dd63fe53215625f6df956376fcc0efc080b6f21a38dda6d1addf11e,com.sun.mail.imap.IMAPBodyPart,setHeader,2,"(java.lang.String,java.lang.String)",0.0,0,,0,0
+K1265,string_encryption,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.tencent.wxop.stat.StatConfig,setMaxDaySessionNumbers,1,(int),0.0058,0,,0,0
+K1266,string_encryption,malware,mw_krono_real_22d563f9237a2d4f409a30c5f9db13001ce2220297316506a1194bfee99967c6,com.wezyeqs.ugmxwdrymmezlrv.ks.Hrqc,onCreate,1,(android.os.Bundle),0.9337,1,decoder_call,1,1
+K1267,string_encryption,benign,bw_apkpure_Chrome Nails_____V1.4.2,smartgr.chrome.nails.cn,b,1,(android.content.Context),0.0657,0,,0,0
+K1268,string_encryption,benign,bw_apkpure_1Q_____V1.87,com.flurry.sdk.er,b,0,(),0.0369,0,,0,0
+K1269,string_encryption,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.Trunk.ZomRise.b.r,a,1,(com.b.b.h);(int);(java.lang.String),0.7758,1,,0,0
+K1270,string_encryption,malware,mw_krono_real_fec3b5840cfd4f7bae9e6d9e3a7efd999b8ae3a9918d83355b2c20697c9850e4,com.cto51.student.foundation.b.a.a.a,a,3,"(java.lang.String,java.lang.String,int)",0.8878,1,decoder_call,1,1
+K1271,string_encryption,benign,bw_apkpure_CarWebGuru_____V2.69 R2,com.softartstudio.carwebguru.h,a,2,"(float,float);(int,com.softartstudio.carwebguru.cwgtree.k);(android.content.Context,com.softartstudio.carwebguru.cwgtree.TCWGTree);(com.softartstudio.carwebguru.cwgtree.TCWGTree,com.softartstudio.carwebguru.cwgtree.k);(com.softartstudio.carwebguru.cwgtree.TCWGTree,boolean);(com.softartstudio.carwebguru.cwgtree.k,int)",0.6401,1,,0,0
+K1272,string_encryption,benign,bw_apkpure_Asana_____V6.11.2,com.b.a.c.y,a,4,"(int,int,long,long);(java.lang.Thread,java.lang.StackTraceElement[],int,boolean);(com.b.a.c.e,int,java.lang.StackTraceElement,boolean);(com.b.a.c.e,java.lang.String,java.lang.String,long);(java.lang.Thread,java.lang.Throwable,int,java.util.Map)",0.8822,1,,0,0
+K1273,string_encryption,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,w.MEP,XW,1,(w.MEP);(java.lang.String),0.9248,1,,0,0
+K1274,string_encryption,malware,mw_krono_real_ce596a485407bd979c3c79fb32ccd26617e298af0f8ed23e6cb56ad30e749719,com.iapp.app.Aid_luaCode$26,onStartTrackingTouch,1,(android.widget.SeekBar),0.0335,0,,0,0
+K1275,string_encryption,malware,mw_krono_real_8d214ec70e8f5339bd69cebfa9e4bbe70c336e2e0c81179e8c1863cc28874fae,com.squareup.picasso.ResourceRequestHandler,canHandleRequest,1,(com.squareup.picasso.Request),0.0348,0,,0,0
+K1276,string_encryption,malware,mw_krono_real_d352045e57a7b56a3778ffb017402c07812afa53cbd9e4217ba48390e2dbd883,com.startapp.networkTest.utils.l,a,2,"(java.io.InputStream,java.io.File);(java.io.File,java.io.File)",0.7233,1,,0,0
+K1277,string_encryption,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.baahesaln.Kchickentomato,a,1,(rzzadypmudunjj.mqdgl.baahesaln.auth.a);(boolean);(com.webimapp.android.sdk.WebimSession);(rzzadypmudunjj.mqdgl.baahesaln.Kchickentomato);(java.lang.Throwable),0.946,1,,0,0
+K1278,string_encryption,benign,bw_apkpure_AlpineQuest Off-Road Explorer (Lite)_____V2.2.4,aqf2.bqp,a,1,(int);(aqf2.ajw),0.111,0,,0,0
+K1279,string_encryption,malware,mw_krono_real_6ba4c80989bc635bb5318cb00d019f95a754c55064d27d8650d251f912995d65,com.c.bt$1,onProviderDisabled,1,(java.lang.String),0.072,0,,0,0
+K1280,string_encryption,benign,bw_apkpure_AJ Forum_____V1.6,com.crashlytics.android.answers.Answers,logInvite,1,(com.crashlytics.android.answers.InviteEvent),0.0063,0,,0,0
+K1281,string_encryption,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.appodeal.ads.utils.a,getView,3,"(int,android.view.View,android.view.ViewGroup)",0.7795,1,,0,0
+K1282,string_encryption,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,com.crashlytics.android.e.l,<init>,4,"(float,com.crashlytics.android.e.n,com.crashlytics.android.e.i0,boolean)",0.9603,1,,0,0
+K1283,string_encryption,benign,bw_apkpure_BikeWale_____V2.5.1,com.squareup.okhttp.internal.framed.Hpack,checkLowercase,1,(okio.ByteString),0.6559,1,,0,0
+K1284,string_encryption,malware,mw_krono_real_edcd83479c1740ab02fb79d092f2d9a3124e377c73932c98bff3d811b358c947,com.inmobi.commons.core.network.NetworkRequest,a,1,(java.lang.String);(java.util.Map);(long);(boolean);(byte[]),0.8339,1,decoder_call,0,0
+K1285,string_encryption,benign,bw_apkpure_Anatomy 3D Atlas_____V2.0.4,com.unity3d.player.UnityPlayer,initializeGoogleVr,0,(),0.0834,0,,0,0
+K1286,string_encryption,benign,bw_apkpure_Contacts VCF_____V4.0.61,by.androld.contactsvcf.WebActivity$a,a,2,"(by.androld.contactsvcf.WebActivity$a,android.content.Intent);(android.content.Intent,java.lang.String);(android.content.Context,java.io.File)",0.7636,1,,0,0
+K1287,string_encryption,benign,bw_apkpure_7 Minute Abs Workout - Home Workout for Men_____V1.12,d.a.a.a.a.b.y,a,2,"(android.content.SharedPreferences,java.lang.String)",0.0479,0,,0,0
+K1288,string_encryption,benign,bw_apkpure_Beauty tips_____V3.0.86,com.rstream.beautyvideos.onboarding_activity.OnBoardingMainActivity$e,a,1,(java.lang.String),0.0346,0,,0,0
+K1289,string_encryption,benign,bw_apkpure_9square_____V4.00.08,com.crashlytics.android.core.CrashlyticsCore,<init>,4,"(float,com.crashlytics.android.core.CrashlyticsListener,com.crashlytics.android.core.PinningInfoProvider,boolean)",0.9603,1,,0,0
+K1290,string_encryption,benign,bw_apkpure_AlReader_____V1.931910300,com.neverland.alr.AlReader3GridBookmark$OneFileItem,<init>,7,"(com.neverland.alr.AlReader3GridBookmark,int,java.lang.String,java.lang.String,int,int,long)",0.6252,1,,0,0
+K1291,string_encryption,malware,mw_krono_real_c545322f91b9e4287e03a0ad4e1c8fa96f4ceba79a00970388a09ddd49b11985,org.jhbivqgswdkgrk.kxcik.vrucuaxx.Kvwxfoo,call,1,(java.lang.Object...),0.6397,1,decoder_call,1,1
+K1292,string_encryption,benign,bw_apkpure_Beauty tips_____V3.0.86,c.b.b.a.i.a,a,1,(java.lang.String);(int);(long);(boolean),0.7932,1,,0,0
+K1293,string_encryption,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.baidu.location.d.j,b,3,"(java.lang.Object,java.lang.String,java.lang.Object...);(java.lang.String,java.lang.String,java.lang.String)",0.649,1,,0,0
+K1294,string_encryption,benign,bw_apkpure_Airlift_____V1.2.56,com.facebook.internal.w,b,0,(),0.0136,0,,0,0
+K1295,string_encryption,malware,mw_krono_real_6a7d0c83f35b0494443b1bc177ce97437f607f79e3bea876356f5d14d31925e6,ygkxqkbcnjmhlfwosgjgcpfgki.cjpqbkng.taietznffycb.Maccessexact,b,0,(),0.2072,0,,0,0
+K1296,string_encryption,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.qq.e.comm.managers.status.DeviceStatus,getPhoneNet,0,(),0.0279,0,,0,0
+K1297,string_encryption,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,org.apache.http.impl.AbstractHttpServerConnection,sendResponseHeader,1,(org.apache.http.HttpResponse),0.0337,0,,0,0
+K1298,string_encryption,benign,bw_apkpure_BimmerCode_____V2.16.0-6315,com.amazonaws.mobileconnectors.s3.transferutility.TransferRecord$1,run,0,(),0.0473,0,,0,0
+K1299,string_encryption,benign,bw_apkpure_Ayah_____V5.3.0-p1,c.f.j.f,a,1,(java.lang.Class);(java.lang.Object),0.1156,0,,0,0
+K1300,string_encryption,malware,mw_krono_real_a0b67993d7c0493c8b9fc9db96a4421e09fa4d754c85b1f5d0a4703363b5b867,b.a.a.m,a,1,(boolean),0.9128,1,decoder_call,1,1
+K1301,string_encryption,benign,bw_apkpure_App Lock_____V1.4.65,c.a.b.a.a.u,b,0,(),0.9718,1,,0,0
+K1302,string_encryption,malware,mw_krono_real_a6697da8af7cc92b74623c97fe97374f65ae69f6558f8ea0520bafc37f4c8288,org.apache.harmony.awt.internal.nls.Messages,format,2,"(java.lang.String,java.lang.Object[])",0.081,0,,0,0
+K1303,string_encryption,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.hippo.glview.c.d$c,a,3,"(int,int,int)",0.0141,0,,0,0
+K1304,string_encryption,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,yo,a,0,(),0.0525,0,,0,0
+K1305,string_encryption,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.server.pm.VAppManagerService,sendUninstalledBroadcast,2,"(java.lang.String,com.lody.virtual.os.VUserHandle)",0.029,0,,0,0
+K1306,string_encryption,malware,mw_krono_real_5a8baca2c747ea9a0f608088bffaaab54c7c8e0650a51f609c4f8466c141839e,myjava.awt.datatransfer.DataFlavor,getReaderForText,1,(myjava.awt.datatransfer.Transferable),0.7128,1,decoder_call,0,0
+K1307,string_encryption,benign,bw_apkpure_Chat Styles_____V6.0,b.h.f.f,a,0,(),0.6394,1,,0,0
+K1308,string_encryption,benign,bw_apkpure_Ayah_____V5.3.0-p1,j.e,readShort,0,(),0.9499,1,,0,0
+K1309,string_encryption,benign,bw_apkpure_Camera To PDF Scanner_____V2.1.6,com.itextpdf.text.pdf.PdfEncryption,setupAllKeys,3,"(byte[],byte[],int)",0.6623,1,,0,0
+K1310,string_encryption,malware,mw_krono_real_f9d79bcc4f2ef544692e06d710660e8184505d86d93e87bb802303c2f3cb780a,com.e4a.runtime.ColorPickerDialog$LandscapeColorPickerView,<init>,3,"(com.e4a.runtime.ColorPickerDialog,android.content.Context,com.e4a.runtime.ColorPickerDialog$OnColorChangedListener)",0.7087,1,,0,0
+K1311,string_encryption,malware,mw_krono_real_213c997dc02dfc4e83e872243c9217c7481a18a386b4fd79c049a5e27dad97f0,org.apache.harmony.awt.datatransfer.DataProxy,getSerializedObject,1,(java.awt.datatransfer.DataFlavor),0.7205,1,decoder_call,0,0
+K1312,string_encryption,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.b.b.m.d90,b,1,(c.f.b.b.m.ty);(java.lang.String),0.583,0,,0,0
+K1313,string_encryption,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.feedback.lib.adapter.ImageSelectAdapter,getView,3,"(int,android.view.View,android.view.ViewGroup)",0.8918,1,,0,0
+K1314,string_encryption,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.mob.commons.clt.DvcClt$1,run,0,(),0.9403,1,,0,0
+K1315,string_encryption,malware,mw_krono_real_1801c3dc42e79938a31f6a51f635c41cf2110db7bbff19f610fbfeea4e82488f,com.eryneu.osgcmdeb.ypxfhfvjd,dfcsabv,1,(java.lang.String);(int),0.7836,1,,1,0
+K1316,string_encryption,malware,mw_krono_real_ad52b24201a8b366b05e684d15f49b406b62276e5c056cf2b3cc49b5ae573ec5,com.inmobi.ads.bc,b,0,(),0.047,0,,0,0
+K1317,string_encryption,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.sipphone.Biz,_stopRinging,1,(int),0.0249,0,,0,0
+K1318,string_encryption,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.cyjh.feedback.lib.dialog.FeedBackDialog,getTextPartColor,2,"(java.lang.String,java.lang.String)",0.6983,1,,0,0
+K1319,string_encryption,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.squareup.okhttp.internal.spdy.Spdy3$Writer,settings,1,(com.squareup.okhttp.internal.spdy.Settings),0.0313,0,,0,0
+K1320,string_encryption,malware,mw_krono_real_53c5d2856bfe91b5f268a1edc591d419f97f96480fdb2f3049b12c1d8a13cddf,com.android.internal.http.multipart.MultipartEntity,getContentLength,0,(),0.0,0,,0,0
+K1321,string_encryption,benign,bw_apkpure_Advanced English Dictionary_ Meanings & Definition_____V2.6,com.onesignal.lb,e,0,(),0.0466,0,,0,0
+K1322,string_encryption,benign,bw_apkpure_AIO Launcher_____V2.2.12,bjy,onReceive,2,"(android.content.Context,android.content.Intent)",0.1917,0,,0,0
+K1323,string_encryption,malware,mw_krono_real_05b68ea25de64cf5dea470725d6131160ecf923d6851155fa0d5a2f59f15f2f1,org.apache.cordova.engine.SystemWebViewClient,needsKitKatContentUrlFix,1,(android.net.Uri),0.015,0,,0,0
+K1324,string_encryption,malware,mw_krono_real_0896c51dcb398c032ce8411e82440a891858ba8f071d3713d92e7e23cb9065ba,com.b.x,a,3,"(android.content.Context,com.b.e,com.b.cg);(android.content.Context,java.lang.String,java.lang.String);(android.content.Context,com.b.e,java.lang.String);(com.b.e,android.content.Context,java.lang.String)",0.6176,1,decoder_call,0,0
+K1325,string_encryption,malware,mw_krono_real_a208e9e02c542798a732ac40ef328c1fdce1b9e0ee9ec48ef85420802d02e0de,com.mopub.common.AdUrlGenerator,setCarrierName,1,(java.lang.String),0.0036,0,,0,0
+K1326,string_encryption,benign,bw_apkpure_Daya Auto_____ 1.0.21 (33),okhttp3.aq,a,1,(okhttp3.i),0.0106,0,,0,0
+K1327,string_encryption,malware,mw_krono_real_921503e8b2e77bfca1ee45a74378216575e7da2cf280686e8241ec3aacbfe4c1,com.sun.mail.dsn.multipart_report,<init>,0,(),0.0037,0,,0,0
+K1328,string_encryption,benign,bw_apkpure_American English_____V2.26,com.elearning.englishspeaking.d.k,b,1,(com.elearning.englishspeaking.d.k);(android.view.View),0.6493,1,,0,0
+K1329,string_encryption,malware,mw_krono_real_c1b1ba71a10d79fd95f6b7da04ec1830d803d8f5ebdb43af0c5a492f0e92e1ba,okhttp3.internal.platform.OptionalMethod,invoke,2,"(T,java.lang.Object...)",0.0099,0,,0,0
+K1330,string_encryption,malware,mw_krono_real_db85c935f9ea6420b82cbf00e4d648ac1c1095ef6a22cdae0d191b6c7a4dcb16,com.lody.virtual.client.ipc.VirtualLocationManager,getRemoteInterface,0,(),0.6528,1,,0,0
+K1331,string_encryption,malware,mw_krono_real_f2d5b220f750436d05a3111938690e924a3abb698b78b126ad28439b6e240069,b.a.a.f,g,0,(),0.928,1,decoder_call,1,1
+K1332,string_encryption,benign,bw_apkpure_8k Full HD Video Camera_____V81.80,net.sourceforge.opencamera.process_hdrBitCode,getSegment32_1,0,(),0.7263,1,,0,0
+K1333,string_encryption,malware,mw_krono_real_440632c81876de2ac318dff93eb7435e1bc5ba459979b240c150e0466ebab429,com.airbnb.lottie.manager.FontAssetManager,getFontFamily,1,(java.lang.String),0.0558,0,,0,0
+K1334,string_encryption,benign,bw_apkpure_Boxing Round Interval Timer_____V3.7,com.facebook.login.j,a,1,(java.lang.String);(androidx.fragment.app.d);(com.facebook.login.j$a);(com.facebook.login.j$b);(com.facebook.login.j$c);(com.facebook.login.j$d),0.6695,1,,0,0
+K1335,string_encryption,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.testfairy.h.h.d,a,2,"(java.lang.String,java.lang.String)",0.7234,1,,0,0
+K1336,string_encryption,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,net.oazuuycsixjci.f.a,a,0,(),0.9731,1,decoder_call,1,1
+K1337,string_encryption,malware,mw_krono_real_c7628b16a2495a6419fba6bf5ac81f250d67ba0f9faee6605433362557d1fc8f,com.yandex.metrica.impl.r,a,2,"(java.io.Reader,java.io.Writer);(android.content.Context,java.io.File);(java.lang.String,java.io.FileOutputStream)",0.6219,1,,0,0
+K1338,string_encryption,malware,mw_krono_real_d6f26b470ae074ad9885c31573e01c9fbc5e67c7f045167562224bb5d3bfd6f4,b.a.a.c$a,<init>,0,(),0.9799,1,decoder_call,1,1
+K1339,string_encryption,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.mopub.mobileads.GooglePlayServicesInterstitial$a,onAdLeftApplication,0,(),0.0174,0,,0,0
+K1340,string_encryption,benign,bw_apkpure_2go_____Vv4.6.3,f.d,draw,1,(android.graphics.Canvas),0.6055,1,,0,0
+K1341,string_encryption,benign,bw_apkpure_3CX_____ 15.5.345 (1505643),com.tcx.sipphone.AndroidNotifications,<clinit>,0,(),0.8057,1,decoder_call,0,0
+K1342,string_encryption,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.startapp.android.publish.c.c,b,1,(com.startapp.android.publish.c.c);(java.lang.String);(android.os.Bundle),0.2679,0,,0,0
+K1343,string_encryption,malware,mw_krono_real_43d439de869d98f8504140a1cff78d22459dfbc9f94dce5f3da5be483a08c796,com.yolanda.nohttp.HttpConnection,parseResponseHeaders,3,"(java.net.URI,int,java.util.Map)",0.0539,0,,0,0
+K1344,string_encryption,benign,bw_apkpure_Alfa_____V4.1.6,com.apps2you.alfa.RechargeviaCreditCardTermsAndConditionsActivity,a,1,(com.apps2you.alfa.RechargeviaCreditCardTermsAndConditionsActivity);(com.apps2you.alfa.c.a),0.397,0,,0,0
+K1345,string_encryption,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,com.bumptech.glide.manager.DefaultConnectivityMonitor,register,0,(),0.0027,0,,0,0
+K1346,string_encryption,benign,bw_apkpure_Comi_____ 1.0.9 (50),com.onesignal.l,a,0,(),0.7419,1,,0,0
+K1347,string_encryption,malware,mw_krono_real_830d0b50a14017bb4f9656c985048bc280ae64879c21db6e06ddc134ff61a348,com.mb.num.d.d,d,1,(android.content.Context),0.9483,1,decoder_call,1,1
+K1348,string_encryption,malware,mw_krono_real_02f42913c67949de45b4e1fe453706a20c7685359d3c98d6e0cc42cae94310e4,com.mn.kt.c.a,s,0,(),0.6642,1,decoder_call,1,1
+K1349,string_encryption,malware,mw_krono_real_7acf5b5c6e4d7b42e751d52a0b75d984e7aa0c982e5494dad1b5cdba8abfafde,b.a.b.c,n,0,(),0.0196,0,,0,0
+K1350,string_encryption,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.adobe.air.CameraUI,getCameraRollDirectory,1,(android.app.Activity),0.2791,0,,0,0
+K1351,string_encryption,benign,bw_apkpure_Cardio Ex_____V0.0.10,com.appboy.support.StringUtils,getByteSize,1,(java.lang.String),0.6109,1,,0,0
+K1352,string_encryption,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.mopub.common.GpsHelper$FetchAdvertisingInfoTask,doInBackground,1,(java.lang.Object[]);(java.lang.Void...),0.633,1,,0,0
+K1353,string_encryption,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.ConnectionInfo,generateConnectionType,0,(),0.0277,0,,0,0
+K1354,string_encryption,benign,bw_apkpure_Camsurf_____ 6.4.7 (604074),org.webrtc.RendererCommon$ScalingType,<clinit>,0,(),0.0003,0,,0,0
+K1355,string_encryption,benign,bw_apkpure_AGAMA Car Launcher_____ 2.0.9 (2092),altergames.carlauncher.MainActivity,change_color_k,2,"(int,boolean)",0.6772,1,,0,0
+K1356,string_encryption,malware,mw_krono_real_9023854cacd3f788c0ac3bedbe6fa4b9f05bcb7230c225678bb240f5d17d05dc,com.iflytek.thirdparty.L,c,1,(android.os.Message),0.0296,0,,0,0
+K1357,string_encryption,benign,bw_apkpure_2nr_____V1.0.35.x64,d.a.c.a,<init>,1,(java.lang.Iterable),0.0102,0,,0,0
+K1358,string_encryption,benign,bw_apkpure_Castlight_____V6.4.1,nl.xservices.plugins.accessor.LegacyCalendarAccessor,deleteEvent,6,"(android.net.Uri,long,long,java.lang.String,java.lang.String,java.lang.String)",0.6151,1,,0,0
+K1359,string_encryption,malware,mw_krono_real_3f2e97bd0f75aa1dfb210901a5418041f601286dcc2658ff9fb0b7b0f0bba39c,com.tencent.mapsdk.rastercore.e.a.f,<init>,2,"(com.tencent.mapsdk.rastercore.d.e,com.tencent.mapsdk.raster.model.TileOverlayOptions)",0.04,0,,0,0
+K1360,string_encryption,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,kr.pe.designerj.airbudspopup.a.f,c,1,(kr.pe.designerj.airbudspopup.a.f);(java.lang.String),0.6362,1,,0,0
+K1361,control_flow,benign,bw_apkpure_Bermuda_____ 2.7.2 (2726),c.f.h.h0.a,f,0,(),0.0498,0,,0,0
+K1362,control_flow,malware,mw_krono_real_22887badb312efc8a8f4a0ba49a4a67c9615a75e13eeb6383a65efbf4b3a156a,com.squareup.okhttp.HttpUrl,d,1,(java.lang.String),0.1508,0,,0,0
+K1363,control_flow,benign,bw_apkpure_Baby Care_____V0.1,com.applovin.impl.sdk.d.m,<init>,3,"(com.applovin.impl.sdk.ad.d,com.applovin.sdk.AppLovinAdLoadListener,com.applovin.impl.sdk.j)",0.009,0,,0,0
+K1364,control_flow,malware,mw_krono_real_78920eadc34fb7b39efd400efa93096733a7062bcda43a83ad33b02d095670fe,com.startapp.android.publish.adsCommon.StartAppAd,getState,0,(),0.0416,0,,0,0
+K1365,control_flow,malware,mw_krono_real_2e535eaffa92c85b5eb4a4e323176592e31b2c461b69964be229c5ff006016de,org.broadcast.hero.b,a,1,(android.content.Context);(java.lang.String),0.4541,1,,0,0
+K1366,control_flow,benign,bw_apkpure_Beautiful breast workout_____V1.3.4,com.ansca.corona.input.InputDeviceMonitor,canMonitorDevices,0,(),0.3441,1,,0,0
+K1367,control_flow,benign,bw_apkpure_BikeWale_____V2.5.1,com.bikewale.app.pojo.ModelDetail.CampaignLeadSource,getLeadSourceId,0,(),0.0003,0,,0,0
+K1368,control_flow,benign,bw_apkpure_Calorie Counter - EasyFit free_____ 3.1.0 (93),com.facebook.ads.internal.g.b,f,0,(),0.5844,1,,0,0
+K1369,control_flow,benign,bw_apkpure_Control Center_____ 2.433 (108),com.facebook.ads.internal.cq$1,b,0,(),0.0001,0,,0,0
+K1370,control_flow,malware,mw_krono_real_6d311fdcaae30ebc8d11fc609239e89a49ffd1a96ad0a8cb87305ce9a9c2eceb,com.journeyapps.barcodescanner.CaptureManager,onResume,0,(),0.4187,1,,0,0
+K1371,control_flow,malware,mw_krono_real_ac0ad5eb62835e424f27b99f69d52cb448a1fb1f89e5ba63fa5341ed449c2e72,com.integralads.avid.library.inmobi.h.c,b,0,(),0.3103,1,,0,0
+K1372,control_flow,malware,mw_krono_real_e357470af8d6ed2668375a33f8aa699b87498189d8c0a725ef6b1ad59074abcc,com.zhy.m.permission.PermissionProcessor,getClassName,2,"(javax.lang.model.element.TypeElement,java.lang.String)",0.0128,0,,0,0
+K1373,control_flow,benign,bw_apkpure_Alkitab_____V4.6.4,yuku.alkitab.base.IsiActivity,initNfcIfAvailable,0,(),0.01,0,,0,0
+K1374,control_flow,benign,bw_apkpure_ColorNote_____V4.1.4,com.socialnmobile.colornote.i.h,a,1,(com.socialnmobile.colornote.i.h);(android.app.Activity);(android.os.Bundle);(androidx.fragment.app.c);(com.socialnmobile.colornote.i.h$a),0.3519,1,,0,0
+K1375,control_flow,malware,mw_krono_real_6af7205faa1fc69a1afb04cb56b9d5e149af2c5d61172ef1225351cf05d113d5,com.airbnb.lottie.animation.Keyframe$Factory,<init>,0,(),0.0001,0,,0,0
+K1376,control_flow,benign,bw_apkpure_AirBuds Popup Free_____Vv2.6.200111 free,kr.pe.designerj.airbudspopup.MainService,z,0,(),0.318,1,,0,0
+K1377,control_flow,benign,bw_apkpure_CarDiag_ A Mechanic In Your Pocket_____V1.0.9.6,com.algolia.search.saas.AbstractQuery$LatLng,<init>,2,"(double,double)",0.0,0,,0,0
+K1378,control_flow,malware,mw_krono_real_a91443bb21f94bdf3f1bbea834f8573cf56136815abb4586641ee4a95d4b97b4,com.service.webview.activity.MainActivity,onClick,1,(android.view.View),0.3583,1,,0,0
+K1379,control_flow,malware,mw_krono_real_5df72a6646c52f4ae4b0a46378c4928057a8b856c3cea785b079a49b7b2eeed4,com.cyjh.share.mvp.presenter.AppStatisticsPresenter,setCallback,1,(com.cyjh.share.mvp.presenter.AppStatisticsPresenter$OnCallback),0.0002,0,,0,0
+K1380,control_flow,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.tencent.mm.opensdk.utils.d,a,1,(java.lang.String),0.3458,1,,0,0
+K1381,control_flow,benign,bw_apkpure_Blur Background DSLR_____V2.3.4,b.a.b.a.d.e.ob,a,0,(),0.0004,0,,0,0
+K1382,control_flow,benign,bw_apkpure_CoPilot GPS_____V10.14.0.134,com.alk.cpik.guidance.GuidanceSettings,setSpeedAlert,1,(boolean),0.2987,1,,0,0
+K1383,control_flow,malware,mw_krono_real_a9e9efc2602cac128dc0127ff684b63303fc9bc557f72331ce05dedfdbaf9d73,com.apptracker.android.advert.AppJSInterface,loadUrl,2,"(java.lang.String,java.lang.String)",0.9063,1,,1,1
+K1384,control_flow,benign,bw_apkpure_AndroXLS_____V6.1.8,com.bumptech.glide.load.engine.bitmap_recycle.AttributeStrategy$KeyPool,create,0,(),0.0004,0,,0,0
+K1385,control_flow,benign,bw_apkpure_Auto Photo Cut Paste_____ 2.1 (15),com.bumptech.glide.GenericRequestBuilder,<init>,7,"(android.content.Context,java.lang.Class,com.bumptech.glide.provider.LoadProvider,java.lang.Class,com.bumptech.glide.Glide,com.bumptech.glide.manager.RequestTracker,com.bumptech.glide.manager.Lifecycle)",0.0247,0,,0,0
+K1386,control_flow,malware,mw_krono_real_b43f6e8ba2317cc10e1aceeb63570e49d1ccd44f590c545259f4b58c7297f85a,com.amazon.device.ads.ViewManager$PreloadWebViewClient,onPageFinished,2,"(android.webkit.WebView,java.lang.String)",0.0132,0,,0,0
+K1387,control_flow,malware,mw_krono_real_c93d570bad26b35d28abbf5d8edbb4cea88c42470f3410a3453d0accb30c77b7,com.alibaba.fastjson.serializer.SerializeWriter,writeString,1,(java.lang.String),0.3298,1,,0,0
+K1388,control_flow,malware,mw_krono_real_981ec345470598f1e85f9207e9e2f9ff8574abdd35cc196b0061f6a415e719ec,com.badoo.mvicore.feature.internal.a,<init>,0,(),0.0009,0,,0,0
+K1389,control_flow,malware,mw_krono_real_a666782009df0699c014b467d8974a188c048803591c18a18ee29d1333172f3f,okhttp3.internal.cache.CacheStrategy$Factory,cacheResponseAge,0,(),0.5686,1,,0,0
+K1390,control_flow,malware,mw_krono_real_7601f0b68551b57bb051a2884c48f1735d8ce9883ad738655c6978ca97c05780,a.a.g.f,a,3,"(int,java.lang.String,java.lang.Throwable);(java.net.Socket,java.net.InetSocketAddress,int);(javax.net.ssl.SSLSocket,java.lang.String,java.util.List)",0.3458,1,,0,0
+K1391,control_flow,benign,bw_apkpure_Best Piano_____ 5.0 (69),io.realm.BinaryListOperator,checkValidValue,1,(java.lang.Object),0.49,1,,0,0
+K1392,control_flow,malware,mw_krono_real_8d83fe1a7c150bd9819f00796ed684dd82370d7bbba1be0dc24114a4af7845bf,com.lidroid.xutils.util.MimeTypeUtils,getMimeType,1,(java.lang.String),0.0089,0,,0,0
+K1393,control_flow,malware,mw_krono_real_921503e8b2e77bfca1ee45a74378216575e7da2cf280686e8241ec3aacbfe4c1,com.baidu.lbsapi.auth.a,b,1,(java.lang.String),0.3855,1,,0,0
+K1394,control_flow,benign,bw_apkpure_Cupace_____V1.3.5,io.fabric.sdk.android.services.b.q,a,1,(android.content.Context),0.0301,0,,0,0
+K1395,control_flow,benign,bw_apkpure_Barcode Scanner_____V4.2.5 (110),com.cognex.dataman.sdk.PartialView,getLastFrame,0,(),0.3402,1,,0,0
+K1396,control_flow,malware,mw_krono_real_8e6a36b1e60232b9001c55c2cfb905ea589acaa0ae35b3507efc94216498fcd8,rzzadypmudunjj.mqdgl.codtehdnjjltrlkc.Rcoolstick,<clinit>,0,(),0.0009,0,,0,0
+K1397,control_flow,benign,bw_apkpure_Data Capture for DHIS 2_____V1.7.8,org.joda.time.chrono.CopticChronology,getInstance,2,"(org.joda.time.DateTimeZone,int)",0.3201,1,,0,0
+K1398,control_flow,malware,mw_krono_real_c6ad8bc42827f0af8a54f0c3e67ad7428476578d778a578df20460991179fde3,com.bumptech.glide.i.c,b,1,(java.io.InputStream),0.0004,0,,0,0
+K1399,control_flow,benign,bw_apkpure_Bitcoin Wallet_____V7.61,org.bouncycastle.math.ec.custom.sec.SecP521R1Point,threeTimes,0,(),0.9096,1,,0,0
+K1400,control_flow,benign,bw_apkpure_Code de la route 2020_____V1.7.3,com.amazon.device.iap.internal.b.e,e,0,(),0.3728,1,,0,0

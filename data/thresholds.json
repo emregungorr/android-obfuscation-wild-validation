@@ -1,5 +1,5 @@
 {
- "renaming": 0.39,
+ "renaming": 0.46,
  "control_flow": 0.65,
  "string_encryption": 0.77,
  "string_encryption_requires_decoding_pattern": true
